@@ -11,30 +11,32 @@ def moldura(chapeu, titulo, sub):
     ax.remove()
     return fig
 
-# 1) BLACK FRIDAY — inclinação do tíquete médio
+# 1) BLACK FRIDAY — três variações: pedidos sobem, cada compra vale menos, faturamento sobe pouco
 fig = moldura("Black Friday · comércio eletrônico",
-              "Mais pedidos, mas tíquete médio cai 5,5%",
-              "Valor médio por compra na sexta-feira de Black Friday, em reais.")
-ax = fig.add_axes([0.12, 0.14, 0.44, 0.56])
+              "Mais pedidos, mas cada compra vale menos",
+              "Sexta-feira de Black Friday de 2026 contra a de 2025, em %.")
+ax = fig.add_axes([0.30, 0.14, 0.60, 0.56])
 limpar(ax)
-ax.set_xlim(-0.35, 1.35); ax.set_ylim(505, 562)
-antes, agora = 549.83, 519.79
-assert abs((agora / antes - 1) * 100 + 5.46) < 0.01
-ax.plot([0, 1], [antes, agora], color=VERMELHO, lw=3)
-ax.scatter([0], [antes], s=140, color=CINZA, zorder=3)
-ax.scatter([1], [agora], s=180, color=VERMELHO, zorder=4)
-ax.text(-0.08, antes, br(antes, 2, "R$ "), ha="right", va="center", fontsize=15, color=APAGADO)
-ax.text(1.08, agora, br(agora, 2, "R$ "), ha="left", va="center", fontsize=18, color=VERMELHO, weight="bold")
-ax.text(1.08, agora - 4.5, "-5,5%", ha="left", va="center", fontsize=14, color=VERMELHO, weight="bold")
-ax.set_xticks([0, 1]); ax.set_xticklabels(["2025", "2026"], fontsize=13)
-ax.get_xticklabels()[1].set_weight("bold")
-ax.tick_params(axis="x", colors=TINTA, length=0)
-ax.set_yticks([])
-fig.text(0.76, 0.56, "Pedidos", fontsize=13, color=APAGADO)
-fig.text(0.76, 0.47, "+10,5%", fontsize=26, color=TINTA, weight="bold")
-fig.text(0.76, 0.36, "Faturamento", fontsize=13, color=APAGADO)
-fig.text(0.76, 0.27, "+3%", fontsize=26, color=TINTA, weight="bold")
-fig.text(0.76, 0.21, "R$ 5,45 bilhões", fontsize=12, color=APAGADO)
+assert abs((519.79 / 549.83 - 1) * 100 + 5.46) < 0.01
+linhas = [("Pedidos", 10.5, "+10,5%", CINZA, "10,5 milhões"),
+          ("Faturamento", 3.0, "+3%", CINZA, "R$ 5,45 bilhões"),
+          ("Tíquete médio", -5.5, "-5,5%", VERMELHO, "de R\\$ 549,83 para R\\$ 519,79")]
+ax.set_xlim(-9, 17); ax.set_ylim(-0.6, 2.6)
+ax.axvline(0, color=TINTA, lw=1.2)
+for i, (nome, v, txt, cor, det) in enumerate(linhas):
+    y = 2 - i
+    ax.barh(y, v, height=0.5, color=cor)
+    if v >= 0:
+        ax.text(v + 0.4, y, txt, va="center", ha="left", fontsize=18, weight="bold",
+                color=TINTA)
+        ax.text(v + 0.4, y - 0.36, det, va="center", ha="left", fontsize=11, color=APAGADO)
+    else:
+        ax.text(0.4, y, txt, va="center", ha="left", fontsize=18, weight="bold", color=VERMELHO)
+        ax.text(0.4, y - 0.36, det, va="center", ha="left", fontsize=11, color=VERMELHO)
+ax.set_yticks([2, 1, 0]); ax.set_yticklabels([n for n, *_ in linhas], fontsize=15)
+ax.get_yticklabels()[2].set_color(VERMELHO); ax.get_yticklabels()[2].set_weight("bold")
+ax.tick_params(axis="y", length=0, colors=TINTA, pad=12)
+ax.set_xticks([])
 salvar(fig, "2026-11-29-1")
 
 # 2) PIB — todas as prévias abaixo de zero
