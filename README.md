@@ -187,16 +187,18 @@ Os ícones continuam brancos e amarelos e o elemento da esquerda em preto e bran
 
 Cuidados: tom neutro e respeitoso (sem deboche, sem opinião política); sem balão de fala ou frase atribuída à pessoa; só personalidades públicas citadas na notícia.
 
-Como funciona (o ambiente da tarefa não alcança a API do Google, então a geração roda no GitHub Actions):
-1. A tarefa publica a edição normalmente (com gráfico ou `arte`) e grava `caricaturas/AAAA-MM-DD.json` com um item por notícia:
-   `slug`, `n`, `modo` (`caricatura`, `misto` ou `objeto`), `pessoa` (a personalidade ou, no modo objeto, o sujeito), `prompt`, `grafico_base` (só no misto), `alt`, `fonte` e `legenda_social`.
-   Nos modos `caricatura` e `objeto`, deixe `"fonte": ""` (a figura fica sem legenda) e termine o `alt` com "(ilustração gerada com IA)"; no misto, `fonte` é só a fonte dos dados do gráfico.
-2. O push desse arquivo dispara `.github/workflows/caricaturas.yml`, que roda `tools/caricatura.py`: gera a imagem (modelo `gemini-3.1-flash-image`,
-   ou o definido na variável `GEMINI_IMAGE_MODEL` do repositório), salva `assets/img/noticias/AAAA-MM-DD-N-car.png` ou `-mix.png`,
-   aponta o `grafico` da notícia para ela, valida, gera as páginas, roda os testes e publica.
-3. Se o Gemini falhar ou recusar, a notícia fica com a figura que já tinha, e o motivo fica no campo `resultado` do item.
+Como funciona (desde 29/11/2026, pelo conector do ElevenLabs, sem chave do Google):
+1. Depois de validar e gerar a edição, a tarefa grava `caricaturas/AAAA-MM-DD.json` com um item por notícia:
+   `slug`, `n`, `modo` (`caricatura`, `misto` ou `objeto`), `pessoa` (a personalidade ou, no modo objeto, o sujeito), `cor_fundo`, `prompt`, `grafico_base` (só no misto), `alt`, `fonte` (sempre `""`) e `legenda_social`.
+2. Para cada item, a tarefa chama `creative_generate_image` do ElevenLabs com `model_id: gemini-3.1-flash-image` e `generations_count: 1`
+   (cerca de 406 créditos por imagem; nunca repetir a chamada para "tentar de novo", porque cobra outra vez), espera, pega o `full_res_url`
+   com `creative_get_generations`, baixa o PNG com `curl` para `/tmp/car/AAAA-MM-DD-N.png` e põe esse caminho no campo `arquivo` do item.
+3. `python3 tools/caricatura.py AAAA-MM-DD` monta a figura 1600x900 (`AAAA-MM-DD-N-car.png`, ou `-mix.png` no misto), aponta o `grafico` da notícia para ela
+   e grava `resultado` no item. Depois a tarefa roda de novo validar, gerar e testar, e publica tudo no mesmo push.
+4. Se a geração falhar (créditos, recusa do modelo, download), a tarefa grava `"resultado": "falhou: <motivo>"` e a notícia fica com o gráfico ou a `arte`.
 
-Requer o secret `GEMINI_API_KEY` no repositório (Settings → Secrets and variables → Actions).
+Reserva: o workflow `.github/workflows/caricaturas.yml` ainda roda a cada push de `caricaturas/` e tenta a API do Gemini direto
+para itens sem `arquivo` e sem `resultado`, mas só funciona se o secret `GEMINI_API_KEY` for cadastrado (hoje não é).
 Teste sem API: `CARICATURA_FALSA=1 python3 tools/caricatura.py AAAA-MM-DD` (desenha um boneco no lugar da caricatura).
 
 ### Passos
