@@ -11,7 +11,8 @@
       "alt": "Caricatura de Jensen Huang, presidente-executivo da Nvidia, de jaqueta de couro preta e expressão séria, segurando um chip e uma folha em branco diante de um prédio legislativo, sobre fundo roxo, em referência ao depoimento sobre exportação de chips de IA no Senado dos EUA em 3 de dezembro (ilustração gerada com IA)",
       "fonte": "",
       "legenda_social": "Jensen Huang, de volta à Nvidia, depõe no Senado dos EUA em 3/12 sobre exportação de chips de IA. https://diasinvestindo.com.br/noticias/2026-11-29-jensen-huang-de-volta-ao-comando-da-nvidia-depoe-no-senado-dos-eua/",
-      "resultado": "falhou: GEMINI_API_KEY não configurada"
+      "gerador": "ElevenLabs (gemini-3.1-flash-image)",
+      "resultado": "ok: /assets/img/noticias/2026-11-29-4-car.png"
     }
   ]
 }

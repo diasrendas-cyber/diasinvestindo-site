@@ -27,6 +27,11 @@ Se a geração falhar, a notícia fica com a figura que já tinha e o item receb
 "resultado": "falhou: <motivo>". O script nunca termina com erro por falha do
 Gemini, para não travar a publicação.
 
+Caminho principal (desde 29/11/2026): a tarefa diária gera a imagem com o conector do ElevenLabs
+(modelo gemini-3.1-flash-image), baixa o PNG e põe o caminho no campo "arquivo" do item; este script
+só monta a figura e atualiza noticias.json, na própria tarefa. A chamada direta à API do Gemini
+(GEMINI_API_KEY, no GitHub Actions) fica como reserva para itens sem "arquivo" e sem "resultado".
+
 Uso: python3 tools/caricatura.py [AAAA-MM-DD]   (sem data: o arquivo mais recente)
 Teste sem API: CARICATURA_FALSA=1 python3 tools/caricatura.py AAAA-MM-DD
 """
@@ -135,14 +140,16 @@ def processar(data):
             item["modo"] = "caricatura"
             log(f"{rotulo}: gráfico base não encontrado, segue só com a caricatura")
         try:
-            caric = gerar_imagem(item["prompt"])
+            if item.get("arquivo"):  # imagem já gerada pela tarefa diária (conector do ElevenLabs, modelo Gemini) e baixada
+                caric = Image.open(item.pop("arquivo")).convert("RGB")
+            else:
+                caric = gerar_imagem(item["prompt"])
         except Exception as e:
             item["resultado"] = f"falhou: {e}"[:400]
             log(f"{rotulo}: {item['resultado']} (mantida a figura existente)"); continue
         sufixo = "mix" if item["modo"] == "misto" else "car"
         nome = f"{data}-{item.get('n')}-{sufixo}.png"
         montar(item, caric).save(os.path.join(PASTA_IMG, nome), optimize=True)
-        cobrir(caric, W, H).save(os.path.join(PASTA_IMG, f"{data}-{item.get('n')}-car-original.png"), optimize=True)
         noticia["grafico"] = {"src": f"/assets/img/noticias/{nome}", "alt": item["alt"]}
         if item.get("fonte"):  # só no misto (fonte dos dados do gráfico); caricatura e objeto ficam sem legenda
             noticia["grafico"]["fonte"] = item["fonte"]

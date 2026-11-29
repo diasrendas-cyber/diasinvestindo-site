@@ -11,7 +11,8 @@
       "alt": "Caricatura de um protótipo de aparelho de inteligência artificial com braços e pernas, expressão determinada, segurando um martelo de juiz e uma pasta de processo diante de um tribunal, sobre fundo roxo, representando a ação da OpenAI contra a Apple (ilustração gerada com IA)",
       "fonte": "",
       "legenda_social": "OpenAI contra-ataca a Apple na Justiça e a acusa de roubar segredos e bloquear fornecedores. https://diasinvestindo.com.br/noticias/2026-11-27-openai-contra-ataca-apple-na-justica-e-a-acusa-de-roubar-segredos-e/",
-      "resultado": "falhou: GEMINI_API_KEY não configurada"
+      "gerador": "ElevenLabs (gemini-3.1-flash-image)",
+      "resultado": "ok: /assets/img/noticias/2026-11-28-4-car.png"
     }
   ]
 }
