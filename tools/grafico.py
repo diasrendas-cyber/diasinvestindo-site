@@ -49,7 +49,13 @@ def quadro(chapeu, titulo, subtitulo, fonte, area=(0.07, 0.15, 0.86, 0.55)):
     """Cria a figura com chapéu, título-conclusão, subtítulo, fonte e marca. Devolve (fig, ax)."""
     fig = plt.figure(figsize=(W, H), dpi=DPI)
     fig.patch.set_facecolor("white")
-    fig.text(0.05, 0.925, chapeu.upper(), fontsize=8.5, color=APAGADO, weight="semibold")
+    # primeira palavra do chapéu em destaque: negrito e no tamanho do título (pedido do editor, 30/11/2026)
+    partes = chapeu.upper().split(" ", 1)
+    t1 = fig.text(0.05, 0.93, partes[0], fontsize=17, color=TINTA, weight="bold")
+    if len(partes) > 1:
+        fig.canvas.draw()
+        x1 = fig.transFigure.inverted().transform(t1.get_window_extent())[1][0]
+        fig.text(x1 + 0.008, 0.93, partes[1], fontsize=8.5, color=APAGADO, weight="semibold")
     fig.text(0.05, 0.845, titulo, fontsize=17, color=TINTA, weight="bold")
     fig.text(0.05, 0.785, subtitulo, fontsize=9.5, color=APAGADO)
     # a fonte não é mais desenhada no gráfico (decisão do editor, 27/11/2026); fica só em verificacao/
