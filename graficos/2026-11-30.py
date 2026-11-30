@@ -35,7 +35,7 @@ if FOCUS[-1][1] is not None:
     ax.set_ylim(4.2, 5.6); ax.set_yticks([])
     ax.set_xlim(xs[0] - dt.timedelta(days=1.5), xs[-1] + dt.timedelta(days=1.5))
     ax.set_xticks(xs); ax.set_xticklabels([d.strftime("%d/%m") for d in xs], fontsize=11)
-    salvar(fig, "2026-11-30-1")
+    salvar(fig, "2026-11-30-1-v2")
 
 # 2) OPEP+ — linha do tempo dos próximos passos
 fig = moldura("Petróleo · Opep+", "Cotas de 2027 só em junho",
@@ -57,7 +57,7 @@ for d, quando, porque, cor, lado in eventos:
     ax.text(d, 0.62, quando, ha=ha, fontsize=14, weight="bold", color=TINTA if cor != AZUL else AZUL, va="bottom")
     ax.text(d, 1.05, porque, ha=ha, fontsize=11, color=AZUL if cor == AZUL else APAGADO, va="bottom", linespacing=1.3)
 ax.set_xticks([]); ax.set_yticks([])
-salvar(fig, "2026-11-30-2")
+salvar(fig, "2026-11-30-2-v2")
 
 # 3) CHINA — inclinação outubro x novembro contra a linha de 50
 fig, ax = quadro("China · PMI oficial de novembro", "Indústria segue abaixo de 50",
@@ -85,7 +85,7 @@ ax.set_xlim(-0.02, 1.02); ax.set_ylim(49.0, 50.8)
 ax.set_xticks([0, 1]); ax.set_xticklabels(["Outubro", "Novembro"], fontsize=12)
 ax.set_yticks([])
 ax.text(0.5, 49.1, "2º mês seguido abaixo de 50", ha="center", color=VERMELHO, fontsize=12, weight="bold")
-salvar(fig, "2026-11-30-3")
+salvar(fig, "2026-11-30-3-v2")
 
 # 4) AGENTES DE IA — grade de quadrados: 0,4% = 1 em cada 250
 fig = moldura("Inteligência artificial · comércio eletrônico", "Agentes de IA: 1 em cada 250 compras",
@@ -101,4 +101,4 @@ ax2 = fig.add_axes([0.71, 0.12, 0.26, 0.58]); ax2.axis("off")
 ax2.text(0, 0.92, "0,4%", fontsize=40, weight="bold", color=VERMELHO, va="top")
 ax2.text(0, 0.62, "das transações\n(e 0,2% do valor)", fontsize=13, color=TINTA, va="top", linespacing=1.3)
 ax2.text(0, 0.28, "Shopify: vendas por\nagentes 3,3 vezes\nas de um ano antes", fontsize=11.5, color=APAGADO, va="top", linespacing=1.3)
-salvar(fig, "2026-11-30-4")
+salvar(fig, "2026-11-30-4-v2")
