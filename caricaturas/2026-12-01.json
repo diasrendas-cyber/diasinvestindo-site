@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-01",
+  "itens": [
+    {
+      "slug": "2026-11-30-anthropic-adia-em-pelo-menos-seis-semanas-o-treino-do-proximo-modelo",
+      "n": 3,
+      "modo": "caricatura",
+      "pessoa": "Dario Amodei",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Dario Amodei, curly dark hair, round glasses, thoughtful and serious calm expression with slightly furrowed brows, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a dark crewneck sweater over a collared shirt, holding a large hourglass in one hand and raising a big pause symbol in the other. Left side: a modern data center building with rows of server racks in stark white and black. Right side: minimalist white and yellow vector icons representing AI safety and a pause in training a new model: a shield, a padlock, a calendar, a neural network and a checklist. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "alt": "Caricatura de Dario Amodei, presidente-executivo da Anthropic, com expressão séria, segurando uma ampulheta e um símbolo de pausa diante de um data center, com ícones de segurança de IA sobre fundo roxo (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Anthropic adia em pelo menos seis semanas o treino do seu próximo modelo de IA e propõe lei de segurança nos EUA. https://diasinvestindo.com.br/noticias/2026-11-30-anthropic-adia-em-pelo-menos-seis-semanas-o-treino-do-proximo-modelo/",
+      "resultado": "ok: /assets/img/noticias/2026-12-01-3-car.png"
+    },
+    {
+      "slug": "2026-11-30-amazon-planeja-vender-sistemas-com-seus-chips-de-ia-trainium-a-outras",
+      "n": 4,
+      "modo": "objeto",
+      "pessoa": "chip de IA Trainium",
+      "cor_fundo": "#2B2D42",
+      "prompt": "Stylized editorial caricature of an anthropomorphic AI computer chip with big confident eyes, a determined ambitious grin, raised eyebrows and glowing golden circuit lines across its square body, exaggerated metal pins like little feet, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid dark charcoal background (#2B2D42), one single flat background color. Wearing no clothing and holding a hand truck loaded with a tall server rack ready for delivery. Left side: a large data center building with cooling units and a loading dock in stark black and white. Right side: minimalist white and yellow vector icons representing AI chips sold to outside data centers, a globe, a delivery truck, a factory and an upward arrow, with a small crisp graphic badge reading \"TRAINIUM\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um chip de IA com rosto confiante empurrando um carrinho com um rack de servidores diante de um data center, representando o plano da Amazon de vender sistemas Trainium a outras empresas, sobre fundo grafite (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Amazon planeja vender sistemas com seus chips de IA Trainium a outras empresas a partir do fim de 2027. https://diasinvestindo.com.br/noticias/2026-11-30-amazon-planeja-vender-sistemas-com-seus-chips-de-ia-trainium-a-outras/",
+      "resultado": "ok: /assets/img/noticias/2026-12-01-4-car.png"
+    }
+  ]
+}

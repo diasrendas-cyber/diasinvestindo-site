@@ -1,14 +1,225 @@
 {
-  "atualizado": "30/11/2026",
+  "atualizado": "01/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "176.573",
-    "ibovVar": "-0,13%",
-    "dolar": "R$ 5,52",
-    "dolarVar": "-3,97%",
-    "data": "27/11/2026"
+    "ibov": "178.348",
+    "ibovVar": "+1,01%",
+    "dolar": "R$ 5,57",
+    "dolarVar": "+0,97%",
+    "data": "30/11/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "30/11/2026",
+      "publicado": "01/12/2026",
+      "titulo": "Caged: país abre só 3.271 vagas formais em outubro, o pior resultado para o mês desde 2020",
+      "resumo": "O saldo de empregos com carteira despencou ante as 92,1 mil vagas de outubro de 2025, com cortes na construção, na indústria e no agro.",
+      "texto": [
+        "O Brasil abriu apenas 3.271 vagas com carteira assinada em outubro, segundo o Novo Caged divulgado pelo Ministério do Trabalho e Emprego na segunda-feira (30). Foram 2.107.702 admissões e 2.104.431 desligamentos, o que deixou o saldo praticamente zerado. É o pior resultado para um mês de outubro desde 2020, quando começou a série atual, e fica muito abaixo das 92,1 mil vagas de outubro de 2025. As projeções do mercado ouvidas pela Reuters apontavam cerca de 77,5 mil postos.",
+        "Serviços (+28.289) e comércio (+12.595) ainda contrataram, mas construção civil (-15.486), indústria (-11.764) e agropecuária (-10.359) fecharam vagas. Analistas associam a perda de fôlego ao efeito acumulado dos juros altos, com a Selic em 13,75% ao ano, que encarece o crédito para empresas e consumidores. Em setembro, o saldo revisado havia sido de 123,8 mil vagas. De janeiro a outubro, o país criou 1.263.935 postos, também o menor volume para o período desde 2020.",
+        "O dado chega dois dias antes do PIB do terceiro trimestre, que o IBGE divulga na quarta-feira (2), e a pouco mais de uma semana da última reunião do Copom no ano, marcada para 9 de dezembro. Um mercado de trabalho mais fraco tende a aliviar a pressão sobre salários e preços, argumento que pesa na discussão sobre o rumo dos juros. Em 12 meses, o saldo de vagas formais caiu para 707,6 mil. A taxa de desemprego medida pela Pnad, porém, segue em 5,1%, a menor da série, sinal de que o desaquecimento ainda não chegou ao desemprego."
+      ],
+      "analise": [
+        "Para quem tem emprego com carteira, o recado não é de demissão em massa, e sim de um mercado que parou de abrir portas: em outubro, para cada contratação houve praticamente uma demissão. Na prática, isso reduz o poder de barganha em pedidos de aumento e torna a troca de emprego mais demorada. É hora de conferir se a reserva de emergência cobre de seis a doze meses de gastos essenciais, sobretudo para quem trabalha em construção, indústria ou agro, os setores que mais cortaram. Quem já tem parcelas longas de financiamento deve evitar novas dívidas antes de ter essa reserva formada.",
+        "Daqui para a frente, vale acompanhar o PIB de quarta e a decisão do Copom de 9 de dezembro: um emprego mais fraco reforça o argumento de quem defende juros menores em 2027, o que mexe com o rendimento da renda fixa pós-fixada e com o custo do crédito. Para quem guarda dinheiro em aplicações atreladas à Selic, a taxa segue alta por ora, mas uma queda futura reduz o rendimento nominal. Os artigos do site sobre reserva de emergência e Tesouro Direto ajudam a separar o dinheiro de curto prazo do de longo prazo, e o Simulador de Aposentadoria mostra o efeito de manter os aportes mesmo em anos de renda mais apertada."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "emprego",
+        "titulo": "Saldo de empregos formais em outubro",
+        "a": {
+          "rotulo": "Outubro de 2025",
+          "valor": "92,1 mil"
+        },
+        "b": {
+          "rotulo": "Outubro de 2026",
+          "valor": "3.271",
+          "nota": "pior outubro desde 2020"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/caged-brasil-cria-3-2-mil-vagas-formais-outubro/"
+        },
+        {
+          "nome": "Genial Analisa",
+          "url": "https://analisa.genialinvestimentos.com.br/macroeconomia-brasil/Economia-Emprego/"
+        },
+        {
+          "nome": "Melhor Investimento",
+          "url": "https://melhorinvestimento.net/noticias/caged-de-outubro-2026"
+        },
+        {
+          "nome": "Agora Litoral",
+          "url": "https://agoralitoral.com.br/2026/11/30/caged-indica-criacao-de-32-mil-vagas-formais-no-pais-em-outubro/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-01-1.png",
+        "alt": "Gráfico de inclinação: o saldo de empregos com carteira em outubro caiu de 92,1 mil vagas em 2025 para 3.271 em 2026, o pior outubro desde 2020; serviços e comércio ainda contrataram, enquanto construção, indústria e agropecuária fecharam vagas."
+      },
+      "slug": "2026-11-30-caged-pais-abre-so-3-271-vagas-formais-em-outubro-o-pior-resultado"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "30/11/2026",
+      "publicado": "01/12/2026",
+      "titulo": "Ibovespa sobe 1,01%, a 178.348 pontos, e fecha novembro com alta de 6,21%; dólar vai a R$ 5,57",
+      "resumo": "Foi o segundo melhor mês do ano para a bolsa, atrás só de janeiro, enquanto o dólar subiu 2,27% em novembro.",
+      "texto": [
+        "O Ibovespa subiu 1,01% na segunda-feira (30) e fechou aos 178.348 pontos, encerrando novembro com ganho de 6,21%. Foi o segundo melhor mês de 2026 para a bolsa brasileira, atrás apenas de janeiro, quando o índice avançou 12,56%. No ano, o acumulado chega a 10,69%. O dólar comercial, por outro lado, subiu 0,97% e terminou o dia a R$ 5,568, com alta de 2,27% no mês.",
+        "A bolsa ainda reflete o chamado efeito Trabuco: a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda levou o Ibovespa a saltar 6,07% em 26 de novembro. Na segunda, o otimismo com ações de tecnologia em Wall Street ajudou, e a Embraer subiu 4,99%, recuperando parte das perdas após a proposta dos EUA de tarifa de 10% sobre aviões brasileiros. No câmbio, pesaram o dólar mais forte no exterior e as remessas de dividendos de empresas, comuns no fim do ano. O Banco Central vendeu US$ 1,5 bilhão em leilões de linha, com compromisso de recompra, para reforçar a liquidez.",
+        "Dezembro começa com agenda carregada: o IBGE divulga o PIB do terceiro trimestre na quarta-feira (2), e o Copom faz sua última reunião do ano em 9 de dezembro, com a Selic hoje em 13,75%. O Caged de outubro, com só 3.271 vagas formais, acrescentou um sinal de desaceleração da economia. No câmbio, a demanda por remessas ao exterior costuma continuar até o fim do mês. A trajetória da bolsa também vai depender de como o novo ministro conduzir as contas públicas."
+      ],
+      "analise": [
+        "Um mês de alta forte é boa notícia para quem já tem ações ou fundos de índice, mas não muda a lógica de longo prazo: o Ibovespa foi de 164 mil a 178 mil pontos em menos de uma semana, prova de como o humor do mercado pode virar rápido. Quem decide entrar logo depois de uma disparada costuma comprar mais caro e se assustar na primeira queda. Aportes regulares, em valor fixo todo mês, diluem o preço médio e reduzem o peso de acertar o momento. Dinheiro com data marcada para ser usado nos próximos anos não deve depender da bolsa.",
+        "No câmbio, a alta de 2,27% em novembro lembra que o real segue volátil mesmo em mês de boas notícias domésticas. Para quem vai viajar ou tem gastos em dólar, comprar a moeda aos poucos reduz o risco de pegar o pior dia, e o Conversor de Moedas do site ajuda a calcular o custo em reais. Vale acompanhar o PIB de quarta e o Copom de 9 de dezembro, que podem mexer tanto na bolsa quanto no dólar. Para enxergar o efeito de aportes constantes ao longo de décadas, a Calculadora do Milhão mostra como os juros compostos pesam mais do que o dia da compra."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "bolsa",
+        "titulo": "Ibovespa: as maiores altas mensais de 2026",
+        "barras": [
+          {
+            "rotulo": "Janeiro",
+            "valor": 12.56
+          },
+          {
+            "rotulo": "Novembro",
+            "valor": 6.21,
+            "destaque": true
+          }
+        ],
+        "sufixo": "%",
+        "decimais": 2
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/"
+        },
+        {
+          "nome": "Hoje Diário",
+          "url": "https://hojediario.com/2026/12/01/bolsa-sobe-1-e-registra-melhor-desempenho-mensal-desde-janeiro/"
+        },
+        {
+          "nome": "Diário do Grande ABC (Estadão Conteúdo)",
+          "url": "https://www.dgabc.com.br/Noticia/4371630/dolar-sobe-0-95-com-exterior-e-termina-novembro-com-ganhos-de-2-27-"
+        },
+        {
+          "nome": "Ativo Virtual",
+          "url": "https://www.ativovirtual.com.br/avnews/artigos/dolar-sobe-227-em-novembro-e-fecha-a-r-55680"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-01-2.png",
+        "alt": "Gráfico de linha do Ibovespa de 19/11 a 30/11/2026: depois de cair a 164.090 pontos em 24/11, o índice saltou 6,07% em 26/11 com o efeito Trabuco e fechou novembro a 178.348 pontos, alta de 6,21% no mês."
+      },
+      "slug": "2026-11-30-ibovespa-sobe-1-01-a-178-348-pontos-e-fecha-novembro-com-alta-de-6-21"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "30/11/2026",
+      "publicado": "01/12/2026",
+      "titulo": "Anthropic adia em pelo menos seis semanas o treino do próximo modelo de IA e pede lei de segurança nos EUA",
+      "resumo": "Dario Amodei diz que o pré-treinamento passa de novembro para janeiro e que mais de 100 funcionários vão reforçar alinhamento e segurança.",
+      "texto": [
+        "A Anthropic, dona do assistente Claude, vai adiar em pelo menos seis semanas o pré-treinamento de sua próxima geração de modelos de inteligência artificial, que passa de novembro para janeiro. O anúncio foi feito na segunda-feira (30) pelo presidente-executivo Dario Amodei, no ensaio \"We Must Pace the Frontier, Part 2\". Segundo o texto, mais de 100 funcionários técnicos serão transferidos para trabalhos de alinhamento, segurança e salvaguardas, depois de dezenas já terem sido remanejados. O prazo pode ser estendido se as metas internas de segurança não forem cumpridas até janeiro.",
+        "Amodei afirma que a pausa não foi provocada por nenhum incidente de segurança, e sim pela decisão de reforçar a proteção dos pesos dos modelos e a qualidade do alinhamento. A empresa também passa a adotar uma espera de 14 dias antes de usar um modelo recém-treinado que avance a fronteira para ajudar a desenvolver sucessores mais capazes. O ensaio continua um texto publicado em setembro, no qual Amodei defendeu que os laboratórios de IA controlem o ritmo de avanço da tecnologia. O anúncio vem poucas semanas depois da estreia da Anthropic na bolsa, em novembro.",
+        "Além da pausa voluntária, Amodei propõe uma lei federal nos Estados Unidos baseada em cinco princípios, com testes obrigatórios feitos por agências do governo ou auditores licenciados e poder de bloquear lançamentos considerados arriscados. Entre as propostas está um limite de velocidade legal, com espera de 60 a 90 dias antes que um modelo muito mais capaz seja usado para criar o seguinte. O próprio executivo reconhece que não sabe o que é politicamente viável no Congresso. A medida aumenta a pressão sobre concorrentes como OpenAI e Google, que disputam o mesmo mercado corporativo, e pode atrasar a chegada de novos recursos aos clientes."
+      ],
+      "analise": [
+        "Para quem usa IA no trabalho, o adiamento não muda nada no curto prazo: os modelos atuais continuam disponíveis, e a pausa atinge apenas o próximo treinamento. O efeito prático é sobre o calendário de novidades: quem planeja ganhos de produtividade contando com um salto de capacidade em poucos meses deve trabalhar com as ferramentas que já existem. Para o investidor, o episódio lembra que empresas de IA têm custos e riscos regulatórios difíceis de prever, e que decisões de segurança podem mudar prazos de produto de uma hora para outra.",
+        "Vale acompanhar se outras empresas seguem a mesma linha e se o Congresso americano avança com alguma regra, porque leis de segurança tendem a elevar custos e a favorecer quem já tem escala. Quem tem exposição a tecnologia por meio de fundos ou BDRs deve olhar o peso desse setor na carteira e lembrar que concentrar o dinheiro em um único tema aumenta a oscilação. Diversificar entre classes de ativos e manter a reserva de emergência fora de aplicações voláteis continua sendo a base de qualquer plano, como mostram os artigos de finanças pessoais do site."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Pausa para segurança"
+      },
+      "fontes": [
+        {
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/30/anthropic-delaying-next-model-by-at-least-6-weeks-amodei-says/"
+        },
+        {
+          "nome": "Gizmodo",
+          "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921"
+        },
+        {
+          "nome": "Developers Digest",
+          "url": "https://www.developersdigest.tech/blog/anthropic-delays-next-model-pace-the-frontier-part-2"
+        },
+        {
+          "nome": "Trend & Ticker",
+          "url": "https://trendandticker.com/news/technology/2026-12-01/amodei-pace-the-frontier-part-2-anthropic-delays-pretraining"
+        },
+        {
+          "nome": "CASRAI",
+          "url": "https://casrai.org/news/anthropic-delays-next-frontier-model-pretraining-six-weeks-safety-2026"
+        }
+      ],
+      "slug": "2026-11-30-anthropic-adia-em-pelo-menos-seis-semanas-o-treino-do-proximo-modelo",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-01-3-car.png",
+        "alt": "Caricatura de Dario Amodei, presidente-executivo da Anthropic, com expressão séria, segurando uma ampulheta e um símbolo de pausa diante de um data center, com ícones de segurança de IA sobre fundo roxo (ilustração gerada com IA)"
+      }
+    },
+    {
+      "editoria": "Negócios",
+      "data": "30/11/2026",
+      "publicado": "01/12/2026",
+      "titulo": "Amazon planeja vender sistemas com seus chips de IA Trainium a outras empresas a partir do fim de 2027",
+      "resumo": "Hoje alugados só pela nuvem da AWS, os chips passariam a equipar data centers de terceiros, em disputa direta com a Nvidia.",
+      "texto": [
+        "A Amazon pretende vender sistemas prontos com seus chips de inteligência artificial Trainium para instalação em data centers de outras empresas a partir do fim de 2027, segundo reportagem publicada nos Estados Unidos no domingo (29). Hoje, o Trainium só pode ser usado por meio do aluguel de capacidade na nuvem da AWS, braço de computação da companhia. O presidente-executivo, Andy Jassy, já havia dito no fim de outubro que a empresa pretende dar esse passo no fim de 2027. Anthropic e OpenAI estão entre os clientes que já usam os chips da Amazon pela nuvem.",
+        "A mudança coloca a Amazon em concorrência direta com a Nvidia, que domina o mercado de processadores para IA. O negócio de chips próprios da Amazon cresce mais de 100% ao ano, e Jassy estimou, em carta a acionistas, que ele valeria cerca de US$ 50 bilhões por ano se a empresa vendesse os chips como um fabricante tradicional. A venda seria de sistemas completos, e não de processadores avulsos, o que facilita a instalação pelos clientes. Os chips são fabricados pela taiwanesa TSMC, e garantir volume suficiente na fábrica é apontado como o principal desafio.",
+        "Até a estreia das vendas, a Amazon precisa ampliar a produção e convencer empresas a trocar parte das compras de chips da Nvidia, hoje padrão no setor. Para os clientes, mais concorrência pode significar preços menores para treinar e rodar modelos de IA. A Nvidia, por sua vez, já enfrenta a ofensiva de outras gigantes de tecnologia que desenvolvem chips próprios. O plano ainda depende do ritmo de demanda por IA nos próximos dois anos e da capacidade de fabricação disponível."
+      ],
+      "analise": [
+        "A notícia interessa a quem investe em tecnologia, direta ou indiretamente por fundos e BDRs: se mais empresas passarem a fabricar e vender os próprios chips de IA, a margem de quem hoje domina o setor pode ser pressionada, e o preço das ações já embute expectativas altas de crescimento. Para o leitor, a lição é não tratar nenhuma empresa como vencedora garantida em um mercado que ainda muda rápido. Concentrar a carteira em poucas ações de um mesmo tema aumenta o risco de perdas grandes quando o cenário competitivo vira.",
+        "No dia a dia, mais concorrência na produção de chips tende a baratear a computação em nuvem, o que pode chegar ao preço de ferramentas de IA usadas por pequenas empresas e profissionais autônomos. Vale acompanhar se o plano se confirma até 2027 e se a fábrica dos chips consegue atender à demanda, apontada como o principal gargalo. Quem investe em ativos no exterior pode usar o Conversor de Moedas do site para entender quanto o câmbio pesa no resultado, lembrando que a variação do dólar soma um risco ao da própria ação."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "tecnologia",
+        "rotulo": "Venda de sistemas Trainium a terceiros",
+        "valor": "Fim de 2027"
+      },
+      "fontes": [
+        {
+          "nome": "TipRanks",
+          "url": "https://www.tipranks.com/news/amazon-gears-up-to-sell-trainium-externally-what-it-means-for-nvidia-and-google"
+        },
+        {
+          "nome": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/30/amazon-is-coming-for-nvidias-customers-with-its-own-trainium-ai-chips/"
+        },
+        {
+          "nome": "AI Weekly (TrendForce)",
+          "url": "https://aiweekly.co/alerts/amazon-to-sell-trainium-chips-to-outside-buyers-by-late-2027"
+        },
+        {
+          "nome": "VLSI",
+          "url": "https://www.vlsi.kr/en/amazon-trainium-direct-sales-nvidia-en/"
+        }
+      ],
+      "slug": "2026-11-30-amazon-planeja-vender-sistemas-com-seus-chips-de-ia-trainium-a-outras",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-01-4-car.png",
+        "alt": "Caricatura de um chip de IA com rosto confiante empurrando um carrinho com um rack de servidores diante de um data center, representando o plano da Amazon de vender sistemas Trainium a outras empresas, sobre fundo grafite (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "30/11/2026",
