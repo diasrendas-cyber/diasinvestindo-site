@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-02",
+  "itens": [
+    {
+      "slug": "2026-12-01-ibovespa-cai-2-08-a-174-631-pontos-e-dolar-sobe-a-r-5-59-no-primeiro",
+      "n": 1,
+      "modo": "misto",
+      "pessoa": "Luiz Carlos Trabuco Cappi",
+      "cor_fundo": "#D92323",
+      "prompt": "Stylized editorial caricature of Luiz Carlos Trabuco Cappi, an older Brazilian banker with short neatly combed white hair, rectangular glasses, a broad forehead and a calm, serious, measured expression as he speaks at a podium, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid bright red background (#D92323), one single flat background color. Wearing a dark navy suit, white shirt and a discreet tie, holding a closed blank folder of papers and a balance scale in perfect equilibrium. Left side: a classical government ministry building with columns in stark white and black. Right side: minimalist white and yellow vector icons representing a stock market chart line pointing down, a dollar coin, a balanced budget scale and a falling arrow. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-02-1.png",
+      "alt": "Caricatura de Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, com expressão séria, segurando uma pasta e uma balança em equilíbrio, sobre fundo vermelho, ao lado do gráfico do Ibovespa, que caiu 2,08% de 178.348 para 174.631 pontos em 01/12/2026 (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Ibovespa cai 2,08%, a 174.631 pontos, e dólar sobe a R$ 5,59 no 1º pregão de dezembro. https://diasinvestindo.com.br/noticias/2026-12-01-ibovespa-cai-2-08-a-174-631-pontos-e-dolar-sobe-a-r-5-59-no-primeiro/",
+      "resultado": "ok: /assets/img/noticias/2026-12-02-1-mix.png"
+    }
+  ]
+}

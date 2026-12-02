@@ -1,14 +1,262 @@
 {
-  "atualizado": "01/12/2026",
+  "atualizado": "02/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "178.348",
-    "ibovVar": "+1,01%",
-    "dolar": "R$ 5,57",
-    "dolarVar": "+0,97%",
-    "data": "30/11/2026"
+    "ibov": "174.631",
+    "ibovVar": "-2,08%",
+    "dolar": "R$ 5,59",
+    "dolarVar": "+0,33%",
+    "data": "01/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Mercados",
+      "data": "01/12/2026",
+      "publicado": "02/12/2026",
+      "titulo": "Ibovespa cai 2,08%, a 174.631 pontos, e dólar sobe a R$ 5,59 no primeiro pregão de dezembro",
+      "resumo": "A bolsa devolve parte dos ganhos de novembro com os juros americanos acima de 5% e um discurso de Trabuco sem medidas fiscais detalhadas.",
+      "texto": [
+        "O Ibovespa fechou a terça-feira, 1º de dezembro, em queda de 2,08%, aos 174.631 pontos, uma perda de 3.717 pontos em relação ao fechamento de segunda-feira. O dólar comercial subiu 0,33% e terminou o dia a R$ 5,5865. Entre as ações, a Localiza recuou 9,06% e o Itaú caiu 3,33%, enquanto petroleiras como a Petrobras avançaram com a alta de mais de 4% do petróleo. Com o resultado, o índice reduziu para 8,38% o ganho acumulado em 2026.",
+        "A queda veio depois de um novembro forte, em que a bolsa subiu 6,21%, e foi lida por analistas como realização de lucros. Pesou também o mercado americano: o rendimento do título de 10 anos do Tesouro dos EUA passou de 5% depois de dados de emprego acima do esperado, o que reforça a aposta numa nova alta de juros do Fed. No Brasil, Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, fez seu primeiro discurso público num almoço da Febraban, defendeu a responsabilidade fiscal, mas não detalhou medidas de corte de gastos.",
+        "O mercado acompanha nesta quarta-feira o PIB do terceiro trimestre, que o IBGE divulga com projeções de primeira queda trimestral desde 2021. Na próxima semana, o Copom decide a Selic, hoje em 13,75%, e o Federal Reserve também se reúne. Investidores esperam ainda a definição da equipe econômica de Trabuco e sinais concretos sobre o controle de gastos, temas que devem ditar o humor da bolsa e do câmbio em dezembro."
+      ],
+      "analise": [
+        "Um dia de queda forte logo depois de um mês de alta lembra por que a bolsa não é lugar para o dinheiro de curto prazo. Quem entrou em ações empolgado com os 6,21% de novembro viu parte do ganho sumir num único pregão, e esse vaivém tende a continuar enquanto o mercado não souber quem vai compor a equipe econômica e quais cortes de gastos virão. Para o orçamento doméstico, o ponto mais sensível é o câmbio: com o dólar perto de R$ 5,59, viagens, compras em sites estrangeiros e produtos importados continuam caros, e quem tem despesas em moeda estrangeira programadas faz bem em calcular o valor em reais com folga.",
+        "Daqui para a frente, três eventos concentram o risco: o PIB desta quarta e as reuniões do Copom e do Fed na próxima semana. Juros mais altos nos EUA costumam puxar o dólar para cima e encarecer o crédito no mundo todo, enquanto a Selic de 13,75% mantém a renda fixa pós-fixada como abrigo natural para a reserva de emergência. Antes de mexer na carteira por causa de um pregão, vale checar se a reserva está completa e se o prazo de cada investimento combina com o objetivo; o Conversor de Moedas do site ajuda a simular gastos em dólar, e a Calculadora do Milhão mostra o peso da constância no longo prazo."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "bolsa",
+        "titulo": "Ibovespa por pregão",
+        "pontos": [
+          [
+            "19/11",
+            166376
+          ],
+          [
+            "23/11",
+            164796
+          ],
+          [
+            "24/11",
+            164090
+          ],
+          [
+            "25/11",
+            166685
+          ],
+          [
+            "26/11",
+            176800
+          ],
+          [
+            "27/11",
+            176573
+          ],
+          [
+            "30/11",
+            178348
+          ],
+          [
+            "01/12",
+            174631
+          ]
+        ],
+        "decimais": 0,
+        "destaque": "-2,08% em 01/12"
+      },
+      "fontes": [
+        {
+          "nome": "O Reporter",
+          "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/dolar-sobe-5-59-ibovespa-cai-2-dados-eua"
+        },
+        {
+          "nome": "ACIARA",
+          "url": "https://aciara.com.br/dolar-fecha-ibovespa-tem-queda/"
+        },
+        {
+          "nome": "Misto Brasil",
+          "url": "https://mistobrasil.com/2026/12/01/ibovespa-recua-quase-2-e-dolar-sobe-a-r-5586-nesta-terca/"
+        },
+        {
+          "nome": "TMC",
+          "url": "https://tmc.com.br/economia/ibovespa-queda-trabuco-ajuste-fiscal-dezembro-2026/"
+        },
+        {
+          "nome": "StockAnalysis (Reuters)",
+          "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-02-1-mix.png",
+        "alt": "Caricatura de Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, com expressão séria, segurando uma pasta e uma balança em equilíbrio, sobre fundo vermelho, ao lado do gráfico do Ibovespa, que caiu 2,08% de 178.348 para 174.631 pontos em 01/12/2026 (ilustração gerada com IA)"
+      },
+      "slug": "2026-12-01-ibovespa-cai-2-08-a-174-631-pontos-e-dolar-sobe-a-r-5-59-no-primeiro"
+    },
+    {
+      "editoria": "Economia",
+      "data": "01/12/2026",
+      "publicado": "02/12/2026",
+      "titulo": "Indústria dos EUA cresce pelo 11º mês seguido, e índice de preços cai de 75,2 para 70,2",
+      "resumo": "O PMI de manufatura do ISM ficou em 55,4 em novembro, acima da projeção de 55,0, com mais encomendas e mais contratações.",
+      "texto": [
+        "O índice de gerentes de compras (PMI) da indústria dos Estados Unidos, calculado pelo Instituto de Gestão de Suprimentos (ISM), ficou em 55,4 pontos em novembro, pouco abaixo dos 55,5 de outubro e acima dos 55,0 esperados por economistas. Leituras acima de 50 indicam expansão, e esta é a 11ª alta mensal seguida da atividade industrial americana. As novas encomendas subiram de 55,5 para 56,9 pontos e o emprego, de 52,4 para 54,2, enquanto a produção recuou de 59,0 para 54,8, ainda em terreno de crescimento.",
+        "O componente de preços pagos pelas fábricas caiu de 75,2 para 70,2 pontos, a maior melhora entre os itens da pesquisa, mas segue em nível alto. Pelo levantamento, 44,3% das empresas disseram ter pago mais caro pelos insumos em novembro. O quadro combina demanda firme, contratações em alta e custos que ainda pressionam as margens, o que mantém o setor industrial como um dos motores da economia americana em 2026.",
+        "Uma indústria aquecida e com preços ainda altos reforça a expectativa de que o Federal Reserve, o banco central americano, eleve os juros em 0,25 ponto percentual na reunião da próxima semana. No mesmo dia da divulgação, o rendimento do título de 10 anos do Tesouro americano superou 5%, e o dólar ganhou força ante moedas emergentes, incluindo o real. Os próximos testes são o relatório oficial de emprego dos EUA e a própria decisão do Fed."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, um dado de fábrica nos EUA importa porque mexe com o preço do dinheiro no mundo. Se a economia americana segue forte e os preços não cedem rápido, o Fed tende a manter juros altos por mais tempo, e isso atrai capital para os títulos americanos, valoriza o dólar e encarece produtos importados aqui. Em outras palavras, parte do que acontece com o câmbio e com os juros futuros no Brasil é decidido lá fora, e o orçamento de quem tem gastos dolarizados sente isso primeiro.",
+        "O sinal mais útil do relatório é a queda do índice de preços, ainda que ele siga bem acima de 50: se a desaceleração continuar, o espaço para novas altas de juros nos EUA diminui. Até lá, quem planeja gastos em dólar pode diluir as compras de moeda ao longo do tempo em vez de concentrar tudo numa data, e quem investe deve lembrar que a renda fixa pós-fixada protege a reserva de emergência desses solavancos. O Conversor de Moedas do site ajuda a acompanhar quanto uma despesa em dólar custa em reais."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "cambio",
+        "titulo": "PMI da indústria dos EUA",
+        "valor": 55.4,
+        "min": 40,
+        "max": 65,
+        "faixa_min": 50,
+        "faixa_max": 65,
+        "rotulo_faixa": "expansão",
+        "rotulo": "nov/2026",
+        "decimais": 1
+      },
+      "fontes": [
+        {
+          "nome": "ISM (PR Newswire)",
+          "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+        },
+        {
+          "nome": "StockAnalysis (Reuters)",
+          "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
+        },
+        {
+          "nome": "Verified Investing",
+          "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/ism-manufacturing-november-2026"
+        },
+        {
+          "nome": "Reuters Morning Bid (SRN)",
+          "url": "https://srnnews.com/morning-bid-final-hurdles-of-wild-2026/"
+        },
+        {
+          "nome": "O Reporter",
+          "url": "https://oreporter.com/economia/dolar-sobe-ibovespa-cai-2-08-por-cento-1-dezembro-2026"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-02-2.png",
+        "alt": "Gráfico de inclinação de outubro para novembro de 2026 no ISM dos EUA: preços caem de 75,2 para 70,2; novas encomendas sobem de 55,5 para 56,9; emprego de 52,4 para 54,2; produção recua de 59,0 para 54,8."
+      },
+      "slug": "2026-12-01-industria-dos-eua-cresce-pelo-11o-mes-seguido-e-indice-de-precos-cai"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "01/12/2026",
+      "publicado": "02/12/2026",
+      "titulo": "Vale prevê produzir de 325 a 340 milhões de toneladas de minério em 2027 e investir até US$ 5,7 bilhões",
+      "resumo": "A projeção mantém o minério de ferro perto do volume deste ano, enquanto a mineradora amplia a aposta em cobre e níquel.",
+      "texto": [
+        "A Vale divulgou na terça-feira, 1º de dezembro, em fato relevante, suas projeções para 2027: a produção de minério de ferro deve ficar entre 325 milhões e 340 milhões de toneladas, contra cerca de 335 milhões previstos para 2026. Para o cobre, a estimativa é de 385 mil a 405 mil toneladas, acima das cerca de 380 mil deste ano, e para o níquel, de 185 mil a 205 mil toneladas. Os investimentos devem somar de US$ 5,3 bilhões a US$ 5,7 bilhões, com cerca de US$ 4,4 bilhões em manutenção e US$ 1,2 bilhão em expansão.",
+        "As projeções foram apresentadas no Vale Day, encontro anual da empresa com investidores em Nova York, num momento mais difícil para o minério, com estoques altos nos portos chineses e demanda menor das siderúrgicas da China. O custo caixa C1 do minério deve ficar entre US$ 22 e US$ 23,50 por tonelada em 2027, contra cerca de US$ 23,50 neste ano. A mineradora quer reduzir a dependência do minério, que responde por 69% do Ebitda previsto para 2026, enquanto o cobre responde por 26%.",
+        "No longo prazo, a Vale projeta produção de 340 milhões a 360 milhões de toneladas de minério a partir de 2030 e cerca de 1 milhão de toneladas de cobre em 2040, quando o metal deve responder por 35% do Ebitda. Os investimentos devem subir para cerca de US$ 6 bilhões por ano a partir de 2028, e cobre e níquel recebem US$ 1,8 bilhão já em 2027. Para os acionistas, as próximas referências são o balanço do quarto trimestre e a evolução do preço do minério na China, principal compradora."
+      ],
+      "analise": [
+        "A Vale está entre as empresas de maior peso no Ibovespa, por isso suas projeções interessam até a quem não tem a ação diretamente: quem investe em fundos de índice ou em previdência com parte em bolsa já tem exposição a ela. Uma produção de minério praticamente estável, num mercado chinês mais fraco, indica que o lucro dos próximos anos depende mais de preço e de custo do que de volume. Já a aposta em cobre é uma tentativa de ganhar espaço num metal ligado à transição energética, com retorno pensado para o longo prazo.",
+        "Para a pessoa física, o ponto é não confundir projeção com garantia: faixas de produção e de custo podem ser revistas, e o preço do minério oscila com a economia chinesa. Quem considera empresas cíclicas como as mineradoras deve olhar o tamanho dessa fatia na carteira e o prazo do dinheiro, deixando a reserva de emergência fora da bolsa. Dividendos também variam com o lucro; a Calculadora do Milhão e o Simulador de Aposentadoria do site ajudam a testar cenários de renda sem contar com um valor fixo."
+      ],
+      "arte": {
+        "tipo": "rosca",
+        "tema": "energia",
+        "titulo": "Ebitda da Vale em 2026",
+        "partes": [
+          {
+            "rotulo": "Minério de ferro",
+            "valor": 69
+          },
+          {
+            "rotulo": "Cobre",
+            "valor": 26
+          },
+          {
+            "rotulo": "Níquel e outros",
+            "valor": 5
+          }
+        ],
+        "sufixo": "%",
+        "centro": "69% minério"
+      },
+      "fontes": [
+        {
+          "nome": "Times Brasil (CNBC)",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/vale-preve-investir-ate-us-57-bilhoes-em-2027/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/infra/vale-atualiza-estimativas-de-producao-e-custos/"
+        },
+        {
+          "nome": "InvestNews (Bloomberg)",
+          "url": "https://investnews.com.br/negocios/vale-mantem-producao-de-minerio-de-ferro-estavel-apesar-de-cenario-mais-dificil-em-2027/"
+        },
+        {
+          "nome": "Brasil Mineral",
+          "url": "https://brasilmineral.com.br/noticias/investimentos-programados-para-2027-podem-alcancar-us-57-bilhoes"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-02-3.png",
+        "alt": "Gráfico das projeções de minério de ferro da Vale: cerca de 335 milhões de toneladas em 2026, de 325 a 340 milhões em 2027 e de 340 a 360 milhões a partir de 2030; produção fica estável em 2027."
+      },
+      "slug": "2026-12-01-vale-preve-produzir-de-325-a-340-milhoes-de-toneladas-de-minerio-em"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "01/12/2026",
+      "publicado": "02/12/2026",
+      "titulo": "OpenAI leva modelos de cibersegurança à AWS e oferece até US$ 25 milhões em créditos a clientes",
+      "resumo": "No re:Invent, a parceria com a Amazon traz o GPT-6 Cyber ao Bedrock e créditos de US$ 50 mil para empresas de serviços essenciais.",
+      "texto": [
+        "A OpenAI anunciou na terça-feira, 1º de dezembro, durante o re:Invent, conferência anual da Amazon Web Services (AWS), a ampliação da parceria com a nuvem da Amazon. O modelo de cibersegurança GPT-6 Cyber passa a ser oferecido no Amazon Bedrock, a plataforma de inteligência artificial da AWS, e a versão GPT-6.2 Cyber deve chegar em breve. A empresa vai financiar até US$ 25 milhões em créditos da AWS para clientes elegíveis de setores de serviços essenciais, com US$ 50 mil para cada empresa, válidos até 31 de março de 2027.",
+        "Segundo a OpenAI, em menos de seis meses no Bedrock seus modelos cresceram mais rápido que os de qualquer outro fornecedor da plataforma. O acordo inclui um programa conjunto de engenheiros que trabalham dentro das empresas clientes e a integração com o Continuum, serviço de segurança da AWS que combina modelos da OpenAI e da Anthropic para encontrar e priorizar falhas em software. A apresentação principal do evento foi conduzida pelo presidente-executivo da AWS, Matt Garman.",
+        "Na mesma conferência, a AWS apresentou o Ergo, modelo de IA com pesos abertos voltado a programação e a agentes, e o chip Trainium3SR, desenhado para acelerar as respostas dos modelos. Vários dos principais lançamentos chegam em versão de testes, e os créditos valem apenas para clientes que atendam aos critérios do programa. Para as empresas, a disputa entre as nuvens pelos modelos mais avançados tende a ampliar as opções e a pressionar os preços dos serviços de IA."
+      ],
+      "analise": [
+        "Para quem não é empresa, o anúncio parece distante, mas mostra para onde vai o dinheiro da tecnologia: segurança digital feita com IA. Golpes e invasões ficam mais sofisticados com a própria IA, e bancos, corretoras e serviços essenciais estão entre os primeiros a adotar essas ferramentas para proteger sistemas e dados de clientes. O leitor se beneficia quando a instituição onde guarda o dinheiro investe em defesa, mas a primeira linha de proteção continua sendo pessoal: verificação em duas etapas, senhas diferentes e desconfiança de links e de pedidos urgentes de transferência.",
+        "Do lado do investimento, a corrida entre Amazon, OpenAI, Anthropic e outras gigantes por clientes de IA tem movimentado bolsas no mundo todo e produzido ações muito voláteis. Quem se interessa pelo tema pode ter exposição indireta por fundos de ações internacionais, mas sempre com uma fatia que caiba no perfil de risco e depois de montada a reserva de emergência. Entusiasmo com uma tecnologia não garante lucro para quem compra a ação, e a Calculadora do Milhão do site mostra como a constância dos aportes pesa mais do que acertar a moda do momento."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "IA na defesa digital"
+      },
+      "fontes": [
+        {
+          "nome": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        },
+        {
+          "nome": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+        },
+        {
+          "nome": "insideAI News",
+          "url": "https://insideai.news/news/artificial-intelligence/aws-reinvent-2026-announcements/16401/"
+        },
+        {
+          "nome": "ITPro",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-02-4.png",
+        "alt": "Número em destaque: a OpenAI financia até US$ 25 milhões em créditos da AWS, com US$ 50 mil por empresa elegível, o que atende até 500 empresas, com validade até 31/03/2027."
+      },
+      "slug": "2026-12-01-openai-leva-modelos-de-ciberseguranca-a-aws-e-oferece-ate-us-25"
+    },
     {
       "editoria": "Economia",
       "data": "30/11/2026",
