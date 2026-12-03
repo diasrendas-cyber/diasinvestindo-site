@@ -1,14 +1,226 @@
 {
-  "atualizado": "02/12/2026",
+  "atualizado": "03/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "174.631",
-    "ibovVar": "-2,08%",
+    "ibov": "172.625",
+    "ibovVar": "-1,15%",
     "dolar": "R$ 5,59",
-    "dolarVar": "+0,33%",
-    "data": "01/12/2026"
+    "dolarVar": "+0,01%",
+    "data": "02/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "02/12/2026",
+      "publicado": "03/12/2026",
+      "titulo": "PIB cai 0,4% no 3º trimestre e interrompe sequência de 20 altas, com serviços em queda",
+      "resumo": "A economia brasileira encolhe pela primeira vez desde 2021, um recuo maior que o esperado, puxado por serviços, comércio, consumo das famílias e investimentos.",
+      "texto": [
+        "O Produto Interno Bruto do Brasil recuou 0,4% no terceiro trimestre de 2026 em relação ao segundo, já descontados os efeitos sazonais, segundo o IBGE, que divulgou os dados na quarta-feira (2). É a primeira queda nessa comparação desde o segundo trimestre de 2021 e encerra uma sequência de 20 trimestres seguidos de crescimento. Os analistas consultados pela Reuters esperavam recuo menor, de 0,3%. Frente ao mesmo trimestre de 2025, a economia ainda cresceu 1,1%, e em quatro trimestres a alta acumulada é de 2%.",
+        "O peso maior veio dos serviços, que encolheram 0,4% e tiveram a primeira queda desde o segundo trimestre de 2020, com destaque para o comércio, que caiu 1,3%. A indústria avançou 1% e a agropecuária subiu 0,6%, mas não compensaram o setor que responde pela maior parte da economia. Pelo lado da demanda, o consumo das famílias caiu 0,1%, os investimentos em máquinas, equipamentos e construção recuaram 0,7% e o consumo do governo subiu 0,3%. O IBGE também revisou o crescimento do segundo trimestre, de 0,5% para 0,3%.",
+        "O resultado chega a uma semana da última reunião do Copom no ano, marcada para 9 de dezembro, com a Selic em 13,75% ao ano. Analistas ouvidos pela imprensa avaliam que os juros altos já pesam sobre a atividade e que o dado reforça as apostas de cortes na taxa em 2027. A dúvida agora é se o quarto trimestre trará nova queda, o que configuraria a chamada recessão técnica. No mercado, a bolsa reagiu em baixa no mesmo dia, enquanto o dólar ficou praticamente estável."
+      ],
+      "analise": [
+        "Para quem cuida do próprio dinheiro, um PIB em queda costuma chegar ao bolso pelo emprego e pela renda, com alguns meses de atraso: empresas que vendem menos contratam menos e seguram reajustes. Por isso o momento pede atenção redobrada à reserva de emergência, idealmente aplicada em um título pós-fixado de liquidez diária, e cautela com novas parcelas longas. O recuo do comércio e do consumo das famílias mostra que o crédito caro já está mudando o comportamento de quem compra, e essa é a hora de renegociar dívidas de juros altos, antes de assumir outras.",
+        "Daqui para a frente, vale acompanhar a decisão do Copom de 9 de dezembro e, principalmente, a sinalização sobre 2027. Se a atividade continuar fraca, cresce a chance de a Selic começar a cair, o que reduz aos poucos o rendimento de quem está no Tesouro Selic e em CDBs pós-fixados e muda a conta entre pós-fixados, prefixados e títulos atrelados à inflação. Não é motivo para mexer na carteira por impulso: o artigo sobre Tesouro IPCA e o Simulador de Aposentadoria do site ajudam a ver como diferentes taxas afetam um plano de longo prazo."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "fiscal",
+        "titulo": "PIB do 3º trimestre",
+        "a": {
+          "rotulo": "Esperado",
+          "valor": "-0,3%",
+          "nota": "projeção de analistas"
+        },
+        "b": {
+          "rotulo": "Realizado",
+          "valor": "-0,4%",
+          "nota": "ante o 2º trimestre"
+        },
+        "nota": "Primeira queda desde 2021"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil (via BS9)",
+          "url": "https://www.bs9.com.br/brasil/2026/12/02/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge.html"
+        },
+        {
+          "nome": "O Globo (via Tribuna do Sertão)",
+          "url": "https://www.tribunadosertao.com.br/financas/2026/12/02/1034913-pib-do-brasil-recua-04-no-terceiro-trimestre-primeira-queda-em-cinco-anos"
+        },
+        {
+          "nome": "Portal Terra da Luz",
+          "url": "https://portalterradaluz.com.br/economia-negocios/economia-pib-cai-04-e-interrompe-20-trimestres-de-alta/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-115-e-fecha-na-minima-com-pib-pior-que-o-esperado-dolar-fica-estavel-a-r-558/"
+        },
+        {
+          "nome": "Campo Grande News",
+          "url": "https://www.campograndenews.com.br/economia/dolar-fecha-praticamente-estavel-em-dia-marcado-por-retracao-da-economia"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-03-1.png",
+        "alt": "Gráfico de barras do PIB do 3º trimestre de 2026 por setor ante o 2º trimestre: indústria +1%, agropecuária +0,6% e serviços -0,4%, a primeira queda dos serviços desde 2020, levando o PIB a -0,4%"
+      },
+      "slug": "2026-12-02-pib-cai-0-4-no-3o-trimestre-e-interrompe-sequencia-de-20-altas-com"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "02/12/2026",
+      "publicado": "03/12/2026",
+      "titulo": "Ibovespa cai 1,15%, a 172.625 pontos, após PIB fraco, e Magalu despenca 11,13%",
+      "resumo": "A bolsa perde mais de 5,7 mil pontos em dois pregões, com o varejo na liderança das quedas, enquanto o dólar fecha quase estável a R$ 5,587.",
+      "texto": [
+        "O Ibovespa fechou a quarta-feira (2) em queda de 1,15%, aos 172.625,31 pontos, no menor nível do dia. Somado ao recuo de 2,08% da véspera, o índice perdeu 5.723 pontos em dois pregões, ou 3,21% desde o fechamento de 178.348 pontos de 30 de novembro. As ações do varejo lideraram as perdas, e a Magazine Luiza caiu 11,13%. O dólar comercial terminou praticamente estável, com alta de 0,01%, cotado a R$ 5,5873.",
+        "O gatilho foi o PIB do terceiro trimestre, que recuou 0,4% e veio pior que a projeção de queda de 0,3%, reforçando a leitura de que os juros altos já esfriam o consumo. Empresas que dependem do crédito e da renda das famílias, como varejistas, foram as mais vendidas. No câmbio, o Banco Central fez leilões de linha, venda de dólares com compromisso de recompra, de até US$ 2 bilhões, operação comum no fim do ano, quando cresce o envio de lucros ao exterior. O movimento ajudou a conter a moeda americana.",
+        "Os investidores também acompanham a transição na Fazenda: o ministro Dario Durigan disse que as decisões da pasta até o fim do ano serão compartilhadas com Luiz Carlos Trabuco, que assume o cargo em janeiro. O mercado espera detalhes do plano fiscal da nova equipe. Na próxima semana, o Copom decide a Selic, hoje em 13,75% ao ano, e o Federal Reserve também anuncia sua decisão sobre os juros americanos, dois eventos que costumam mexer com a bolsa e o câmbio."
+      ],
+      "analise": [
+        "Quedas fortes em poucos dias assustam, mas para quem investe aos poucos e com prazo longo elas mudam pouco o plano: o que pesa no resultado final é o tempo de aplicação e a regularidade dos aportes, como mostra o artigo do site sobre juros compostos. O tombo da Magazine Luiza ilustra outro ponto prático: ações de empresas muito sensíveis a juros e consumo oscilam mais, e concentrar o patrimônio em poucos papéis desse tipo aumenta o risco de perdas grandes num único dia. Diversificar entre renda fixa, ações de setores diferentes e reserva em liquidez diária reduz esse efeito.",
+        "Para as próximas semanas, os sinais mais importantes são a decisão do Copom de 9 de dezembro e as primeiras medidas da nova equipe econômica, porque juros e contas públicas definem o humor da bolsa e do câmbio. Quem tem viagem ou compras em dólar programadas pode acompanhar a cotação com o Conversor de Moedas do site e dividir a compra em etapas, em vez de tentar acertar o melhor dia. E vale lembrar que a reserva de emergência não deve ficar em ações: dinheiro que pode ser necessário a qualquer momento precisa estar onde a oscilação diária não obriga a vender no prejuízo."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "bolsa",
+        "rotulo": "Ibovespa em 02/12/2026",
+        "valor": "172.625",
+        "variacao": "-1,15%",
+        "secundarios": [
+          {
+            "rotulo": "Dólar comercial",
+            "valor": "R$ 5,587",
+            "variacao": "+0,01%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-115-e-fecha-na-minima-com-pib-pior-que-o-esperado-dolar-fica-estavel-a-r-558/"
+        },
+        {
+          "nome": "O Reporter",
+          "url": "https://oreporter.com/materia/dolar-fecha-estavel-ibovespa-cai-115-apos-queda-pib-dezembro-2026"
+        },
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/ibovespa-hoje-2-dezembro-pib-magalu-mglu3/"
+        },
+        {
+          "nome": "Campo Grande News",
+          "url": "https://www.campograndenews.com.br/economia/dolar-fecha-praticamente-estavel-em-dia-marcado-por-retracao-da-economia"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-03-2.png",
+        "alt": "Gráfico de linha do Ibovespa de 26/11 a 02/12/2026: depois de 178.348 pontos em 30/11, o índice cai para 174.631 em 01/12 e 172.625 em 02/12, perda de 5.723 pontos em dois pregões"
+      },
+      "slug": "2026-12-02-ibovespa-cai-1-15-a-172-625-pontos-apos-pib-fraco-e-magalu-despenca"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "02/12/2026",
+      "publicado": "03/12/2026",
+      "titulo": "Tencent, Alibaba e ByteDance desviam parte da verba de chips da Nvidia para fornecedores chineses",
+      "resumo": "Após os EUA apertarem as restrições, as gigantes chinesas redirecionam orçamentos de 2027 para chips locais; a Tencent avalia mudar até metade de um plano de pelo menos 30 bilhões de iuanes.",
+      "texto": [
+        "As chinesas Tencent, Alibaba e ByteDance estão redirecionando parte dos orçamentos de 2027 para chips e serviços de computação da Nvidia a alternativas domésticas, segundo reportagem exclusiva da Reuters publicada na terça e na quarta-feira, com base em fontes que pediram anonimato. A Tencent, que planejava gastar pelo menos 30 bilhões de iuanes (cerca de US$ 4,2 bilhões) com chips da Nvidia no próximo ano, avalia transferir até metade desse valor para fornecedores locais. A Alibaba deve fazer ajuste parecido e ampliar o uso dos chips da sua unidade T-Head. A ByteDance pretende gastar mais com processadores próprios e seguir comprando de Huawei e Cambricon.",
+        "A mudança é resposta ao endurecimento das regras dos Estados Unidos no mês passado, que restringiram o acesso de empresas chinesas à computação mais avançada da Nvidia, inclusive em centros de dados fora da China. Sem a garantia de que poderão continuar alugando ou comprando esse poder de processamento, as empresas preferem reduzir a dependência de um fornecedor sujeito a decisões de Washington. A Huawei deve continuar como principal fornecedora chinesa de chips de inteligência artificial em 2027. A Nvidia não comentou o assunto.",
+        "O movimento acontece enquanto o presidente-executivo da Nvidia, Jensen Huang, é cobrado no Congresso americano sobre o desvio de chips para a China e tem depoimento público marcado no Senado nesta quinta-feira (3). Para a Nvidia, a China já vinha perdendo peso nas vendas por causa das restrições, e a migração dos grandes clientes chineses tende a tornar essa perda mais duradoura. Para as empresas chinesas, o desafio é treinar e rodar modelos de IA com chips locais que ainda ficam atrás dos americanos em desempenho."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, a notícia importa porque muitos fundos globais, BDRs e ETFs de tecnologia têm Nvidia e outras fabricantes de chips entre as maiores posições. Quando um mercado do tamanho da China começa a migrar para fornecedores locais por decisão política, a receita futura dessas empresas passa a depender menos de demanda e mais de regras de exportação, um risco difícil de prever. Quem tem esse tipo de investimento deveria saber quanto da carteira está concentrado em poucas empresas do mesmo setor e se esse peso combina com o risco que aceita correr.",
+        "O que acompanhar daqui para a frente são os próximos passos de Washington e Pequim sobre chips e os resultados trimestrais das fabricantes, que mostram se a perda na China está sendo compensada por outros clientes. Para quem investe em dólar, há ainda o efeito do câmbio, que pode somar ou subtrair do resultado; o Conversor de Moedas do site ajuda a dimensionar essa parte. Tecnologia pode ter lugar numa carteira de longo prazo, mas como uma fatia entre várias, e nunca com o dinheiro da reserva de emergência."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "tecnologia",
+        "titulo": "Chips de IA na China"
+      },
+      "fontes": [
+        {
+          "nome": "Reuters (via KELO)",
+          "url": "https://kelo.com/2026/12/01/exclusive-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say/"
+        },
+        {
+          "nome": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
+        },
+        {
+          "nome": "ActuIA",
+          "url": "https://www.actuia.com/veille/2026-12-02/"
+        }
+      ],
+      "slug": "2026-12-02-tencent-alibaba-e-bytedance-desviam-parte-da-verba-de-chips-da-nvidia",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-03-3-car.png",
+        "alt": "Caricatura de um chip de inteligência artificial com selo da Nvidia, de expressão preocupada, segurando uma carteira da qual moedas escorrem para chips rivais, sobre fundo roxo, ilustrando a migração de orçamentos de Tencent, Alibaba e ByteDance para fornecedores chineses (ilustração gerada com IA)"
+      }
+    },
+    {
+      "editoria": "Economia",
+      "data": "02/12/2026",
+      "publicado": "03/12/2026",
+      "titulo": "Setor privado dos EUA cria 76 mil vagas em novembro, abaixo dos 80 mil esperados, diz ADP",
+      "resumo": "O relatório da ADP mostra contratações moderadas e revisa para baixo o dado de outubro, às vésperas do payroll oficial e da decisão do Fed.",
+      "texto": [
+        "As empresas privadas dos Estados Unidos abriram 76 mil vagas em novembro, segundo o relatório nacional de emprego da ADP divulgado na quarta-feira (2). O número ficou um pouco abaixo dos 80 mil postos esperados pelos economistas consultados pela Reuters. A ADP também revisou o resultado de outubro, de 86 mil para 67 mil vagas. Mesmo com a revisão, novembro mostra contratações um pouco mais fortes do que as do mês anterior.",
+        "O relatório da ADP é acompanhado como prévia do mercado de trabalho americano, embora nem sempre antecipe bem os números oficiais. Um ritmo moderado de contratações indica que a economia dos EUA segue crescendo sem aquecimento excessivo no emprego. Esse equilíbrio pesa nas decisões do Federal Reserve, que olha emprego e inflação para definir os juros. Na mesma semana, o índice de atividade da indústria americana mostrou o 11º mês seguido de expansão.",
+        "O próximo passo é o relatório oficial de emprego do Departamento do Trabalho, o payroll, que sai na sexta-feira (4) e costuma ter mais peso nos mercados. Na semana seguinte, o Federal Reserve anuncia sua decisão sobre os juros, e o mercado espera uma alta de 0,25 ponto percentual. Juros mais altos nos EUA tendem a atrair recursos para o dólar, o que pode pressionar o câmbio em países como o Brasil."
+      ],
+      "analise": [
+        "Os números do emprego americano parecem distantes, mas chegam ao leitor brasileiro pelo câmbio. Se o mercado de trabalho dos EUA segue firme, o Federal Reserve tem mais espaço para subir os juros, o que torna as aplicações em dólar mais atraentes e pode encarecer a moeda aqui. Isso afeta quem tem viagem marcada, compras em sites estrangeiros ou parcelas atreladas ao dólar, e também o preço de produtos importados no orçamento doméstico.",
+        "Para a semana que vem, a combinação de payroll na sexta e decisões do Fed e do Copom no mesmo período pode trazer oscilações fortes no câmbio. Quem precisa de moeda estrangeira pode comprar aos poucos, em vez de concentrar tudo num dia, e acompanhar a cotação no Conversor de Moedas do site. Para quem investe, a diferença entre os juros do Brasil e dos EUA é um dos fatores que movem o real; vale entender esse mecanismo antes de qualquer decisão, sem tentar adivinhar a próxima alta ou queda do dólar."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "emprego",
+        "titulo": "Vagas no setor privado dos EUA (mil)",
+        "barras": [
+          {
+            "rotulo": "Outubro (revisado)",
+            "valor": 67
+          },
+          {
+            "rotulo": "Novembro",
+            "valor": 76,
+            "destaque": true
+          },
+          {
+            "rotulo": "Esperado p/ nov.",
+            "valor": 80
+          }
+        ],
+        "decimais": 0
+      },
+      "fontes": [
+        {
+          "nome": "Reuters (via Terra)",
+          "url": "https://www.terra.com.br/economia/eua-tem-aumento-moderado-do-emprego-no-setor-privado-em-novembro-diz-adp,561497356a8725a602c8cbf191d6daa6j2xe52jp.html"
+        },
+        {
+          "nome": "CNN Brasil (Estadão Conteúdo)",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/setor-privado-dos-estados-unidos-cria-76-mil-empregos-em-novembro/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/criacao-de-vagas-no-setor-privado-dos-eua-sobe-como-esperado-em-novembro-diz-adp/"
+        },
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/ibovespa-hoje-2-dezembro-pib-magalu-mglu3/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-03-4.png",
+        "alt": "Gráfico de pontos com as vagas criadas no setor privado dos EUA segundo a ADP: outubro revisado de 86 mil para 67 mil e novembro com 76 mil, abaixo dos 80 mil esperados"
+      },
+      "slug": "2026-12-02-setor-privado-dos-eua-cria-76-mil-vagas-em-novembro-abaixo-dos-80-mil"
+    },
     {
       "editoria": "Mercados",
       "data": "01/12/2026",
