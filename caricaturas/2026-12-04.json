@@ -1,0 +1,17 @@
+{
+  "data": "2026-12-04",
+  "itens": [
+    {
+      "slug": "2026-12-01-aws-passa-a-instalar-o-claude-da-anthropic-dentro-dos-data-centers",
+      "n": 4,
+      "modo": "objeto",
+      "pessoa": "rack de servidores de IA",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of an anthropomorphic AI server rack with friendly confident eyes, a calm proud smile and glowing status lights on its front panel, exaggerated cooling vents and blinking cables like hair, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing no clothing and holding a large golden key in one hand and a closed padlock in the other. Left side: a corporate office building with an open loading door leading into a private data center room in stark black and white. Right side: minimalist white and yellow vector icons representing private on-premises artificial intelligence for banks, hospitals and government, a shield, a lock, a cloud with a down arrow and a server, with a small crisp graphic badge reading \"CLAUDE\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um rack de servidores de inteligência artificial com rosto sorridente, segurando uma chave e um cadeado, ao lado de um prédio com uma sala de data center privada e ícones de bancos, hospitais e governo, em fundo roxo (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "AWS passa a instalar o Claude, da Anthropic, nos data centers dos clientes. https://diasinvestindo.com.br/noticias/2026-12-01-aws-passa-a-instalar-o-claude-da-anthropic-dentro-dos-data-centers/",
+      "resultado": "ok: /assets/img/noticias/2026-12-04-4-car.png"
+    }
+  ]
+}

@@ -1,14 +1,267 @@
 {
-  "atualizado": "03/12/2026",
+  "atualizado": "04/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "172.625",
-    "ibovVar": "-1,15%",
-    "dolar": "R$ 5,59",
-    "dolarVar": "+0,01%",
-    "data": "02/12/2026"
+    "ibov": "170.703",
+    "ibovVar": "-1,11%",
+    "dolar": "R$ 5,69",
+    "dolarVar": "+1,77%",
+    "data": "03/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Mercados",
+      "data": "03/12/2026",
+      "publicado": "04/12/2026",
+      "titulo": "Ibovespa cai 1,11%, a 170.703 pontos, e dólar sobe 1,77%, a R$ 5,69, com dúvida fiscal",
+      "resumo": "A bolsa teve a terceira queda seguida e o dólar fechou na máxima do dia, com o mercado à espera dos detalhes da nova etapa do ajuste fiscal.",
+      "texto": [
+        "O Ibovespa fechou a quinta-feira (3) em queda de 1,11%, aos 170.703,08 pontos, na terceira sessão seguida de perdas. No pior momento do dia, o índice chegou a 169.997,65 pontos, e o volume negociado somou cerca de R$ 26,4 bilhões. O dólar comercial subiu 1,77% e terminou cotado a R$ 5,6864, no ponto mais alto da sessão, acumulando alta de 3,10% na semana. Em três pregões, a bolsa perdeu 7.645 pontos, ou 4,29%, desde os 178.348 pontos de 30 de novembro.",
+        "O principal foco de tensão foi a política fiscal. Uma reportagem do jornal O Estado de S. Paulo afirmou que o presidente Lula teria desistido de limitar o crescimento dos gastos com saúde e educação na nova etapa do ajuste, e a Secretaria de Comunicação negou a informação no mesmo dia, mas o mercado não devolveu a alta do dólar. Investidores também esperam a definição da equipe econômica, já que Luiz Carlos Trabuco assume o Ministério da Fazenda em janeiro. No exterior, o índice do dólar contra moedas fortes subiu com a aposta de nova alta de juros nos Estados Unidos, e a produção industrial brasileira de outubro, com recuo de 0,2%, reforçou o quadro de economia fraca.",
+        "A agenda dos próximos dias é carregada. Nesta sexta-feira (4) sai o relatório oficial de emprego dos Estados Unidos, e na próxima semana o Federal Reserve decide os juros americanos, com expectativa de alta de 0,25 ponto. No Brasil, o Copom anuncia a Selic, hoje em 13,75% ao ano, em 9 de dezembro. O detalhamento da segunda etapa do ajuste fiscal tende a ditar o rumo do câmbio e dos juros futuros até o fim do ano."
+      ],
+      "analise": [
+        "Um dólar perto de R$ 5,69 chega ao bolso por caminhos diferentes. Viagens, compras em sites estrangeiros e produtos importados ficam mais caros quase de imediato, e, se a alta durar, parte dela passa para os preços de alimentos, combustíveis e eletrônicos. Para quem tem despesa futura em moeda estrangeira, como uma viagem já marcada, o movimento mostra o risco de deixar a compra toda para a última hora: dividir a aquisição em várias datas suaviza o efeito de dias de pico como o desta quinta. Na bolsa, três quedas seguidas lembram que dinheiro com prazo curto não deve ficar em ações, porque oscilações de 4% em poucos dias são comuns.",
+        "O que acompanhar agora é o conteúdo do novo pacote fiscal e a reação dos juros futuros, que influenciam as taxas do Tesouro prefixado e do Tesouro IPCA+. Momentos de tensão costumam abrir taxas mais altas nesses títulos, mas também trazem mais oscilação no preço para quem precisar vender antes do vencimento; por isso, a escolha deve partir do prazo de cada objetivo, não da manchete do dia. Para simular quanto uma despesa em dólar ou euro pesa no orçamento, o Conversor de Moedas do site usa a cotação oficial do Banco Central, e os artigos sobre Tesouro Direto explicam a diferença entre os títulos."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "bolsa",
+        "titulo": "Ibovespa por pregão",
+        "pontos": [
+          [
+            "26/11",
+            176800
+          ],
+          [
+            "27/11",
+            176573
+          ],
+          [
+            "30/11",
+            178348
+          ],
+          [
+            "01/12",
+            174631
+          ],
+          [
+            "02/12",
+            172625
+          ],
+          [
+            "03/12",
+            170703
+          ]
+        ],
+        "decimais": 0,
+        "destaque": "-1,11% em 03/12"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil (via Tribuna do Sertão)",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/03/1036607-dolar-dispara-177-e-fecha-a-r-568-em-dia-de-tensao-fiscal"
+        },
+        {
+          "nome": "Brasil 247 (com Reuters)",
+          "url": "https://brasil247.com/economia/ibovespa-cai-111-com-mercado-a-espera-de-novo-pacote-fiscal-do-governo"
+        },
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/03/1036535-dolar-fecha-em-alta-de-177-cotado-a-r-568-com-juros-nos-eua-e-novo-pacote-fiscal-no-radar"
+        },
+        {
+          "nome": "BM&C News",
+          "url": "https://bmcnews.com.br/economia/dolar-dispara-177-e-fecha-a-r-568-em-dia-de-tensao-fiscal/"
+        },
+        {
+          "nome": "Brasil Inovador",
+          "url": "https://brasilinovador.com.br/ibovespa-recua-111-e-dolar-atinge-r-568-diante-de-impasse-fiscal-e-retracao-industrial-no-brasil/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/03/por-que-dolar-subiu-mesmo-com-desmentido-governo"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-04-1.png",
+        "alt": "Gráfico de linha do Ibovespa por pregão de 26/11 a 03/12/2026: o índice sobe a 178.348 pontos em 30/11 e cai em três pregões seguidos até 170.703 pontos em 03/12 (-1,11% no dia), perda de 7.645 pontos, ou 4,29%."
+      },
+      "slug": "2026-12-03-ibovespa-cai-1-11-a-170-703-pontos-e-dolar-sobe-1-77-a-r-5-69-com"
+    },
+    {
+      "editoria": "Economia",
+      "data": "03/12/2026",
+      "publicado": "04/12/2026",
+      "titulo": "Produção industrial cai 0,2% em outubro e volta a ficar abaixo do nível pré-pandemia",
+      "resumo": "A indústria acumula perda de 4,5% desde maio, e o IBGE associa a fraqueza aos juros altos, que encarecem o crédito.",
+      "texto": [
+        "A produção industrial brasileira caiu 0,2% em outubro na comparação com setembro, informou o IBGE na quinta-feira (3). Frente a outubro de 2025, o recuo foi de 2,8%, com queda em 17 dos 25 ramos pesquisados. No mês, 15 das 25 atividades produziram menos, e a indústria voltou a operar abaixo do patamar de fevereiro de 2020, anterior à pandemia, algo que não acontecia desde maio de 2024. Desde maio, a perda acumulada chega a 4,5%.",
+        "As maiores pressões vieram da metalurgia, que recuou 3,4%, e de veículos automotores, com queda de 2,0%; na outra ponta, derivados de petróleo e biocombustíveis subiram 2,4%. Entre as grandes categorias, bens de consumo duráveis caíram 2,6%, bens de capital, usados em investimentos, 0,8%, e bens intermediários, 0,2%; só os semiduráveis e não duráveis subiram, 0,4%. O gerente da pesquisa, André Macedo, associou a perda de fôlego à política monetária restritiva, que encarece o crédito, eleva o endividamento e a inadimplência e reduz a renda disponível de famílias e empresas.",
+        "O dado chega depois do PIB do terceiro trimestre, que caiu 0,4%, e reforça o retrato de uma economia em desaceleração. O Copom se reúne na próxima semana e anuncia a Selic, hoje em 13,75% ao ano, em 9 de dezembro. Uma indústria mais fraca tende a pesar sobre o emprego no setor e sobre os investimentos das empresas nos próximos meses, e é um dos fatores que o mercado acompanha para avaliar quando os juros podem começar a cair."
+      ],
+      "analise": [
+        "A queda da indústria é sobretudo um sinal sobre o custo do dinheiro. Quando bens duráveis, como carros e eletrodomésticos, lideram as perdas, é porque o consumidor está evitando compras que normalmente dependem de financiamento. Para o orçamento doméstico, a leitura prática é que o crédito segue caro: parcelar um bem grande hoje significa pagar juros elevados por anos, e adiar a compra até juntar parte do valor costuma reduzir bastante o custo total. Quem já tem dívidas no cartão ou no cheque especial deve tratá-las como prioridade, porque nenhuma aplicação comum rende o que essas linhas cobram.",
+        "Para os investimentos, o ponto a acompanhar é a reação do Banco Central. Uma atividade mais fraca aumenta a chance de cortes da Selic em 2027, o que reduziria aos poucos o rendimento de aplicações pós-fixadas, como Tesouro Selic e CDBs atrelados ao CDI. Isso não muda a função da reserva de emergência, que deve continuar em aplicação segura e com resgate rápido, mas é um bom momento para revisar se o dinheiro de longo prazo está distribuído entre títulos de prazos diferentes. O Simulador de Aposentadoria do site ajuda a testar como taxas de retorno diferentes mudam o valor acumulado ao longo dos anos."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "juros",
+        "rotulo": "Produção industrial em outubro/2026",
+        "valor": "-0,2%",
+        "variacao": "-0,2%",
+        "secundarios": [
+          {
+            "rotulo": "Ante outubro de 2025",
+            "valor": "-2,8%",
+            "variacao": "-2,8%"
+          },
+          {
+            "rotulo": "Perda desde maio",
+            "valor": "-4,5%",
+            "variacao": "-4,5%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil (via Imirante)",
+          "url": "https://imirante.com/noticias/brasil/2026/12/03/producao-industrial-recua-02-outubro-revela-ibge"
+        },
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026-2/"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/03/producao-industrial-queda-outubro-2026/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-04-2.png",
+        "alt": "Gráfico de barras da produção industrial de outubro de 2026 ante setembro: bens duráveis -2,6%, bens de capital -0,8%, intermediários -0,2%, semi e não duráveis +0,4% e indústria geral -0,2%; perda de 4,5% desde maio."
+      },
+      "slug": "2026-12-03-producao-industrial-cai-0-2-em-outubro-e-volta-a-ficar-abaixo-do"
+    },
+    {
+      "editoria": "Economia",
+      "data": "03/12/2026",
+      "publicado": "04/12/2026",
+      "titulo": "Pedidos de auxílio-desemprego nos EUA caem a 181 mil, o menor nível desde 1969",
+      "resumo": "O número veio bem abaixo dos 195 mil esperados e reforça a aposta de alta de juros nos Estados Unidos na próxima semana.",
+      "texto": [
+        "Os pedidos iniciais de auxílio-desemprego nos Estados Unidos caíram 10 mil, para 181 mil, na semana encerrada em 28 de novembro, informou o Departamento do Trabalho na quinta-feira (3). É o menor nível desde maio de 1969. Economistas esperavam 195 mil, e o número da semana anterior foi revisado para 191 mil. A média de quatro semanas, que suaviza oscilações, recuou para 194 mil.",
+        "Parte da queda pode ter sido exagerada pelo feriado de Ação de Graças, que costuma distorcer os ajustes sazonais da série. Ainda assim, os pedidos estão em níveis baixos desde meados do ano, sinal de que as empresas americanas seguem demitindo pouco. Por outro lado, os pedidos contínuos, de quem já recebe o benefício, subiram 44 mil, para 1,73 milhão, na semana até 21 de novembro, o que indica mais dificuldade para quem perde o emprego encontrar uma nova vaga.",
+        "O dado reforça a expectativa de que o Federal Reserve eleve os juros em 0,25 ponto na reunião da próxima semana. Nesta sexta-feira (4) sai o relatório oficial de emprego de novembro, para o qual a previsão é de criação de 90 mil vagas, depois de 165 mil em outubro. Um mercado de trabalho firme sustenta a alta dos juros americanos, o que fortalece o dólar no mundo e ajuda a explicar a pressão sobre o real nesta semana."
+      ],
+      "analise": [
+        "Juros mais altos nos Estados Unidos mexem com o bolso do brasileiro principalmente pelo câmbio. Quando a renda fixa americana paga mais, parte do dinheiro global sai de países emergentes, e o real tende a se desvalorizar, o que ajuda a explicar, junto com a tensão fiscal interna, a alta de 1,77% do dólar na quinta-feira. Isso encarece viagens, importados e cursos ou serviços cobrados em moeda estrangeira, e pode adicionar pressão à inflação brasileira, o que dificulta o corte da Selic por aqui. O dado de emprego americano, portanto, é mais do que uma curiosidade externa: ele influencia a cotação que o leitor paga.",
+        "Para quem investe ou pretende investir no exterior, o momento pede atenção ao preço de entrada: comprar ativos em dólar com a moeda em alta significa pagar mais caro, e diluir os aportes em várias datas reduz o peso de escolher um dia ruim. Quem tem compromissos em dólar nos próximos meses pode planejar compras parceladas da moeda. Vale acompanhar o relatório de emprego desta sexta e a decisão do Fed na próxima semana. O Conversor de Moedas do site mostra quanto uma despesa em dólar custa em reais pela cotação oficial do Banco Central."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "emprego",
+        "titulo": "Pedidos de auxílio-desemprego nos EUA",
+        "a": {
+          "rotulo": "Esperado",
+          "valor": "195 mil",
+          "nota": "projeção de economistas"
+        },
+        "b": {
+          "rotulo": "Realizado",
+          "valor": "181 mil",
+          "nota": "semana até 28/11"
+        },
+        "nota": "Menor nível desde maio de 1969"
+      },
+      "fontes": [
+        {
+          "nome": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+        },
+        {
+          "nome": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/jobless-claims-plunge-lowest-level-since-1969"
+        },
+        {
+          "nome": "Verified Investing",
+          "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/jobless-claims-week-ending-november-28-2026"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-04-3.png",
+        "alt": "Gráfico de pontos dos pedidos de auxílio-desemprego nos EUA na semana até 28/11/2026: 181 mil realizados, ante 191 mil na semana anterior e 195 mil esperados, 14 mil abaixo da projeção e o menor nível desde 1969."
+      },
+      "slug": "2026-12-03-pedidos-de-auxilio-desemprego-nos-eua-caem-a-181-mil-o-menor-nivel"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "01/12/2026",
+      "publicado": "04/12/2026",
+      "titulo": "AWS passa a instalar o Claude, da Anthropic, dentro dos data centers dos próprios clientes",
+      "resumo": "Pela primeira vez, empresas e governos poderão rodar os modelos da Anthropic na própria estrutura, com a Amazon operando os equipamentos.",
+      "texto": [
+        "A Amazon Web Services anunciou em 1º de dezembro que clientes corporativos poderão rodar o Claude, da Anthropic, dentro dos próprios data centers, algo inédito para os modelos da empresa. A oferta usa as AI Factories, estruturas de IA instaladas no espaço do cliente, e o serviço Amazon Bedrock. O cliente fornece o local e a energia, e a AWS monta e opera o restante, com chips Trainium, desenvolvidos pela própria Amazon, ou placas gráficas da Nvidia. As empresas também lançaram uma versão de agentes gerenciados do Claude para o Bedrock.",
+        "O alvo são organizações que, por lei ou por política interna, não podem enviar dados sensíveis para a nuvem pública, como bancos, sistemas de saúde, órgãos de governo e setores regulados. Segundo as empresas, um sistema de isolamento impede que a AWS ou a Anthropic acessem os comandos, as respostas e os arquivos dos clientes. A parceria entre as duas é antiga: a Amazon já havia investido US$ 8 bilhões na Anthropic e, em abril de 2026, anunciou mais US$ 5 bilhões, com até US$ 20 bilhões adicionais no futuro ligados a metas comerciais.",
+        "Em troca, a Anthropic se comprometeu a gastar mais de US$ 100 bilhões em tecnologia da AWS ao longo de dez anos, com até 5 gigawatts de capacidade de computação. A AWS não divulgou preços nem a data em que a nova oferta estará disponível em cada país. O movimento amplia a disputa entre as grandes empresas de nuvem pelos clientes que ainda resistem a usar inteligência artificial por questões de privacidade e soberania de dados."
+      ],
+      "analise": [
+        "Para o leitor, o efeito mais próximo é indireto, mas real: bancos, planos de saúde e órgãos públicos estão entre os que mais guardam dados pessoais e também entre os que mais hesitam em usar IA por causa disso. Quando a tecnologia passa a rodar dentro da estrutura dessas instituições, a tendência é acelerar a chegada de atendimentos, análises de crédito e serviços automatizados em áreas onde até agora eram raros. Isso pode significar respostas mais rápidas, mas também exige atenção redobrada a golpes que imitam atendentes virtuais: nenhum banco pede senha ou código de segurança por mensagem.",
+        "No trabalho, a notícia reforça que ferramentas de IA estão deixando de ser restritas a empresas de tecnologia e chegando a setores tradicionais e conservadores, o que torna o domínio dessas ferramentas uma habilidade cada vez mais valorizada. Para quem acompanha o setor como investidor, os valores bilionários de investimento e de gastos com computação mostram o tamanho das apostas, mas também a concentração de risco em poucas empresas; números grandes não garantem retorno, e decisões sobre ativos ligados à IA devem caber no perfil e no prazo de cada um. Os artigos de produtividade do site trazem ideias para usar essas ferramentas no dia a dia."
+      ],
+      "arte": {
+        "tipo": "rosca",
+        "tema": "ia",
+        "titulo": "Aposta da Amazon na Anthropic (US$ bi)",
+        "partes": [
+          {
+            "rotulo": "Investidos antes",
+            "valor": 8
+          },
+          {
+            "rotulo": "Abril de 2026",
+            "valor": 5
+          },
+          {
+            "rotulo": "Futuro, com metas",
+            "valor": 20
+          }
+        ],
+        "sufixo": " bi",
+        "centro": "até US$ 33 bi"
+      },
+      "fontes": [
+        {
+          "nome": "Dealroom",
+          "url": "https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/"
+        },
+        {
+          "nome": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/aws-and-anthropic-bring-claude-on-premises-through-ai-factor-4d72de51"
+        },
+        {
+          "nome": "Magica",
+          "url": "https://magica.com/news/aws-anthropic-claude-customer-data-centers"
+        },
+        {
+          "nome": "DigitalToday",
+          "url": "https://www.digitaltoday.co.kr/en/view/133441/claude-available-on-premises-not-just-cloud-aws-anthropic-alliance"
+        },
+        {
+          "nome": "Amazon",
+          "url": "https://www.aboutamazon.com/md/news/company-news/amazon-invests-additional-5-billion-anthropic-ai"
+        },
+        {
+          "nome": "Anthropic",
+          "url": "https://www.anthropic.com/news/anthropic-amazon-compute?cid=13079"
+        }
+      ],
+      "slug": "2026-12-01-aws-passa-a-instalar-o-claude-da-anthropic-dentro-dos-data-centers",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-04-4-car.png",
+        "alt": "Caricatura de um rack de servidores de inteligência artificial com rosto sorridente, segurando uma chave e um cadeado, ao lado de um prédio com uma sala de data center privada e ícones de bancos, hospitais e governo, em fundo roxo (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "02/12/2026",
