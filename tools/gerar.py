@@ -63,6 +63,12 @@ FOOT_LINKS = ('<a href="/sobre/">Sobre</a><a href="/contato/">Contato</a><a href
 CSP_BASICA = "object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
 SEG_HEAD = '<meta name="referrer" content="strict-origin-when-cross-origin">\n'
 
+# Google Analytics 4 do site inteiro (propriedade diasinvestindo.com.br). Vazio = sem GA em nenhuma página.
+GA4_ID = "G-E6MXKJ1MRD"
+GA_HEAD = (f'<!-- GA4 -->\n<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>\n'
+           f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{GA4_ID}");</script>\n'
+           '<!-- /GA4 -->\n') if GA4_ID else ""
+
 esc = lambda t: html.escape(str(t if t is not None else ""), quote=True)
 
 
@@ -151,7 +157,7 @@ def pagina(titulo, descricao, url, corpo, dados, tipo="website", extra_head="", 
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="{esc(csp)}">
-{SEG_HEAD}<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{SEG_HEAD}{GA_HEAD}<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 {robots}<title>{esc(titulo)}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="{esc(descricao)}">
@@ -333,6 +339,9 @@ def main():
     SECOES["produtividade"] = any(a["categoria"] == "produtividade" for a in arts)
     SECOES["videoblog"] = any(a["video_id"] for a in arts)
     novo = ajustar_home(novo)
+    novo = re.sub(r"<!-- GA4 -->.*?<!-- /GA4 -->\n", "", novo, flags=re.S)
+    if GA_HEAD:
+        novo = novo.replace("</head>", GA_HEAD + "</head>", 1)
     home = ([a for a in arts if a["destaque"]] + [a for a in arts if not a["destaque"]])[:2]
     novo = preencher(novo, "home-artigos", "".join(ART.cartao(a) for a in home) + "\n")
     for cat in ART.CATEGORIAS:

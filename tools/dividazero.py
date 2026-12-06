@@ -81,11 +81,7 @@ def pagina_dividazero(pagina, site, dados, arquivo_modelo):
     trocas = {"faq": _faq_html(), "preco": esc(c["preco"]), "preco_obs": esc(c["preco_obs"]),
               "garantia": esc(c["garantia"]), "cta": _cta_href()}
     corpo = re.sub(r"\{\{(\w+)\}\}", lambda m: trocas[m.group(1)], corpo)
-    ga = ""
-    if c.get("ga4"):
-        g = esc(c["ga4"])
-        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>\n'
-              f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>\n')
+    ga = ""  # o GA4 entra pela moldura comum (gerar.py: GA_HEAD); CONFIG["ga4"] só libera o GA na CSP
     extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
              + _jsonld(site) + ga + _SRC_JS + _hotmart_launcher())
     aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."

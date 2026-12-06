@@ -27,7 +27,7 @@ CONFIG = {
     "preco_numero": 39.90,
 
     # Google Analytics 4 (ex.: "G-XXXXXXX"). Vazio = sem GA; os eventos continuam indo para window.dataLayer.
-    "ga4": "",
+    "ga4": "G-E6MXKJ1MRD",
 }
 
 TITULO = "Diana: secretária financeira no WhatsApp | DiasInvestindo"
@@ -91,11 +91,7 @@ def pagina_diana(pagina, site, dados, arquivo_modelo):
               "periodo_teste": esc(c["periodo_teste"]), "garantia": esc(c["garantia"]),
               "cta_json": esc(json.dumps(cta, ensure_ascii=False))}
     corpo = re.sub(r"\{\{(\w+)\}\}", lambda m: trocas[m.group(1)], corpo)
-    ga = ""
-    if c.get("ga4"):
-        g = esc(c["ga4"])
-        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>\n'
-              f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>\n')
+    ga = ""  # o GA4 entra pela moldura comum (gerar.py: GA_HEAD); CONFIG["ga4"] só libera o GA na CSP
     extra = ('<link rel="stylesheet" href="/assets/diana.css">\n<meta name="theme-color" content="#0F6E55">\n'
              + _jsonld(site) + ga + '<script defer src="/assets/diana.js"></script>\n')
     aviso = "A Diana organiza e calcula com base nas informações que você envia. Ela não faz recomendação de investimento."
