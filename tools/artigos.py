@@ -152,6 +152,17 @@ def relacionados(a, artigos, n=3):
     return (mesma + outras)[:n]
 
 
+def cta_box(a, HOTMART):
+    """Caixa de oferta no fim do artigo. Cabeçalho 'cta: dividazero' troca a Planilha pelo Dívida Zero."""
+    if a.get("cta") == "dividazero":
+        href = f"/dividazero/?src={a.get('cta_src') or 'artigo-' + a['slug'][:40]}"
+        return ('<div class="cta">\n  <div><h3>Dívida Zero</h3><p>Dois guias e duas planilhas: em 15 minutos você descobre quanto sobra no mês, '
+                'qual é a sua situação e o que pagar primeiro.</p></div>\n'
+                f'  <div class="btns"><a class="btn" href="{href}">Conhecer o Dívida Zero</a><a class="btn ghost" href="/#ferramentas">Ferramentas grátis</a></div>\n</div>')
+    return ('<div class="cta">\n  <div><h3>Planilha Liberdade Financeira</h3><p>Descubra quanto precisa juntar, por quanto tempo e com que aporte para viver de renda.</p></div>\n'
+            f'  <div class="btns"><a class="btn" href="{HOTMART}" target="_blank" rel="noopener">Conhecer a planilha</a><a class="btn ghost" href="/#ferramentas">Ferramentas grátis</a></div>\n</div>')
+
+
 def pagina_artigo(a, artigos, pagina, SITE, HOTMART, dados):
     cat, _ = CATEGORIAS[a["categoria"]]
     url = f"{SITE}/artigos/{a['slug']}/"
@@ -168,10 +179,7 @@ def pagina_artigo(a, artigos, pagina, SITE, HOTMART, dados):
   <div class="share"><span>Compartilhe:</span><a href="https://wa.me/?text={quote(a["titulo"] + " " + url)}" target="_blank" rel="noopener">WhatsApp</a><button type="button" id="copiar-link">Copiar link</button>{calc}</div>
 </article>
 <div class="ad-conteudo" data-ad-slot-name="conteudo"></div>
-<div class="cta">
-  <div><h3>Planilha Liberdade Financeira</h3><p>Descubra quanto precisa juntar, por quanto tempo e com que aporte para viver de renda.</p></div>
-  <div class="btns"><a class="btn" href="{HOTMART}" target="_blank" rel="noopener">Conhecer a planilha</a><a class="btn ghost" href="/#ferramentas">Ferramentas grátis</a></div>
-</div>
+{cta_box(a, HOTMART)}
 <section class="sec" aria-label="Leia também">
   <div class="sec-head"><h2>Leia também</h2><a href="/artigos/">Todos os artigos</a></div>
   {'<div class="three">' + "".join(cartao(x) for x in rel) + "</div>" if rel else '<p class="meta">Novos artigos em breve.</p>'}
