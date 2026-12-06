@@ -16,6 +16,8 @@ CONFIG = {
     "preco_numero": 69.90,
     "preco_obs": "Pagamento único. Sem mensalidade.",
     "garantia": "Garantia de 7 dias: se não servir para você, devolvemos o valor integral.",
+    # Conta da Hotmart para o script do Launcher (vazio = sem o script).
+    "hotmart_account": "bfbceefc-f214-3153-b635-a2342f290df9",
     # Google Analytics 4 (ex.: "G-XXXXXXX"). Vazio = sem GA.
     "ga4": "",
 }
@@ -85,7 +87,7 @@ def pagina_dividazero(pagina, site, dados, arquivo_modelo):
         ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>\n'
               f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>\n')
     extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
-             + _jsonld(site) + ga + _SRC_JS)
+             + _jsonld(site) + ga + _SRC_JS + _hotmart_launcher())
     aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."
     args = dict(extra_head=extra, cheia=True, aviso=aviso)
     rascunho = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, **args)
@@ -98,6 +100,20 @@ _SRC_JS = ('<script>document.addEventListener("DOMContentLoaded",function(){var 
            'document.querySelectorAll(\'a[href^="https://pay.hotmart.com/"]\').forEach(function(a){var u=new URL(a.href);u.searchParams.set("src",s);a.href=u.toString();});});</script>\n')
 
 
+def _hotmart_launcher():
+    """Script do Hotmart Launcher, como a Hotmart fornece, antes do </head>."""
+    conta = CONFIG.get("hotmart_account", "").strip()
+    if not conta:
+        return ""
+    return ('<script id="hotmart_launcher_script">\n'
+            "(function(l,a,u,n,c,h,e,r){l['HotmartLauncherObject']=c;l[c]=l[c]||function(){\n"
+            "(l[c].q=l[c].q||[]).push(arguments)},l[c].l=1*new Date();h=a.createElement(u),\n"
+            "e=a.getElementsByTagName(u)[0];h.async=1;h.src=n;e.parentNode.insertBefore(h,e)\n"
+            "})(window,document,'script','//launcher.hotmart.com/launcher.js','hot');\n"
+            f"hot('account','{esc(conta)}');\n"
+            "</script>\n")
+
+
 def _csp(html_):
     """Política rígida (página sem anúncios): só scripts do próprio site e os blocos embutidos conferidos por hash."""
     hashes = []
@@ -105,8 +121,9 @@ def _csp(html_):
         dig = base64.b64encode(hashlib.sha256(m.group(1).encode("utf-8")).digest()).decode()
         hashes.append(f"'sha256-{dig}'")
     ga = CONFIG.get("ga4")
-    script = " ".join(["'self'"] + hashes + (["https://www.googletagmanager.com"] if ga else []))
-    conecta = "'self' https://api.coingecko.com" + (" https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com" if ga else "")
+    hm = ["https://*.hotmart.com"] if CONFIG.get("hotmart_account") else []
+    script = " ".join(["'self'"] + hashes + (["https://www.googletagmanager.com"] if ga else []) + hm)
+    conecta = "'self' https://api.coingecko.com" + (" https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "")
     return ("default-src 'self'; " f"script-src {script}; " "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-            "font-src https://fonts.gstatic.com; " "img-src 'self' data:" + (" https://*.google-analytics.com https://www.googletagmanager.com" if ga else "") + "; "
-            f"connect-src {conecta}; " "frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
+            "font-src https://fonts.gstatic.com; " "img-src 'self' data:" + (" https://*.google-analytics.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "") + "; "
+            f"connect-src {conecta}; " "frame-src " + ("https://*.hotmart.com" if hm else "'none'") + "; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
