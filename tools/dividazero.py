@@ -85,11 +85,17 @@ def pagina_dividazero(pagina, site, dados, arquivo_modelo):
         ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>\n'
               f'<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>\n')
     extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
-             + _jsonld(site) + ga)
+             + _jsonld(site) + ga + _SRC_JS)
     aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."
     args = dict(extra_head=extra, cheia=True, aviso=aviso)
     rascunho = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, **args)
     return pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, csp=_csp(rascunho), **args)
+
+
+# Repassa o ?src= da página (ex.: ads-dz-a1) para o checkout da Hotmart, para a origem aparecer em cada venda.
+_SRC_JS = ('<script>document.addEventListener("DOMContentLoaded",function(){var s=new URLSearchParams(location.search).get("src");'
+           'if(!s)return;s=s.replace(/[^A-Za-z0-9_-]/g,"").slice(0,60);'
+           'document.querySelectorAll(\'a[href^="https://pay.hotmart.com/"]\').forEach(function(a){var u=new URL(a.href);u.searchParams.set("src",s);a.href=u.toString();});});</script>\n')
 
 
 def _csp(html_):
