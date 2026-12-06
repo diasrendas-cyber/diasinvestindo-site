@@ -10,7 +10,7 @@ esc = lambda t: html.escape(str(t if t is not None else ""), quote=True)
 CONFIG = {
     # Link do checkout (Hotmart, Kiwify...). Enquanto estiver vazio, os botões de compra
     # abrem um e-mail para contato@diasinvestindo.com.br, para nenhum clique se perder.
-    "checkout": "",   # ex.: "https://pay.hotmart.com/XXXX"
+    "checkout": "https://pay.hotmart.com/M108815005A",
     # Preço de teste (dez/2026). Trocar aqui troca em toda a página e nos dados estruturados.
     "preco": "R$ 69,90",
     "preco_numero": 69.90,
