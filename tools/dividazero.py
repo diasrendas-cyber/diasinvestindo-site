@@ -14,7 +14,7 @@ CONFIG = {
     # Preço de teste (dez/2026). Trocar aqui troca em toda a página e nos dados estruturados.
     "preco": "R$ 69,90",
     "preco_numero": 69.90,
-    "preco_obs": "Pagamento único. Sem mensalidade.",
+    "preco_obs": "Preço de lançamento, válido até 31/12/2026. Pagamento único, sem mensalidade.",
     "garantia": "Garantia de 7 dias: se não servir para você, devolvemos o valor integral.",
     # Conta da Hotmart para o script do Launcher (vazio = sem o script).
     "hotmart_account": "bfbceefc-f214-3153-b635-a2342f290df9",
