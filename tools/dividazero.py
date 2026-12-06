@@ -19,7 +19,7 @@ CONFIG = {
     # Conta da Hotmart para o script do Launcher (vazio = sem o script).
     "hotmart_account": "bfbceefc-f214-3153-b635-a2342f290df9",
     # Google Analytics 4 (ex.: "G-XXXXXXX"). Vazio = sem GA.
-    "ga4": "",
+    "ga4": "G-E6MXKJ1MRD",
 }
 
 TITULO = "Dívida Zero: diagnóstico e plano para sair das dívidas | DiasInvestindo"
