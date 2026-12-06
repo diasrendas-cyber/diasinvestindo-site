@@ -1,5 +1,5 @@
 {
-  "atualizado": "05/12/2026",
+  "atualizado": "06/12/2026",
   "ticker": {
     "selic": "13,75%",
     "ibov": "170.284",
@@ -9,6 +9,219 @@
     "data": "04/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Juros",
+      "data": "05/12/2026",
+      "publicado": "06/12/2026",
+      "titulo": "Copom deve manter a Selic em 13,75% na quarta, mesmo dia em que o Fed deve subir os juros nos EUA",
+      "resumo": "Bancos e casas de análise esperam a segunda pausa seguida na Selic, enquanto o mercado americano aposta numa alta de 0,25 ponto no Fed.",
+      "texto": [
+        "O Comitê de Política Monetária (Copom) do Banco Central se reúne na terça-feira (8) e na quarta-feira (9), e a expectativa predominante entre bancos e casas de análise é de manutenção da Selic em 13,75% ao ano, a segunda pausa seguida. O Itaú, por exemplo, projeta uma decisão unânime. No mesmo dia, o Federal Reserve, o banco central dos Estados Unidos, anuncia a sua decisão, e o mercado americano aposta numa alta de 0,25 ponto, que levaria os juros de lá da faixa de 3,75% a 4% para 4% a 4,25%. A coincidência das datas deu à quarta-feira o apelido de Super Quarta.",
+        "A Selic caiu de 15% para 13,75% entre março e setembro, em cinco cortes, e ficou parada na reunião de 4 de novembro. A inflação ainda pesa na decisão: o IPCA acumulou 4,63% em 12 meses até outubro, segundo o IBGE, acima do teto de 4,5% da meta, e a projeção do próprio Banco Central para 2026 é de 5,6%. O cenário doméstico também ficou mais tenso na última semana, com o dólar subindo 3,5% e fechando a sexta-feira perto de R$ 5,71, enquanto o governo adiou para esta semana a apresentação do pacote de contenção de gastos.",
+        "O comunicado do Copom sai depois do fechamento do mercado de quarta-feira, e esta é a última reunião de 2026: a próxima ocorre só em 2027. Com a Selic em 13,75% e o teto dos juros americanos em 4%, a diferença entre as duas taxas é de 9,75 pontos; se o Fed subir 0,25 ponto, ela cai para 9,5 pontos. Uma diferença menor tende a reduzir a atratividade do real para o investidor estrangeiro, o que pode pressionar o câmbio. Por isso, o tom do comunicado brasileiro sobre os próximos passos deve pesar tanto quanto a própria decisão."
+      ],
+      "analise": [
+        "Para quem cuida do próprio dinheiro, uma Selic parada em 13,75% significa que as aplicações pós-fixadas, como Tesouro Selic e CDBs que pagam um percentual do CDI, continuam rendendo bem acima da inflação. É um bom momento para conferir se a reserva de emergência está num investimento de liquidez diária e baixo risco, em vez de parada na conta corrente. Do outro lado, os juros altos continuam encarecendo o crédito: rotativo do cartão e cheque especial seguem entre as dívidas mais caras do país, e quitá-las costuma render mais do que qualquer aplicação.",
+        "Daqui para a frente, vale ler o comunicado de quarta com atenção a um ponto: se o Banco Central indicar que pode voltar a cortar juros em 2027, os títulos prefixados e as aplicações longas tendem a se valorizar; se mantiver o tom duro, a renda fixa pós-fixada segue confortável por mais tempo. Quem tem viagem ou compras em dólar no horizonte pode acompanhar o efeito da decisão americana no câmbio com o nosso Conversor de Moedas, e quem está montando a reserva encontra no site os artigos sobre o Tesouro Direto e a reserva de emergência. Nada disso pede decisões apressadas: o mais importante é que cada aplicação tenha um objetivo e um prazo definidos."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "inflacao",
+        "titulo": "IPCA em 12 meses (outubro) x meta",
+        "valor": 4.63,
+        "min": 0,
+        "max": 6,
+        "faixa_min": 1.5,
+        "faixa_max": 4.5,
+        "alvo": 3,
+        "rotulo_alvo": "meta 3%",
+        "rotulo_faixa": "intervalo de tolerância",
+        "rotulo": "IPCA",
+        "sufixo": "%",
+        "decimais": 2
+      },
+      "fontes": [
+        {
+          "nome": "Itaú (Cockpit do Copom)",
+          "url": "https://www.itau.com.br/investimentos/analises/cockpit-do-copom-mantendo-serenidade-e-cautela-dezembro-2026/"
+        },
+        {
+          "nome": "Rankia",
+          "url": "https://rankia.com.br/copom-9-dezembro-2026-selic-13-75-cenarios-renda-fixa/"
+        },
+        {
+          "nome": "Melhor Investimento",
+          "url": "https://melhorinvestimento.net/noticias/super-quarta-copom-fed-9-dezembro"
+        },
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/mundo/fed-mantem-juros-nos-eua-entre-375-e-4-e-sinaliza-possivel-alta-em-dezembro/"
+        },
+        {
+          "nome": "A Crítica (Agência Estado)",
+          "url": "https://acritica.net/economia/ipca-outubro-sobe-014-acumula-463-12-meses-ibge/"
+        },
+        {
+          "nome": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/economia/2026/11/1270245-ipca-de-outubro-sobe-014-ante-alta-de-082-em-setembro-revela-ibge.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-06-1.png",
+        "alt": "Linha da Selic no fim de cada mês de 2026: 15% em janeiro e fevereiro, cinco cortes entre março e setembro até 13,75%, e pausa em outubro e novembro; mercado espera manutenção em 9/12."
+      },
+      "slug": "2026-12-05-copom-deve-manter-a-selic-em-13-75-na-quarta-mesmo-dia-em-que-o-fed"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "04/12/2026",
+      "publicado": "06/12/2026",
+      "titulo": "Nvidia atrasa relatório trimestral pela primeira vez desde 2006 e admite falhas nos controles internos",
+      "resumo": "A fabricante de chips pediu à SEC mais prazo para entregar o balanço do trimestre, agora até quarta-feira (9), em meio a uma investigação do conselho.",
+      "texto": [
+        "A Nvidia informou à SEC, a comissão de valores mobiliários dos Estados Unidos, depois do fechamento do mercado de sexta-feira (4), que não entregaria no prazo o relatório trimestral (formulário 10-Q) do período encerrado em 25 de outubro. O novo prazo vai até quarta-feira (9). É o primeiro atraso de um relatório trimestral da empresa desde setembro de 2006. No comunicado, a companhia reconheceu fraquezas materiais nos seus controles internos sobre relatórios financeiros, sem apontar erros nos números já publicados. As ações caíram 7,81% na sexta, para US$ 138,81, e voltaram a recuar nas negociações após o fechamento.",
+        "O atraso está ligado a uma investigação que o conselho de administração conduz desde 8 de novembro, com advogados externos, sobre condutas da alta gestão e possíveis violações das regras americanas de controle de exportação. Segundo o documento, a alta gestão não comunicou relações que as políticas internas de conflito de interesses exigem informar. A empresa também reavalia certas remessas de produtos controlados para Taiwan e os efeitos contábeis disso. A queda da ação aconteceu num dia de vendas fortes no setor de tecnologia, em que o índice Nasdaq recuou mais de 2%.",
+        "Com a decisão, as conclusões anteriores de que os controles da empresa eram eficazes, incluindo o parecer do auditor sobre o relatório anual, deixam de valer, segundo o comunicado. A Nvidia diz que pretende entregar o 10-Q dentro do novo prazo, e o documento deve trazer a avaliação atualizada dos controles. A investigação do conselho não tem data para terminar, e a companhia admite que novas questões podem surgir. Por ser uma das maiores empresas do mundo em valor de mercado, o caso é acompanhado de perto por fundos e índices de ações globais."
+      ],
+      "analise": [
+        "Mesmo quem nunca comprou uma ação da Nvidia pode ter exposição a ela: a empresa está entre as maiores dos índices de ações americanos e globais, e por isso aparece em fundos internacionais, ETFs de tecnologia e BDRs negociados na B3. Uma queda forte num dia mostra como carteiras concentradas em poucas empresas grandes podem oscilar mais do que parecem. O episódio também lembra que governança, ou seja, a qualidade dos controles e da prestação de contas de uma empresa, é parte do risco de qualquer investimento, e não só o lucro do trimestre.",
+        "O próximo marco é a entrega do relatório até quarta-feira e o que ele disser sobre os controles. Para o investidor comum, a lição prática é olhar a carteira como um todo: quanto do patrimônio depende de um único setor, de um único país ou de poucas empresas. Reações a manchetes costumam sair caras, e a diversificação, junto com um prazo definido para cada objetivo, ajuda a atravessar esses solavancos. Quem pensa no longo prazo pode testar cenários de rentabilidade mais conservadores na nossa Calculadora do Milhão e no Simulador de Aposentadoria, sem depender de uma única aposta."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "tecnologia",
+        "rotulo": "Ação da Nvidia em 04/12",
+        "valor": "US$ 138,81",
+        "variacao": "-7,81%"
+      },
+      "fontes": [
+        {
+          "nome": "AP (via AJC)",
+          "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+        },
+        {
+          "nome": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+        },
+        {
+          "nome": "Stock Titan",
+          "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-06-2.png",
+        "alt": "Linha do tempo da Nvidia: investigação do conselho anunciada em 08/11, aviso de atraso do relatório e queda de 7,81% da ação em 04/12, e novo prazo para o relatório trimestral em 09/12."
+      },
+      "slug": "2026-12-04-nvidia-atrasa-relatorio-trimestral-pela-primeira-vez-desde-2006-e"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "04/12/2026",
+      "publicado": "06/12/2026",
+      "titulo": "TSMC anuncia mais US$ 100 bilhões para fábricas de chips no Arizona",
+      "resumo": "A maior fabricante de chips do mundo ampliou mais uma vez o projeto nos Estados Unidos, que começou em 2020 com um plano de US$ 12 bilhões.",
+      "texto": [
+        "A TSMC, de Taiwan, maior fabricante de chips sob encomenda do mundo, anunciou na sexta-feira (4) um investimento adicional de US$ 100 bilhões no seu complexo de fábricas no Arizona, nos Estados Unidos. O anúncio foi feito pelo presidente-executivo, C.C. Wei, na cerimônia de início das obras de uma nova fase do campus em Phoenix, com a presença do presidente americano, Donald Trump. Segundo Wei, o campus deve gerar 18 mil empregos diretos na empresa. O projeto começou em 2020, com um plano de US$ 12 bilhões para uma única fábrica.",
+        "É a segunda ampliação de US$ 100 bilhões neste ano: a anterior foi anunciada em julho. A expansão acompanha a procura por chips avançados, usados sobretudo em inteligência artificial pelas grandes empresas de tecnologia americanas. A TSMC recebeu do governo americano, pela lei de incentivo aos semicondutores (CHIPS Act), até US$ 6,6 bilhões em subsídios e acesso a até US$ 5 bilhões em empréstimos. O objetivo de Washington é reduzir a dependência de chips produzidos na Ásia, em especial em Taiwan.",
+        "A primeira fábrica do Arizona já produz em volume, e a segunda deve começar a produção em escala em 2027. As fontes divergem sobre o valor total dos compromissos da empresa no estado depois do novo anúncio, que ainda não foi detalhado em comunicado oficial. Construir fábricas desse porte leva anos e depende de equipamentos com oferta limitada, o que torna o cronograma o principal ponto a acompanhar. O anúncio coincidiu com um dia de queda forte das ações de tecnologia em Wall Street."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, o anúncio mostra que as grandes empresas de tecnologia seguem dispostas a gastar somas enormes para garantir chips, base de toda a corrida da inteligência artificial. Gastos desse tamanho sustentam a receita de fornecedores por vários anos, mas também elevam a aposta: se a demanda por IA desacelerar, como sugeriram as dúvidas sobre a receita da OpenAI nesta semana, o retorno desses investimentos pode demorar mais. Fundos de ações globais, ETFs de tecnologia e BDRs carregam boa parte dessa aposta, muitas vezes sem que o cotista perceba.",
+        "O que acompanhar daqui para a frente é o cronograma das fábricas e os balanços das empresas do setor, que mostram se os pedidos continuam crescendo. Na hora de decidir, vale pensar em exposição e não em manchete: quanto da carteira depende de tecnologia americana e do dólar. Quem investe no exterior pode simular o efeito do câmbio com o nosso Conversor de Moedas e lembrar que ações são para prazos longos, com a reserva de emergência separada e aplicada em renda fixa de liquidez diária."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "tecnologia",
+        "titulo": "Chips: TSMC amplia fábricas nos EUA"
+      },
+      "fontes": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+        },
+        {
+          "nome": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/trump-tsmc-arizona-campus-expansion-1836796"
+        },
+        {
+          "nome": "Dealroom",
+          "url": "https://dealroom.co/news/179052-tsmc-adds-another-100b-to-its-arizona-chip-campus-lifting-planned-us-inv/"
+        },
+        {
+          "nome": "Prefeitura de Phoenix",
+          "url": "https://www.phoenix.gov/newsroom/ced-news/tsmc-announces-additional--100-billion-investment-in-arizona.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-06-3-mix.png",
+        "alt": "Caricatura de C.C. Wei, presidente-executivo da TSMC, segurando um wafer de chips e uma pá de início de obra, ao lado do gráfico que compara o plano inicial de US$ 12 bilhões em 2020 com o novo aporte de US$ 100 bilhões no Arizona, mais de 8 vezes maior (ilustração gerada com IA)"
+      },
+      "slug": "2026-12-04-tsmc-anuncia-mais-us-100-bilhoes-para-fabricas-de-chips-no-arizona"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "03/12/2026",
+      "publicado": "06/12/2026",
+      "titulo": "Cognition, do agente de programação Devin, capta mais de US$ 3 bilhões e passa a valer US$ 78 bilhões",
+      "resumo": "A startup de IA para programação triplicou de valor desde maio e diz que a receita anualizada passou de US$ 1,4 bilhão.",
+      "texto": [
+        "A Cognition, startup americana criadora do Devin, um agente de inteligência artificial que escreve e corrige código, anunciou na quinta-feira (3) uma rodada de mais de US$ 3 bilhões que avalia a empresa em US$ 78 bilhões. É a terceira captação da companhia em 2026. Em maio, ela havia sido avaliada em US$ 26 bilhões e, em setembro, em US$ 48 bilhões, o que significa que o valor triplicou em cerca de seis meses. A rodada foi liderada pelos fundos Founders Fund, General Catalyst, Lightspeed, Khosla Ventures e Avenir.",
+        "O salto acompanha o crescimento das vendas. Segundo a empresa, a receita anualizada passou de quase US$ 900 milhões em setembro para mais de US$ 1,4 bilhão. Ferramentas que automatizam tarefas de programação estão entre os usos de inteligência artificial que mais atraem empresas pagantes, porque o ganho de produtividade é fácil de medir. A disputa no setor é intensa e envolve tanto startups especializadas quanto os grandes laboratórios de IA, que também oferecem assistentes de código.",
+        "A Cognition diz que vai usar o dinheiro para desenvolver agentes que trabalhem como colegas de equipe e ferramentas de segurança de software. A rodada chega numa semana de dúvidas sobre o ritmo das receitas do setor, depois de reportagens de que a OpenAI ficou abaixo da meta interna de receita. Avaliações tão altas dependem de a empresa continuar crescendo depressa nos próximos anos. O valor não é negociado em bolsa: foi definido entre a empresa e os investidores da rodada."
+      ],
+      "analise": [
+        "Para o leitor, a notícia tem dois lados práticos. No trabalho, ela confirma que ferramentas de IA que automatizam tarefas técnicas estão sendo adotadas em ritmo rápido, e quem trabalha com tecnologia, dados ou rotinas repetitivas ganha ao aprender a usá-las, o que conversa com os nossos conteúdos de produtividade. Nos investimentos, empresas como a Cognition são de capital fechado: o investidor comum não compra a ação diretamente, e o valor de US$ 78 bilhões reflete expectativas de crescimento futuro, muitas vezes dezenas de vezes maiores do que a receita atual.",
+        "O que acompanhar é se o crescimento das receitas do setor justifica avaliações desse tamanho, um tema que voltou ao centro do debate nesta semana. Para quem se sente tentado por produtos financeiros que prometem acesso a essa onda, a regra é a mesma de sempre: entender o que está comprando, quanto custa e quanto do patrimônio está em jogo. Uma carteira diversificada, com a reserva de emergência em renda fixa e metas de longo prazo testadas em ferramentas como a Calculadora do Milhão, protege melhor do que tentar acertar a próxima empresa da moda."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "ia",
+        "titulo": "Valor da Cognition em 2026 (US$ bilhões)",
+        "pontos": [
+          [
+            "Mai",
+            26
+          ],
+          [
+            "Set",
+            48
+          ],
+          [
+            "Dez",
+            78
+          ]
+        ],
+        "rotular": true,
+        "decimais": 0
+      },
+      "fontes": [
+        {
+          "nome": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/cognition-raises-3-billion-at-78-billion-valuation-1d962835"
+        },
+        {
+          "nome": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-cognition-raises-3b-at-a-78b-valuation-3x-its-may-mark/"
+        },
+        {
+          "nome": "ARR Club",
+          "url": "https://www.arr.club/signal/cognition-revenue-run-rate-topped-1-4b-raising-over-3b-at-78b-valuation"
+        },
+        {
+          "nome": "Techloy",
+          "url": "https://www.techloy.com/brief/ai-coding-startup-cognition-raises-3b-at-78b-valuation-qqjxuv/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-06-4.png",
+        "alt": "Linha do valor da Cognition nas rodadas de 2026: US$ 26 bilhões em maio, US$ 48 bilhões em setembro e US$ 78 bilhões em dezembro, três vezes o valor de maio."
+      },
+      "slug": "2026-12-03-cognition-do-agente-de-programacao-devin-capta-mais-de-us-3-bilhoes-e"
+    },
     {
       "editoria": "Mercados",
       "data": "04/12/2026",

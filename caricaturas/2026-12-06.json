@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-06",
+  "itens": [
+    {
+      "slug": "2026-12-04-tsmc-anuncia-mais-us-100-bilhoes-para-fabricas-de-chips-no-arizona",
+      "n": 3,
+      "modo": "misto",
+      "pessoa": "C.C. Wei",
+      "cor_fundo": "#2B2D42",
+      "prompt": "Stylized editorial caricature of C.C. Wei, chief executive of a semiconductor manufacturer, with neat short gray hair, rectangular glasses, a calm confident smile and slightly raised eyebrows, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid dark charcoal background (#2B2D42), one single flat background color. Wearing a dark business suit with a white shirt and no tie, holding a large shiny silicon wafer with a grid of microchips in one hand and a ceremonial groundbreaking shovel in the other. Left side: a large modern chip factory building with cranes and a desert landscape with cactus in stark white and black. Right side: minimalist white and yellow vector icons representing semiconductor manufacturing investment: microchips, a factory, a construction crane, stacked coins and an upward arrow. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-06-3.png",
+      "alt": "Caricatura de C.C. Wei, presidente-executivo da TSMC, segurando um wafer de chips e uma pá de início de obra, ao lado do gráfico que compara o plano inicial de US$ 12 bilhões em 2020 com o novo aporte de US$ 100 bilhões no Arizona, mais de 8 vezes maior (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "TSMC anuncia mais US$ 100 bilhões para fábricas de chips no Arizona. https://diasinvestindo.com.br/noticias/2026-12-04-tsmc-anuncia-mais-us-100-bilhoes-para-fabricas-de-chips-no-arizona/",
+      "resultado": "ok: /assets/img/noticias/2026-12-06-3-mix.png"
+    }
+  ]
+}
