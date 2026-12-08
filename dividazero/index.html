@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;sha256-icfrgd0Wx7ixHltYx7z38EKof9cO5KF6DKKWEMFOrTc=&#x27; &#x27;sha256-t8s50nDGIIa1qWu/kvuldenaCh3aRAqtk5PzAin6oSI=&#x27; &#x27;sha256-6KnVHfEvCder3CuCiRsk3ng0iO3FLyi0vbp0iCvUu+M=&#x27; &#x27;sha256-H0rCYPUCbdVMx2Kx4MJ/O/783B9t+3SexK6yjJMCea4=&#x27; https://www.googletagmanager.com https://*.hotmart.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https://*.google-analytics.com https://www.googletagmanager.com https://*.hotmart.com; connect-src &#x27;self&#x27; https://api.coingecko.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.hotmart.com; frame-src https://*.hotmart.com; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;sha256-icfrgd0Wx7ixHltYx7z38EKof9cO5KF6DKKWEMFOrTc=&#x27; &#x27;sha256-t8s50nDGIIa1qWu/kvuldenaCh3aRAqtk5PzAin6oSI=&#x27; &#x27;sha256-6KnVHfEvCder3CuCiRsk3ng0iO3FLyi0vbp0iCvUu+M=&#x27; &#x27;sha256-UnvMYojtTH+NK4T8XDKiYO8oiPpAR//maS47A5hdygg=&#x27; &#x27;sha256-H0rCYPUCbdVMx2Kx4MJ/O/783B9t+3SexK6yjJMCea4=&#x27; https://www.googletagmanager.com https://*.hotmart.com https://connect.facebook.net; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https://*.google-analytics.com https://www.googletagmanager.com https://*.hotmart.com https://www.facebook.com; connect-src &#x27;self&#x27; https://api.coingecko.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.hotmart.com https://www.facebook.com https://connect.facebook.net; frame-src https://*.hotmart.com; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E6MXKJ1MRD"></script>
@@ -33,6 +33,11 @@
 e=a.getElementsByTagName(u)[0];h.async=1;h.src=n;e.parentNode.insertBefore(h,e)
 })(window,document,'script','//launcher.hotmart.com/launcher.js','hot');
 hot('account','bfbceefc-f214-3153-b635-a2342f290df9');
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2633042717161802');fbq('track','PageView');
+document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="https://pay.hotmart.com/"]');if(a)fbq("track","InitiateCheckout",{value:69.9,currency:"BRL"});});
 </script>
 </head>
 <body>

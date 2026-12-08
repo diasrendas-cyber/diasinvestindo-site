@@ -20,6 +20,8 @@ CONFIG = {
     "hotmart_account": "bfbceefc-f214-3153-b635-a2342f290df9",
     # Google Analytics 4 (ex.: "G-XXXXXXX"). Vazio = sem GA.
     "ga4": "G-E6MXKJ1MRD",
+    # Pixel da Meta (conjunto de dados "Dias Investindo"). Vazio = sem pixel. A compra é contada pela Hotmart.
+    "meta_pixel": "2633042717161802",
 }
 
 TITULO = "Dívida Zero: diagnóstico e plano para sair das dívidas | DiasInvestindo"
@@ -83,7 +85,7 @@ def pagina_dividazero(pagina, site, dados, arquivo_modelo):
     corpo = re.sub(r"\{\{(\w+)\}\}", lambda m: trocas[m.group(1)], corpo)
     ga = ""  # o GA4 entra pela moldura comum (gerar.py: GA_HEAD); CONFIG["ga4"] só libera o GA na CSP
     extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
-             + _jsonld(site) + ga + _SRC_JS + _hotmart_launcher())
+             + _jsonld(site) + ga + _SRC_JS + _hotmart_launcher() + _meta_pixel())
     aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."
     args = dict(extra_head=extra, cheia=True, aviso=aviso)
     rascunho = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, **args)
@@ -110,6 +112,21 @@ def _hotmart_launcher():
             "</script>\n")
 
 
+def _meta_pixel():
+    """Pixel da Meta: PageView ao abrir a página e InitiateCheckout ao clicar no botão de compra."""
+    pid = CONFIG.get("meta_pixel", "").strip()
+    if not pid:
+        return ""
+    return ('<script>\n'
+            "!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};"
+            "if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;"
+            "s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');\n"
+            f"fbq('init','{esc(pid)}');fbq('track','PageView');\n"
+            'document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest(\'a[href^="https://pay.hotmart.com/"]\');'
+            f'if(a)fbq("track","InitiateCheckout",{{value:{CONFIG["preco_numero"]},currency:"BRL"}});}});\n'
+            "</script>\n")
+
+
 def _csp(html_):
     """Política rígida (página sem anúncios): só scripts do próprio site e os blocos embutidos conferidos por hash."""
     hashes = []
@@ -118,8 +135,9 @@ def _csp(html_):
         hashes.append(f"'sha256-{dig}'")
     ga = CONFIG.get("ga4")
     hm = ["https://*.hotmart.com"] if CONFIG.get("hotmart_account") else []
-    script = " ".join(["'self'"] + hashes + (["https://www.googletagmanager.com"] if ga else []) + hm)
-    conecta = "'self' https://api.coingecko.com" + (" https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "")
+    fb = bool(CONFIG.get("meta_pixel"))
+    script = " ".join(["'self'"] + hashes + (["https://www.googletagmanager.com"] if ga else []) + hm + (["https://connect.facebook.net"] if fb else []))
+    conecta = "'self' https://api.coingecko.com" + (" https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "") + (" https://www.facebook.com https://connect.facebook.net" if fb else "")
     return ("default-src 'self'; " f"script-src {script}; " "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-            "font-src https://fonts.gstatic.com; " "img-src 'self' data:" + (" https://*.google-analytics.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "") + "; "
+            "font-src https://fonts.gstatic.com; " "img-src 'self' data:" + (" https://*.google-analytics.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "") + (" https://www.facebook.com" if fb else "") + "; "
             f"connect-src {conecta}; " "frame-src " + ("https://*.hotmart.com" if hm else "'none'") + "; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
