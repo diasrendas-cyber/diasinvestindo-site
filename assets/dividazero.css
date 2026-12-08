@@ -107,3 +107,36 @@ main.cheia{padding-top:14px}
   .dz-btns .dz-btn,.dz-btns .dz-btn2{width:100%}
   .dz-sec{padding:30px 0}
 }
+
+/* teste de perfil (/dividazero/teste/) */
+.dzt{max-width:760px}
+.dzt h1{font-size:clamp(30px,5vw,44px);font-weight:800;margin:10px 0}
+.dzt-lead{font-size:19px;color:var(--muted)}
+.dzt-card{background:var(--card,#fff);border:1px solid var(--line,#dde3ea);border-radius:16px;padding:26px 28px;margin:22px 0}
+.dzt-q{border:0;margin:0 0 22px;padding:0}
+.dzt-q label,.dzt-q legend{font:700 18px var(--display);display:block;margin-bottom:4px;padding:0}
+.dzt-ajuda{font-size:15px;color:var(--muted);margin:0 0 8px}
+.dzt-rs{display:flex;align-items:center;gap:8px;max-width:320px}
+.dzt-rs span{font:700 17px var(--display);color:var(--muted)}
+.dzt input[inputmode],.dzt-email input:not(.hp){font:500 18px var(--sans,inherit);width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line,#c9d3de);border-radius:10px;background:var(--bg,#fff);color:inherit}
+.dzt input:focus{outline:3px solid var(--dz);outline-offset:1px}
+.dzt-op{display:flex;flex-wrap:wrap;gap:10px}
+.dzt-op label{font:600 17px var(--display);display:flex;align-items:center;gap:8px;border:1.5px solid var(--line,#c9d3de);border-radius:10px;padding:10px 16px;cursor:pointer}
+.dzt-op label:has(input:checked){border-color:var(--dz);background:var(--dz-soft)}
+.dzt-email{border-top:1px solid var(--line,#dde3ea);padding-top:20px;margin-top:6px;display:grid;gap:10px}
+.dzt-email h3{margin:0}
+.dzt-email small{font-size:13px;color:var(--muted)}
+.dzt-erro{color:var(--dz-mal);font-weight:600;min-height:1em;margin:8px 0 0}
+.dzt-contas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.dzt-contas div{background:var(--dz-soft);border-radius:12px;padding:12px 14px}
+.dzt-contas span{display:block;font-size:14px;color:var(--muted)}
+.dzt-contas b{font:800 22px var(--display)}
+.dzt-contas b.neg{color:var(--dz-mal)}
+.dzt-escada{display:flex;gap:6px;margin:6px 0 20px}
+.dzt-escada span{flex:1;text-align:center;font:800 16px var(--display);padding:8px 0;border-radius:8px;background:var(--dz-soft);color:var(--muted)}
+.dzt-escada span.on{background:var(--dz);color:#fff}
+.dzt-ajuda-box{background:var(--dz-mal-soft);border-radius:12px;padding:12px 16px}
+.dzt-oferta{border-top:1px solid var(--line,#dde3ea);margin-top:20px;padding-top:18px}
+.dzt-nota{font-size:13px;color:var(--muted)}
+@media (max-width:600px){.dzt-card{padding:20px 18px}.dzt-contas{grid-template-columns:1fr}}
+.dzt .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}

@@ -123,3 +123,21 @@ def _csp(html_):
     return ("default-src 'self'; " f"script-src {script}; " "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
             "font-src https://fonts.gstatic.com; " "img-src 'self' data:" + (" https://*.google-analytics.com https://www.googletagmanager.com" if ga else "") + (" https://*.hotmart.com" if hm else "") + "; "
             f"connect-src {conecta}; " "frame-src " + ("https://*.hotmart.com" if hm else "'none'") + "; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests")
+
+
+# ---------------------------------------------------------------- teste de perfil (/dividazero/teste/)
+TESTE_URL = "/dividazero/teste/"
+TESTE_TITULO = "Teste grátis: qual é o seu perfil financeiro? | Dívida Zero"
+TESTE_DESCRICAO = "Responda 5 perguntas sobre o mês da sua casa e descubra em qual dos 5 perfis você está e qual é o próximo passo. Grátis, em 2 minutos."
+TESTE_API = "https://nkdyvbvbwdqkwvlwfcnr.supabase.co"
+
+
+def pagina_teste(pagina, site, dados, arquivo_modelo):
+    corpo = open(arquivo_modelo, encoding="utf-8").read()
+    extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
+             '<script src="/assets/dividazero-teste.js" defer></script>\n')
+    aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."
+    args = dict(extra_head=extra, cheia=True, aviso=aviso)
+    rascunho = pagina(TESTE_TITULO, TESTE_DESCRICAO, f"{site}{TESTE_URL}", corpo, dados, **args)
+    csp = _csp(rascunho).replace("connect-src 'self'", f"connect-src 'self' {TESTE_API}", 1)
+    return pagina(TESTE_TITULO, TESTE_DESCRICAO, f"{site}{TESTE_URL}", corpo, dados, csp=csp, **args)

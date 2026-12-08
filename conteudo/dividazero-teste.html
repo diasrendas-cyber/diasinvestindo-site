@@ -1,0 +1,58 @@
+<div class="dz dzt">
+<nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › <a href="/dividazero/">Dívida Zero</a> › <span>Teste de perfil</span></nav>
+
+<section class="dzt-topo">
+  <span class="dz-selo">Grátis · 2 minutos</span>
+  <h1>Qual é o seu perfil financeiro?</h1>
+  <p class="dzt-lead">Responda 5 perguntas sobre o mês da sua casa e descubra em qual dos 5 perfis você está e qual é o próximo passo. As contas são feitas no seu aparelho: os valores que você digita não são enviados.</p>
+</section>
+
+<form id="dzt-form" class="dzt-card" novalidate>
+  <h2 class="sr">Perguntas</h2>
+  <div class="dzt-q">
+    <label for="dzt-renda"><b>1.</b> Quanto entra por mês na casa, já sem descontos?</label>
+    <p class="dzt-ajuda">Some a renda líquida de todos. Se varia, use um mês fraco.</p>
+    <div class="dzt-rs"><span>R$</span><input id="dzt-renda" inputmode="decimal" autocomplete="off" placeholder="11.100"></div>
+  </div>
+  <div class="dzt-q">
+    <label for="dzt-gastos"><b>2.</b> Quanto a casa gasta por mês, sem contar parcelas de dívidas?</label>
+    <p class="dzt-ajuda">Moradia, mercado, contas, transporte, escola, lazer: tudo.</p>
+    <div class="dzt-rs"><span>R$</span><input id="dzt-gastos" inputmode="decimal" autocomplete="off" placeholder="9.170"></div>
+  </div>
+  <div class="dzt-q">
+    <label for="dzt-essencial"><b>3.</b> Desses gastos, quanto é essencial ou obrigatório?</label>
+    <p class="dzt-ajuda">Moradia, comida, água, luz, gás, saúde, transporte para o trabalho, escola, condomínio, impostos e pensão.</p>
+    <div class="dzt-rs"><span>R$</span><input id="dzt-essencial" inputmode="decimal" autocomplete="off" placeholder="7.470"></div>
+  </div>
+  <div class="dzt-q">
+    <label for="dzt-parcelas"><b>4.</b> Quanto somam as parcelas mínimas das dívidas por mês?</label>
+    <p class="dzt-ajuda">Cartão, cheque especial, empréstimos, carnês, financiamentos. Se não tem dívidas, digite 0.</p>
+    <div class="dzt-rs"><span>R$</span><input id="dzt-parcelas" inputmode="decimal" autocomplete="off" placeholder="1.190"></div>
+  </div>
+  <fieldset class="dzt-q">
+    <legend><b>5.</b> Alguma dívida cobra juros de 5% ao mês ou mais?</legend>
+    <p class="dzt-ajuda">Rotativo do cartão e cheque especial costumam cobrar isso.</p>
+    <div class="dzt-op">
+      <label><input type="radio" name="cara" value="sim"> Sim</label>
+      <label><input type="radio" name="cara" value="nao"> Não</label>
+      <label><input type="radio" name="cara" value="naosei"> Não sei</label>
+    </div>
+  </fieldset>
+
+  <div class="dzt-email">
+    <h3>Para onde mandamos o seu resultado?</h3>
+    <p class="dzt-ajuda">Você vê o resultado na tela e recebe por e-mail, com o próximo passo do seu perfil. Só o perfil e o e-mail são enviados, nunca os valores.</p>
+    <label class="hp" for="dzt-site">Não preencha</label><input class="hp" id="dzt-site" name="site" tabindex="-1" autocomplete="off">
+    <input id="dzt-nome" name="nome" placeholder="Seu nome" autocomplete="given-name" aria-label="Seu nome">
+    <input id="dzt-mail" name="email" type="email" placeholder="Seu melhor e-mail" autocomplete="email" aria-label="Seu e-mail">
+    <small>Você pode sair da lista quando quiser. Veja a <a href="/privacidade/">Política de Privacidade</a>.</small>
+  </div>
+
+  <p class="dzt-erro" id="dzt-erro" role="alert"></p>
+  <div class="dz-btns"><button class="dz-btn" type="submit" id="dzt-ok">Ver o meu perfil</button></div>
+</form>
+
+<section id="dzt-res" class="dzt-card dzt-res" hidden tabindex="-1" aria-live="polite"></section>
+
+<p class="dzt-nota">Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual. Os perfis seguem o método do Guia Essencial do Dívida Zero.</p>
+</div>
