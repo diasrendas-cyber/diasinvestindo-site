@@ -1,0 +1,17 @@
+{
+  "data": "2026-12-09",
+  "itens": [
+    {
+      "slug": "2026-12-08-anthropic-proibe-uso-do-claude-para-criar-novos-metodos-de-quebrar",
+      "n": 3,
+      "modo": "objeto",
+      "pessoa": "robô de IA guardião de um cadeado digital",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of an anthropomorphic friendly AI robot with a rounded screen-like face, wide alert eyes, firm raised eyebrows and a determined protective half-smile, glowing circuit lines on its chest, oversized round head, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing no clothing and holding a giant golden padlock hugged protectively against its chest while raising the other hand in a firm stop gesture toward a broken key. Left side: a stylized bank vault door with a combination dial in stark black and white. Right side: minimalist white and yellow vector icons representing encryption safeguards and responsible AI use, a shield, a key, a lock, a chat bubble and a quantum atom symbol, with a small crisp graphic badge reading \"CLAUDE\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um robô de IA sorridente e firme abraçando um grande cadeado dourado e fazendo sinal de pare para uma chave quebrada, ao lado de um cofre, sobre fundo roxo, representando a proibição do uso do Claude para quebrar criptografia (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Anthropic proíbe uso do Claude para criar métodos de quebrar a criptografia que protege bancos e mensagens. https://diasinvestindo.com.br/noticias/2026-12-08-anthropic-proibe-uso-do-claude-para-criar-novos-metodos-de-quebrar/",
+      "resultado": "ok: /assets/img/noticias/2026-12-09-3-car.png"
+    }
+  ]
+}
