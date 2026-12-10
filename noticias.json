@@ -1,14 +1,266 @@
 {
-  "atualizado": "09/12/2026",
+  "atualizado": "10/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "167.726",
-    "ibovVar": "-0,68%",
-    "dolar": "R$ 5,72",
-    "dolarVar": "+0,57%",
-    "data": "08/12/2026"
+    "ibov": "168.112",
+    "ibovVar": "+0,23%",
+    "dolar": "R$ 5,68",
+    "dolarVar": "-0,70%",
+    "data": "09/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Juros",
+      "data": "09/12/2026",
+      "publicado": "10/12/2026",
+      "titulo": "Copom mantém a Selic em 13,75% pela segunda vez seguida e eleva a projeção de inflação para 3,6%",
+      "resumo": "Na última reunião do ano, o Banco Central deixou os juros parados por unanimidade e não indicou quando os cortes voltam.",
+      "texto": [
+        "O Comitê de Política Monetária (Copom) do Banco Central manteve a taxa Selic em 13,75% ao ano na quarta-feira (9), em decisão unânime dos sete diretores que votaram. Foi a segunda manutenção seguida, depois da pausa de novembro, e a última reunião de 2026. No comunicado, a projeção de inflação para o horizonte relevante, o segundo trimestre de 2028, subiu de 3,5% para 3,6%, acima do centro da meta de 3%.",
+        "A Selic começou o ano em 15% e caiu em cinco cortes de 0,25 ponto entre março e setembro, até chegar a 13,75%. Desde então, o colegiado preferiu esperar, citando a desancoragem das expectativas: o boletim Focus de 7 de dezembro projeta IPCA de 5,18% em 2026 e de 5,32% em 2027, os dois acima do teto de 4,5%. O comitê pediu \"serenidade e cautela\" e listou como riscos a inflação de serviços, um câmbio mais fraco, estímulos ao consumo e o petróleo pressionado pelos conflitos no Oriente Médio.",
+        "A ata da reunião sai na terça-feira (15), e o próximo encontro do Copom está marcado para 26 e 27 de janeiro de 2027. O comunicado não antecipou o voto de janeiro, e o mercado segue dividido sobre quando os cortes serão retomados. No mesmo dia, o Federal Reserve subiu os juros dos Estados Unidos, o que reduz a diferença entre as taxas dos dois países e entra na conta do câmbio nos próximos meses."
+      ],
+      "analise": [
+        "Para quem cuida do próprio dinheiro, a mensagem prática é que os juros altos devem durar mais do que se esperava no meio do ano. Isso mantém a renda fixa pós-fixada, que acompanha a Selic e o CDI, pagando bem para a reserva de emergência, e mantém caro o crédito rotativo, o cheque especial e os financiamentos. Quem tem dívida com juros variáveis ou parcelas no cartão ganha um motivo a mais para quitar ou renegociar primeiro, porque o alívio no custo do dinheiro foi adiado.",
+        "Daqui para a frente, vale acompanhar a ata da próxima terça e, sobretudo, a inflação: enquanto as expectativas para 2026 e 2027 ficarem acima do teto da meta, o Banco Central tende a esperar. Para decidir entre prazos na renda fixa, a pergunta útil é se você precisa do dinheiro antes ou depois de uma eventual queda dos juros; o artigo do site sobre Tesouro Direto explica a diferença entre títulos pós-fixados, prefixados e atrelados à inflação, e a Calculadora do Milhão mostra o efeito de taxas diferentes no longo prazo."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "juros",
+        "titulo": "Selic no fim de cada mês de 2026 (% ao ano)",
+        "pontos": [
+          [
+            "Jan",
+            15
+          ],
+          [
+            "Fev",
+            15
+          ],
+          [
+            "Mar",
+            14.75
+          ],
+          [
+            "Abr",
+            14.5
+          ],
+          [
+            "Mai",
+            14.5
+          ],
+          [
+            "Jun",
+            14.25
+          ],
+          [
+            "Jul",
+            14.25
+          ],
+          [
+            "Ago",
+            14
+          ],
+          [
+            "Set",
+            13.75
+          ],
+          [
+            "Out",
+            13.75
+          ],
+          [
+            "Nov",
+            13.75
+          ],
+          [
+            "Dez",
+            13.75
+          ]
+        ],
+        "degraus": true,
+        "rotular": true,
+        "sufixo": "%",
+        "decimais": 2,
+        "destaque": "Pausa desde set: 13,75%"
+      },
+      "fontes": [
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+        },
+        {
+          "nome": "Agência Safras",
+          "url": "https://safras.com.br/copom-mantem-selic-em-1375-ao-ano-dentro-do-esperado-2"
+        },
+        {
+          "nome": "JB News",
+          "url": "https://jbnews.com.br/copom-mantem-selic-em-13-75-e-eleva-projecao-de-inflacao/"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/09/copom-mantem-selic-13-75-suspende-cortes-2026-ata/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-10-1.png",
+        "alt": "Gráfico em degraus da Selic no fim de cada mês de 2026: 15% em janeiro e fevereiro, cinco cortes de março a setembro até 13,75% e pausa de outubro a dezembro, com a manutenção de 09/12."
+      },
+      "slug": "2026-12-09-copom-mantem-a-selic-em-13-75-pela-segunda-vez-seguida-e-eleva-a"
+    },
+    {
+      "editoria": "Economia",
+      "data": "09/12/2026",
+      "publicado": "10/12/2026",
+      "titulo": "Fed sobe os juros dos EUA em 0,25 ponto, para a faixa de 4% a 4,25% ao ano",
+      "resumo": "O banco central americano, presidido por Kevin Warsh, voltou a apertar os juros por unanimidade e reduziu a distância para a Selic.",
+      "texto": [
+        "O Federal Reserve (Fed), o banco central dos Estados Unidos, elevou a taxa básica de juros em 0,25 ponto percentual na quarta-feira (9), para a faixa de 4% a 4,25% ao ano. A decisão foi unânime, sem votos divergentes. O Fed é presidido por Kevin Warsh, nomeado por Donald Trump neste ano. Antes da reunião, a faixa era de 3,75% a 4%.",
+        "O argumento do Fed é que os indicadores de inflação ganharam força desde a reunião de outubro, e a inflação americana segue acima da meta de 2%. A preocupação é que a alta de preços deixe de ser ligada só a fatores passageiros, como tarifas de importação e o petróleo mais caro, e se espalhe pela economia, que continua crescendo com força. O comunicado indicou que novas altas podem vir em 2027, mas as leituras do mercado sobre quantas divergem.",
+        "Para o Brasil, a principal consequência é a diferença entre os juros dos dois países. Com a Selic mantida em 13,75% no mesmo dia, a distância para o teto da taxa americana caiu de 9,75 para 9,5 pontos percentuais, o que tende a tornar o real um pouco menos atraente para o investidor estrangeiro. Na quarta, porém, o dólar caiu 0,70%, a R$ 5,68, e o Ibovespa subiu 0,23%, a 168.112 pontos, na primeira alta da bolsa em dezembro."
+      ],
+      "analise": [
+        "Juros mais altos nos Estados Unidos costumam pesar sobre moedas de países emergentes, porque o dinheiro global encontra retorno maior com menos risco lá fora. Para o leitor, isso aparece no preço de viagens, compras em dólar e produtos importados, e na própria inflação brasileira, que por sua vez segura a Selic em nível alto. Quem tem gastos em moeda estrangeira previstos para 2027 pode diluir as compras de câmbio ao longo do tempo, em vez de concentrar tudo num único dia, para reduzir o efeito das oscilações.",
+        "O ponto a acompanhar é se o Fed realmente fará novas altas em 2027 e como o Copom reage a isso: uma distância menor entre os juros dos dois países deixa o Banco Central com menos espaço para cortar a Selic sem pressionar o dólar. Para quem tem investimentos no exterior ou planeja ter, o Conversor de Moedas do site ajuda a acompanhar o câmbio do dia, e a decisão de quanto manter em outras moedas deve partir dos seus objetivos e prazos, não da cotação de uma semana."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "juros",
+        "titulo": "Juros básicos dos EUA",
+        "a": {
+          "rotulo": "Antes de 09/12",
+          "valor": "3,75% a 4%"
+        },
+        "b": {
+          "rotulo": "Depois de 09/12",
+          "valor": "4% a 4,25%"
+        },
+        "variacao": "+0,25 p.p.",
+        "nota": "Decisão unânime do Fed"
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/federal-reserve-decisao-juros-eua-dezembro-2026/"
+        },
+        {
+          "nome": "Guaíra News",
+          "url": "https://www.guairanews.com/2026/12/09/fed-eleva-juros-dezembro-2026-4-425/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/09/fed-sobe-juros-reduz-espaco-corte-selic-brasil"
+        },
+        {
+          "nome": "A Crítica de Campo Grande",
+          "url": "https://acritica.net/noticias/dolar-recua-para-r-568-e-bolsa-registra-primeira-alta-de-dezembro/"
+        },
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-cai-ibovespa-sobe-decisao-fed-9-dezembro-2026"
+        },
+        {
+          "nome": "Brasil Inovador",
+          "url": "https://brasilinovador.com.br/b3-registra-alta-do-ibovespa-a-168-112-pontos-e-dolar-cai-070-com-decisao-de-juros-no-brasil-e-eua/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-10-2-mix.png",
+        "alt": "Caricatura de Kevin Warsh, presidente do Fed, empurrando uma alavanca para cima ao lado do gráfico que mostra o teto dos juros dos EUA subindo de 4% para 4,25%, com a Selic em 13,75% e a diferença caindo de 9,75 para 9,5 pontos (ilustração gerada com IA)"
+      },
+      "slug": "2026-12-09-fed-sobe-os-juros-dos-eua-em-0-25-ponto-para-a-faixa-de-4-a-4-25-ao"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "09/12/2026",
+      "publicado": "10/12/2026",
+      "titulo": "Nubank anuncia recompra de até US$ 2 bilhões em ações, o dobro do programa anterior",
+      "resumo": "O programa vale até o fim de 2027 e veio junto com a meta de retorno sobre o patrimônio acima de 40% em 2031.",
+      "texto": [
+        "A Nu Holdings, dona do Nubank, aprovou um novo programa de recompra de até US$ 2 bilhões em ações Classe A, negociadas na Bolsa de Nova York. O programa vale de 9 de dezembro de 2026 a 31 de dezembro de 2027 e pode ser executado em mercado aberto ou em negociações privadas. O anúncio veio um dia depois do primeiro Investor Day da empresa, em Nova York, e o valor é o dobro do programa de US$ 1 bilhão lançado em junho, que já foi usado por inteiro.",
+        "Na recompra, a empresa usa o próprio caixa para comprar ações no mercado, que podem ficar em tesouraria ou ser canceladas, o que reduz o número de papéis em circulação. No encontro com investidores, a direção liderada pelo fundador e presidente-executivo David Vélez apresentou metas para 2031, entre elas um retorno sobre o patrimônio (ROE) acima de 40%, contra 32% no terceiro trimestre de 2026. A empresa também quer mais do que dobrar a contribuição do Brasil ao lucro do grupo.",
+        "O Nubank ressaltou que o programa pode ser suspenso, alterado ou encerrado antes do prazo e que não há garantia de que o valor total será usado. As metas para 2031 dependem de produtos que ainda estão em teste, como cheque especial, consórcio e crédito consignado, e da expansão no México e na Colômbia. A empresa tratou as projeções como um cenário ilustrativo, e não como promessa de resultado."
+      ],
+      "analise": [
+        "Recompra de ações é uma forma de a empresa devolver dinheiro ao acionista sem pagar dividendos: com menos ações no mercado, cada uma passa a representar uma fatia maior do lucro. Não é garantia de valorização, e o investidor deve olhar o que está por trás, como lucro, inadimplência e crescimento. Para o cliente do banco, nada muda no dia a dia da conta, do cartão ou dos investimentos guardados nele, que seguem as regras de proteção do sistema financeiro, como o FGC para os produtos cobertos.",
+        "O que vale acompanhar é se as metas apresentadas, como o retorno acima de 40% em 2031, começam a aparecer nos próximos balanços trimestrais, e quanto do programa será de fato usado. Quem já tem ou pensa em ter ações de bancos e fintechs na carteira deve avaliar o peso de uma única empresa no total e o próprio prazo; o artigo do site sobre reserva de emergência lembra que dinheiro para imprevistos não deve ficar em renda variável, e a Calculadora do Milhão ajuda a ver o papel da constância nos aportes."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "bolsa",
+        "titulo": "ROE do Nubank x meta para 2031",
+        "valor": 32,
+        "min": 0,
+        "max": 50,
+        "alvo": 40,
+        "rotulo_alvo": "meta 2031: acima de 40%",
+        "rotulo": "ROE no 3º tri",
+        "sufixo": "%",
+        "decimais": 0
+      },
+      "fontes": [
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/nubank-recompra-us2-bilhoes/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/10/nubank-anuncia-recompra-acoes-2-bi-lucro-maior"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-10-3-mix.png",
+        "alt": "Caricatura de David Vélez, fundador e presidente-executivo do Nubank, segurando certificados de ações ao lado do gráfico que mostra a recompra subindo de US$ 1 bilhão para até US$ 2 bilhões, o dobro do programa anterior (ilustração gerada com IA)"
+      },
+      "slug": "2026-12-09-nubank-anuncia-recompra-de-ate-us-2-bilhoes-em-acoes-o-dobro-do"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "09/12/2026",
+      "publicado": "10/12/2026",
+      "titulo": "Samsung compra a Modexus, de refrigeração para data centers de IA, por US$ 14,5 bilhões",
+      "resumo": "É a maior aquisição da história da sul-coreana, acima da compra da Harman, de US$ 8 bilhões, em 2017.",
+      "texto": [
+        "A Samsung Electronics fechou acordo para comprar 100% da americana Modexus Solutions, fabricante de sistemas de refrigeração e gerenciamento térmico para data centers e climatização comercial, por US$ 14,5 bilhões. A empresa vai pagar US$ 267,35 por ação, em dinheiro. O contrato foi assinado em 8 de dezembro e divulgado no dia 9. É a maior aquisição da história da Samsung, acima da compra da Harman, de US$ 8 bilhões, em 2017.",
+        "Os data centers que rodam inteligência artificial consomem muita energia e geram muito calor, e resfriar os servidores virou um dos gargalos da expansão do setor. A Modexus tem sede em Wisconsin e mais de 9 mil funcionários. A compra reforça uma estratégia que a Samsung já vinha seguindo em climatização: em 2025, a empresa comprou a alemã FläktGroup por 1,5 bilhão de euros.",
+        "O negócio ainda depende da aprovação dos acionistas da Modexus e das autoridades regulatórias, incluindo órgãos de defesa da concorrência, e a conclusão é esperada para 2027. Segundo as empresas, a Modexus vai continuar operando com a equipe atual depois da compra. A aquisição coloca a Samsung de forma mais direta na disputa pelos investimentos bilionários em infraestrutura de IA, que vão além dos chips de memória que ela já fornece."
+      ],
+      "analise": [
+        "A notícia mostra para onde está indo o dinheiro da inteligência artificial: não só para chips e modelos, mas para tudo o que mantém os data centers funcionando, como energia e refrigeração. Para quem investe, isso ajuda a entender por que empresas de setores aparentemente tradicionais, como climatização e equipamentos elétricos, passaram a ser tratadas como parte do tema de IA. Também é um lembrete de que esses investimentos são muito grandes e dependem de a demanda por IA continuar crescendo no ritmo esperado.",
+        "Para o investidor brasileiro, a exposição a esse tema costuma vir por fundos e ETFs globais ou BDRs, e vale olhar o quanto da carteira já está concentrado em tecnologia antes de aumentar essa fatia, porque uma mudança de humor do mercado com a IA afeta muitas dessas empresas ao mesmo tempo. Investir em ativos lá fora também significa estar exposto ao dólar; o Conversor de Moedas do site ajuda a acompanhar o câmbio, e o prazo e a tolerância a oscilações devem guiar a decisão."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "tecnologia",
+        "rotulo": "Samsung compra a Modexus",
+        "valor": "US$ 14,5 bi",
+        "secundarios": [
+          {
+            "rotulo": "Harman (2017)",
+            "valor": "US$ 8 bi"
+          },
+          {
+            "rotulo": "Por ação",
+            "valor": "US$ 267,35"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Mundo Conectado",
+          "url": "https://www.mundoconectado.com.br/samsung/samsung-compra-modexus-refrigeracao-data-centers-ia/"
+        },
+        {
+          "nome": "Radar Digital",
+          "url": "https://radardigital.ai/artigos/samsung-compra-modexus-refrigeracao-ia"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-10-4.png",
+        "alt": "Número em destaque: US$ 14,5 bilhões pela Modexus, a maior compra da história da Samsung, comparada à Harman, de US$ 8 bilhões em 2017, 81% acima."
+      },
+      "slug": "2026-12-09-samsung-compra-a-modexus-de-refrigeracao-para-data-centers-de-ia-por"
+    },
     {
       "editoria": "Economia",
       "data": "07/12/2026",

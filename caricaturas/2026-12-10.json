@@ -1,0 +1,31 @@
+{
+  "data": "2026-12-10",
+  "itens": [
+    {
+      "slug": "2026-12-09-fed-sobe-os-juros-dos-eua-em-0-25-ponto-para-a-faixa-de-4-a-4-25-ao",
+      "n": 2,
+      "modo": "misto",
+      "pessoa": "Kevin Warsh",
+      "cor_fundo": "#1F5FA8",
+      "prompt": "Stylized editorial caricature of Kevin Warsh, slim face with neatly parted dark hair, strong eyebrows and a firm, serious, focused expression, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid deep blue background (#1F5FA8), one single flat background color. Wearing a dark navy suit with white shirt and a subtle tie, holding a large lever being pushed one notch upward. Left side: a neoclassical central bank building with marble columns in stark white and black. Right side: minimalist white and yellow vector icons representing rising interest rates, an upward arrow, a percent symbol, a thermometer and a shield against inflation. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-10-2.png",
+      "alt": "Caricatura de Kevin Warsh, presidente do Fed, empurrando uma alavanca para cima ao lado do gráfico que mostra o teto dos juros dos EUA subindo de 4% para 4,25%, com a Selic em 13,75% e a diferença caindo de 9,75 para 9,5 pontos (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Fed sobe os juros dos EUA em 0,25 ponto, para 4% a 4,25% ao ano, e a distância para a Selic cai a 9,5 pontos. https://diasinvestindo.com.br/noticias/2026-12-09-fed-sobe-os-juros-dos-eua-em-0-25-ponto-para-a-faixa-de-4-a-4-25-ao/",
+      "resultado": "ok: /assets/img/noticias/2026-12-10-2-mix.png"
+    },
+    {
+      "slug": "2026-12-09-nubank-anuncia-recompra-de-ate-us-2-bilhoes-em-acoes-o-dobro-do",
+      "n": 3,
+      "modo": "misto",
+      "pessoa": "David Vélez",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of David Vélez, short dark hair, trimmed dark beard and a calm, confident smile, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a casual dark sweater over a collared shirt, holding a stack of blank stock certificates tied with a ribbon. Left side: a modern glass skyscraper skyline in stark white and black. Right side: minimalist white and yellow vector icons representing a share buyback, a circular arrow returning coins, a smartphone with a blank screen and a rising bar chart. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-10-3.png",
+      "alt": "Caricatura de David Vélez, fundador e presidente-executivo do Nubank, segurando certificados de ações ao lado do gráfico que mostra a recompra subindo de US$ 1 bilhão para até US$ 2 bilhões, o dobro do programa anterior (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Nubank anuncia recompra de até US$ 2 bilhões em ações até o fim de 2027, o dobro do programa anterior. https://diasinvestindo.com.br/noticias/2026-12-09-nubank-anuncia-recompra-de-ate-us-2-bilhoes-em-acoes-o-dobro-do/",
+      "resultado": "ok: /assets/img/noticias/2026-12-10-3-mix.png"
+    }
+  ]
+}
