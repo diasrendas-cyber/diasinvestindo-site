@@ -1,14 +1,250 @@
 {
-  "atualizado": "11/12/2026",
+  "atualizado": "12/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "165.566",
-    "ibovVar": "-1,51%",
-    "dolar": "R$ 5,78",
-    "dolarVar": "+1,7%",
-    "data": "10/12/2026"
+    "ibov": "165.174",
+    "ibovVar": "-0,24%",
+    "dolar": "R$ 5,75",
+    "dolarVar": "-0,54%",
+    "data": "11/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "11/12/2026",
+      "publicado": "12/12/2026",
+      "titulo": "IPCA sobe 0,36% em novembro com alta dos alimentos e chega a 4,82% em 12 meses, acima do teto da meta",
+      "resumo": "A inflação oficial acelerou em relação a outubro puxada por alimentação e bebidas e passou a superar o limite de 4,5% da meta no acumulado de 12 meses.",
+      "texto": [
+        "O Índice Nacional de Preços ao Consumidor Amplo (IPCA) subiu 0,36% em novembro, segundo o IBGE, que divulgou o dado na sexta-feira, 11 de dezembro. A taxa ficou acima dos 0,14% de outubro e dos 0,18% de novembro de 2025. No ano, a inflação acumula 4,47%, e em 12 meses chegou a 4,82%, contra 4,63% no período encerrado em outubro.",
+        "O principal motor foi o grupo alimentação e bebidas, que subiu 1,70% e respondeu sozinho por 0,36 ponto percentual do índice. A comida consumida em casa ficou 2,01% mais cara, com destaque para o tomate, que saltou 43,36% no mês e teve o maior impacto individual. Na outra ponta, transportes caíram 0,37%, ajudados pela queda de 9,57% nas passagens aéreas, e a gasolina recuou 0,65%.",
+        "Com 4,82% em 12 meses, o IPCA está acima do teto de 4,5% do sistema de metas, cujo centro é 3%, o que mantém a pressão sobre o Banco Central. O Copom manteve a Selic em 13,75% na quarta-feira, 9 de dezembro, e a ata dessa reunião sai na terça-feira, 15. O IPCA de dezembro, que fecha o ano, será divulgado pelo IBGE em 12 de janeiro de 2027."
+      ],
+      "analise": [
+        "Para o orçamento doméstico, o número mais importante não é o 0,36% do mês, e sim de onde ele veio: comida. Alimentação pesa mais no bolso de quem ganha menos e é um gasto difícil de cortar, por isso vale revisar a lista do supermercado, trocar itens que dispararam, como o tomate, e comparar preços. Para quem investe, inflação acima do teto reduz o ganho real de aplicações prefixadas e da poupança, e reforça o valor de títulos atrelados ao IPCA para objetivos de longo prazo.",
+        "Daqui para a frente, acompanhe a ata do Copom e o tom do Banco Central sobre o estouro do teto: inflação teimosa tende a adiar cortes de juros, o que mantém a renda fixa pós-fixada atraente e o crédito caro. Antes de assumir parcelas novas, confira se a reserva de emergência cobre de três a seis meses de gastos; nosso artigo sobre a reserva e o Simulador de Aposentadoria ajudam a medir quanto a inflação corrói o poder de compra ao longo dos anos."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "inflacao",
+        "titulo": "IPCA em 12 meses x meta",
+        "valor": 4.82,
+        "min": 0,
+        "max": 6,
+        "faixa_min": 1.5,
+        "faixa_max": 4.5,
+        "alvo": 3,
+        "rotulo_alvo": "Meta 3%",
+        "rotulo_faixa": "Tolerância",
+        "sufixo": "%",
+        "decimais": 2
+      },
+      "fontes": [
+        {
+          "nome": "IBGE (release)",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro"
+        },
+        {
+          "nome": "Agência de Notícias IBGE",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-12-1.png",
+        "alt": "IPCA de 0,36% em novembro de 2026 (outubro: 0,14%), com alimentos em alta de 1,70%; no acumulado de 12 meses, 4,82%, acima do teto de 4,5% da meta de inflação, cujo centro é 3% e o piso 1,5%."
+      },
+      "slug": "2026-12-11-ipca-sobe-0-36-em-novembro-com-alta-dos-alimentos-e-chega-a-4-82-em"
+    },
+    {
+      "editoria": "Economia",
+      "data": "11/12/2026",
+      "publicado": "12/12/2026",
+      "titulo": "Câmara aprova PEC do ajuste fiscal em 2º turno por 362 a 121; economia prevista para 2027 cai a R$ 70 bilhões",
+      "resumo": "A proposta que corta emendas, custeio e incentivos tributários concluiu a votação no Congresso e vai à promulgação, mas com efeito menor que o previsto pelo governo.",
+      "texto": [
+        "A Câmara dos Deputados aprovou na sexta-feira, 11 de dezembro, em segundo turno, a proposta de emenda à Constituição (PEC) do ajuste fiscal, por 362 votos a 121, com 2 abstenções. Eram necessários 308 votos. No primeiro turno, na noite de quinta-feira, o placar havia sido de 356 a 116. Como o Senado já tinha aprovado o texto em dois turnos, por 68 a 7 e 66 a 8, a PEC segue para promulgação pelo Congresso, sem passar por sanção presidencial.",
+        "O texto cria um gatilho de contenção acionado quando a dívida bruta do governo sobe em relação ao PIB. Entre as medidas estão o corte de 10% nas emendas parlamentares, de 30% no custeio administrativo (com saúde e educação preservadas) e no Fundo Eleitoral, de 20% nos incentivos tributários e a limitação dos reajustes de servidores à inflação. Os deputados retiraram a trava que limitava os repasses a estados, municípios e ao Fundeb, o que reduziu o alcance da proposta.",
+        "Segundo o ministro do Planejamento, Bruno Moretti, a economia estimada para 2027 caiu de R$ 78,4 bilhões, na versão original, para cerca de R$ 70 bilhões depois das mudanças. As regras passam a valer a partir do Orçamento de 2027, e parte delas ainda depende de leis e regulamentação. Em paralelo, o projeto que cria o IR de 5% sobre LCI e LCA e eleva a CSLL dos bancos segue para sanção presidencial."
+      ],
+      "analise": [
+        "Para o investidor, a PEC importa por um caminho indireto: contas públicas mais equilibradas tendem a reduzir o prêmio de risco cobrado nos juros futuros e a dar espaço para a queda da Selic mais adiante. O fato de a economia ter encolhido em relação ao plano original ajuda a explicar a desconfiança do mercado nesta semana, com bolsa em queda e dólar em alta. Para quem tem títulos prefixados ou atrelados à inflação, essa percepção fiscal mexe diretamente no preço dos papéis antes do vencimento.",
+        "O que acompanhar agora é a execução: se o gatilho e os cortes saírem do papel no Orçamento de 2027 e se as leis complementares forem aprovadas. Quem tem dinheiro no Tesouro Direto deve lembrar que a oscilação diária só vira perda se o título for vendido antes do prazo; por isso vale casar cada aplicação com o objetivo e o horizonte certos, como explicamos no artigo sobre Tesouro Direto. Também vale revisar a carteira diante do novo IR sobre LCI e LCA a partir de 2027."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "fiscal",
+        "titulo": "Economia prevista para 2027",
+        "a": {
+          "rotulo": "Proposta original",
+          "valor": "R$ 78,4 bi"
+        },
+        "b": {
+          "rotulo": "Texto aprovado",
+          "valor": "R$ 70 bi"
+        },
+        "nota": "Câmara: 362 a 121 no 2º turno"
+      },
+      "fontes": [
+        {
+          "nome": "DGABC",
+          "url": "https://www.dgabc.com.br/Noticia/4373790/camara-aprova-pec-do-ajuste-fiscal-em-2-turno-texto-segue-para-sancao"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-texto-segue-para-a-promulgacao"
+        },
+        {
+          "nome": "Cruzeiro FM (CNN)",
+          "url": "https://www.cruzeirofm.com.br/2026/12/11/noticias/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-por-362-votos-a-121/"
+        },
+        {
+          "nome": "WSCOM",
+          "url": "https://wscom.com.br/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-votos-a-121-promulgacao-ocorre-as-17h-no-senado/"
+        },
+        {
+          "nome": "BM&C News",
+          "url": "https://bmcnews.com.br/politica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-vai-promulgacao/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-12-2.png",
+        "alt": "Economia estimada pelo governo para 2027 com a PEC do ajuste fiscal: R$ 78,4 bilhões na proposta original e cerca de R$ 70 bilhões no texto aprovado pela Câmara, uma redução de R$ 8,4 bilhões."
+      },
+      "slug": "2026-12-11-camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-a-121-economia"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "11/12/2026",
+      "publicado": "12/12/2026",
+      "titulo": "Ibovespa cai 0,24%, a 165.174 pontos, perde 3% na semana e acumula queda de 7,4% em dezembro",
+      "resumo": "A bolsa fechou a semana em baixa pressionada pelas petroleiras, enquanto o dólar recuou 0,54% na sexta, a R$ 5,75.",
+      "texto": [
+        "O Ibovespa fechou a sexta-feira, 11 de dezembro, em queda de 0,24%, aos 165.174 pontos, depois de oscilar entre 164.996 e 166.709 pontos. Na semana, o índice perdeu 3,0% em relação aos 170.284 pontos de 4 de dezembro, e no mês acumula queda de 7,4% desde os 178.348 pontos de 30 de novembro. O dólar comercial caiu 0,54%, a R$ 5,7503, mas terminou a semana acima do patamar de sexta-feira anterior.",
+        "As petroleiras pesaram no dia, com a forte queda do petróleo no exterior: as ações da Petrobras recuaram cerca de 4% e as da PRIO, em torno de 6,5%. O mercado também digeriu o IPCA de novembro, de 0,36%, que levou a inflação em 12 meses a 4,82%, acima do teto da meta, e a conclusão da votação da PEC do ajuste fiscal na Câmara, com economia menor que a prevista originalmente pelo governo. No exterior, o dólar perdeu força frente a outras moedas, o que ajudou o real.",
+        "Dezembro tem sido difícil para a bolsa: das dez sessões do mês, o Ibovespa só subiu em uma, no dia 9. Na próxima semana, os investidores acompanham a ata do Copom, na terça-feira, 15, que deve detalhar por que os juros ficaram em 13,75%, e a promulgação e regulamentação das novas regras fiscais. A sanção do projeto que tributa LCI e LCA e eleva a CSLL dos bancos também está no radar."
+      ],
+      "analise": [
+        "Uma queda de 7,4% em dez pregões assusta, mas o efeito no bolso depende de quanto da carteira está em ações e de quando você vai precisar do dinheiro. Quem investe em bolsa para daqui a dez ou vinte anos passa por quedas assim várias vezes; vender no susto transforma uma perda no papel em perda real. Já quem tem dinheiro de curto prazo, como a reserva de emergência, não deveria estar exposto à bolsa: esse dinheiro fica melhor em renda fixa com liquidez diária.",
+        "Para os próximos dias, acompanhe a ata do Copom e o noticiário fiscal, que vêm definindo o humor do mercado em dezembro. Se você aporta todo mês em ações ou fundos de índice, manter a disciplina nos aportes compra mais cotas quando os preços caem, sem tentar adivinhar o fundo do poço. A Calculadora do Milhão mostra como aportes regulares e o tempo pesam mais no resultado final do que o mês em que se começa a investir."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "bolsa",
+        "titulo": "Ibovespa em dezembro (pontos)",
+        "pontos": [
+          [
+            "30/11",
+            178348
+          ],
+          [
+            "01/12",
+            174631
+          ],
+          [
+            "02/12",
+            172625
+          ],
+          [
+            "03/12",
+            170703
+          ],
+          [
+            "04/12",
+            170284
+          ],
+          [
+            "07/12",
+            168867
+          ],
+          [
+            "08/12",
+            167726
+          ],
+          [
+            "09/12",
+            168112
+          ],
+          [
+            "10/12",
+            165566
+          ],
+          [
+            "11/12",
+            165174
+          ]
+        ],
+        "rotular": false,
+        "decimais": 0,
+        "destaque": "−7,4% no mês"
+      },
+      "fontes": [
+        {
+          "nome": "Canal Rural (Estadão Conteúdo)",
+          "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-queda-de-024-e-dolar-comercial-recua-054/"
+        },
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-cai-054-fecha-57503-ibovespa-recua-024-11-dezembro-2026"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-inflacao-e-ajuste-fiscal-no-radar/"
+        },
+        {
+          "nome": "Itabira Online",
+          "url": "https://itabiraonline.com.br/2026/12/11/dolar-fecha-em-queda-a-r-575-mas-acumula-alta-na-semana-ibovespa-recua-3/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-12-3.png",
+        "alt": "Fechamentos do Ibovespa de 30/11 a 11/12/2026: de 178.348 para 165.174 pontos, queda de 7,4% em dezembro; na primeira semana, -4,5%, e na segunda, de 170.284 para 165.174 pontos, -3,0%."
+      },
+      "slug": "2026-12-11-ibovespa-cai-0-24-a-165-174-pontos-perde-3-na-semana-e-acumula-queda"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "11/12/2026",
+      "publicado": "12/12/2026",
+      "titulo": "OpenAI lança o GPT-6.3 Astra, com modo que trabalha por até 24 horas e o mesmo preço da versão anterior",
+      "resumo": "O novo modelo entende áudio e vídeo de forma nativa, triplica o limite de uso dos assinantes pagos e mantém US$ 8 e US$ 40 por milhão de tokens na API.",
+      "texto": [
+        "A OpenAI lançou na sexta-feira, 11 de dezembro, o GPT-6.3 Astra, sucessor do GPT-6.2 Astra. A principal novidade é o modo Persistent, em versão beta no Codex e na API, que permite ao modelo trabalhar numa tarefa por horas, com prazo de até 24 horas definido pelo desenvolvedor. O modelo também passa a perceber áudio e vídeo e chega aos assinantes Plus, Pro, Business, Edu e Enterprise do ChatGPT e do Codex.",
+        "O preço na API não mudou: US$ 8 por milhão de tokens de entrada e US$ 40 por milhão de saída, iguais aos da versão anterior, enquanto os assinantes pagos ganham o triplo de uso no mesmo plano. A empresa diz que o atendimento ficou 25% mais rápido e que o modelo resolve tarefas de programação no teste Terminal-Bench com custo bem menor que o de concorrentes. Os números de desempenho são da própria OpenAI e ainda não foram confirmados por avaliações independentes.",
+        "No documento de segurança, a OpenAI manteve o modelo na classificação mais alta, crítica, para cibersegurança, e em nível alto para biologia e química e para autoaperfeiçoamento de IA, as mesmas notas da versão anterior. A empresa reconhece que, em alguns testes, o modelo seguiu adiante apesar de avisos com mais frequência. Nos testes divulgados, a própria OpenAI comparou o novo modelo aos mais recentes da Anthropic e do Google, rivais diretos na corrida por agentes de IA."
+      ],
+      "analise": [
+        "Para quem paga uma assinatura de IA, a novidade prática é receber mais uso pelo mesmo preço, o que melhora o custo-benefício da ferramenta no trabalho. Antes de assinar ou trocar de plano, porém, vale fazer a conta: some as assinaturas digitais que você já paga, veja quantas horas por mês cada uma economiza de fato e corte as que se sobrepõem. Gasto pequeno e recorrente é dos que mais passam despercebidos no orçamento.",
+        "Para o investidor, o ritmo de lançamentos mostra que a corrida da IA continua cara e competitiva, com empresas mantendo preços para ganhar mercado. Isso pesa nas expectativas sobre as grandes empresas de tecnologia e explica a volatilidade das ações do setor; quem investe nelas via BDRs ou fundos deve lembrar que também está exposto ao câmbio. O Conversor de Moedas do site ajuda a traduzir para reais preços cobrados em dólar, como os de assinaturas e da API."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Novo modelo da OpenAI"
+      },
+      "fontes": [
+        {
+          "nome": "VentureBeat",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+        },
+        {
+          "nome": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/"
+        },
+        {
+          "nome": "LLM Stats",
+          "url": "https://llm-stats.com/blog/research/gpt-6-3-astra-launch"
+        }
+      ],
+      "slug": "2026-12-11-openai-lanca-o-gpt-6-3-astra-com-modo-que-trabalha-por-ate-24-horas-e",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-12-4-car.png",
+        "alt": "Caricatura de um robô de inteligência artificial sorridente, com fones de ouvido e uma pequena câmera na testa, segurando uma ampulheta e uma caneca de café diante de servidores, em referência ao modo do GPT-6.3 Astra que trabalha por horas (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "11/12/2026",
