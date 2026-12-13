@@ -1,5 +1,5 @@
 {
-  "atualizado": "12/12/2026",
+  "atualizado": "13/12/2026",
   "ticker": {
     "selic": "13,75%",
     "ibov": "165.174",
@@ -9,6 +9,201 @@
     "data": "11/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "11/12/2026",
+      "publicado": "13/12/2026",
+      "titulo": "Aneel aprova Tarifa Hora Certa: conta de luz terá preço por horário a partir de 2028 para quem consome mais",
+      "resumo": "Consumidores de baixa tensão com média a partir de 500 kWh por mês passarão, em três etapas até 2031, a pagar mais caro pela energia no horário de ponta e menos no resto do dia.",
+      "texto": [
+        "A Agência Nacional de Energia Elétrica (Aneel) aprovou na sexta-feira, 11 de dezembro, a Tarifa Hora Certa, modelo em que o preço da energia muda conforme o horário do consumo. A regra vale para unidades de baixa tensão, como casas, comércios e propriedades rurais, com consumo médio a partir de 500 kWh por mês nos últimos 12 meses. A entrada será em fases: em abril de 2028 para quem consome 1.800 kWh ou mais, em abril de 2029 para quem passa de 1.000 kWh e em abril de 2031 para quem gasta a partir de 500 kWh. Pelas estimativas divulgadas com a aprovação, cerca de 95% dos consumidores de baixa tensão ficam fora do enquadramento automático.",
+        "Nos dias úteis, o dia será dividido em três faixas: a ponta, com três horas seguidas e o preço mais alto, normalmente no começo da noite; o intermediário, em geral uma hora antes e uma depois da ponta; e o fora de ponta, mais barato, no restante do tempo. Fins de semana e feriados nacionais terão a tarifa mais baixa nas 24 horas. A ideia é estimular o uso da energia fora do horário em que a rede fica mais carregada, e os horários exatos e os valores vão variar de distribuidora para distribuidora. O modelo substitui a Tarifa Branca, criada em 2018 e de adesão voluntária.",
+        "Antes da cobrança, as distribuidoras terão de enviar pelo menos três contas informativas mostrando quanto o cliente pagaria no novo modelo, sem efeito no valor devido, e arcar com a troca dos medidores. Quem não quiser a tarifa por horário poderá optar pela Tarifa Plana Temporária, com preço único durante todo o dia, mas de 3,4% a 5,2% mais cara que a convencional e disponível por até três anos a partir de cada fase. Famílias da Tarifa Social ficam de fora, e consumidores abaixo de 500 kWh poderão aderir de forma voluntária. Numa simulação divulgada com a aprovação, com tarifas da Cemig de 2026 e sem impostos, uma casa de 600 kWh que paga R$ 542 no modelo atual pagaria R$ 490 com 5% do consumo na ponta e R$ 591 com 20%."
+      ],
+      "analise": [
+        "Para a maior parte das famílias, nada muda agora: a cobrança automática só começa em 2028 e mira primeiro quem consome muito, como casas com ar-condicionado ligado o dia todo, piscina aquecida ou pequenos comércios. Ainda assim, a regra muda a lógica da conta de luz: deixa de importar só quanto se gasta e passa a importar quando se gasta. A simulação mostra o tamanho do efeito: a mesma casa de 600 kWh pode pagar cerca de R$ 50 a menos ou a mais por mês, dependendo de usar chuveiro elétrico, forno e ar-condicionado dentro ou fora das três horas de ponta. Para um orçamento apertado, essa diferença ao longo de um ano chega a algumas centenas de reais.",
+        "O que acompanhar: a divulgação, pela distribuidora da sua região, dos horários de ponta e dos preços de cada faixa, e as contas informativas, que vão mostrar na prática se o seu perfil ganha ou perde com o novo modelo. Até lá, vale observar o próprio consumo: o histórico de 12 meses impresso na conta indica se a sua casa chega perto dos limites de 500, 1.000 ou 1.800 kWh. A tarifa plana dá previsibilidade, mas custa mais, então a escolha depende de quanto você consegue deslocar o uso de aparelhos pesados para outros horários. Quem planeja comprar um aparelho de alto consumo ou um carro elétrico deve colocar essa regra na conta, e a planilha de orçamento dos nossos artigos ajuda a medir o peso da energia no mês."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "energia",
+        "titulo": "Conta de 600 kWh por mês",
+        "subtitulo": "Simulação com tarifas da Cemig de 2026, sem impostos",
+        "prefixo": "R$ ",
+        "barras": [
+          {
+            "rotulo": "Hoje",
+            "valor": 542
+          },
+          {
+            "rotulo": "Perfil médio",
+            "valor": 527
+          },
+          {
+            "rotulo": "5% na ponta",
+            "valor": 490,
+            "destaque": true
+          },
+          {
+            "rotulo": "20% na ponta",
+            "valor": 591
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/tarifa-hora-certa-comeca-em-2028-e-muda-cobranca-de-energia-para-milhoes-de-consumidores/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/minhas-financas/luz-mais-cara-a-noite-veja-quem-entra-na-nova-tarifa-da-aneel-e-quanto-muda-a-conta/"
+        },
+        {
+          "nome": "Plox",
+          "url": "https://plox.com.br/noticia/12/12/2026/aneel-tarifa-hora-certa-cobranca-por-horario-energia-eletrica"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-13-1.png",
+        "alt": "Linha do tempo da Tarifa Hora Certa aprovada pela Aneel em 11/12/2026: cobrança automática a partir de abril de 2028 para consumo de 1.800 kWh ou mais por mês, abril de 2029 para 1.000 kWh ou mais e abril de 2031 para 500 kWh ou mais."
+      },
+      "slug": "2026-12-11-aneel-aprova-tarifa-hora-certa-conta-de-luz-tera-preco-por-horario-a"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "11/12/2026",
+      "publicado": "13/12/2026",
+      "titulo": "Petróleo Brent cai 6%, a US$ 84,77, menor fechamento desde agosto, após troca de governo em Israel",
+      "resumo": "A posse de Gadi Eisenkot no lugar de Benjamin Netanyahu e a pressão no Congresso dos EUA para encerrar as hostilidades com o Irã reduziram o prêmio de risco e derrubaram o barril.",
+      "texto": [
+        "O petróleo Brent, principal referência internacional, fechou a sexta-feira, 11 de dezembro, cotado a US$ 84,77 o barril, queda de 6% no dia e menor fechamento desde agosto. Na véspera, o contrato para entrega em fevereiro tinha terminado a US$ 90,18, o que significa um recuo de US$ 5,41 em um único pregão. Nos Estados Unidos, o WTI caiu 5,75%, para US$ 77,20 o barril, também no menor nível desde agosto. A queda aconteceu em um dia de forte movimentação nos mercados de energia.",
+        "O recuo veio depois que o general Gadi Eisenkot assumiu o cargo de primeiro-ministro de Israel no lugar de Benjamin Netanyahu, na quinta-feira, 10. Analistas avaliam que o novo governo tende a adotar uma postura mais moderada em relação ao Irã, o que diminui o risco de novos ataques e de interrupções no fornecimento da região. No mesmo dia, a Câmara dos Representantes dos EUA aprovou, por 213 votos a 208, uma resolução que orienta o presidente Donald Trump a retirar as forças americanas das hostilidades contra o Irã sem autorização do Congresso. O mercado também já projeta excesso de oferta de petróleo em 2027.",
+        "O efeito para o Brasil depende de o novo patamar se manter. Petróleo mais barato tende a aliviar o custo de combustíveis, fretes e passagens aéreas e ajuda a conter a inflação, que fechou novembro em 4,82% em 12 meses, acima do teto da meta. Por outro lado, reduz a receita das petroleiras e a arrecadação ligada ao setor, como os royalties. No radar dos próximos dias estão a cúpula do G20 em Miami, em 14 e 15 de dezembro, e a evolução das negociações no Oriente Médio."
+      ],
+      "analise": [
+        "Para o bolso, a queda do petróleo é uma notícia que chega devagar. O preço da gasolina e do diesel nas bombas não acompanha o barril dia a dia: depende da política de preços da Petrobras, do câmbio e dos impostos, e só muda se o novo nível se sustentar por semanas. Ainda assim, um barril mais barato ajuda a conter a inflação de transportes e fretes, e inflação menor é condição para o Banco Central começar a cortar a Selic, hoje em 13,75%. Para quem investe, o efeito é duplo: alivia empresas que usam muito combustível, como aéreas e transportadoras, e pesa sobre as petroleiras, que têm peso relevante no Ibovespa e nos dividendos pagos na bolsa.",
+        "O que acompanhar: se o Brent se mantém abaixo de US$ 90 nas próximas semanas, o que abre espaço para reajustes para baixo, e o dólar, porque o combustível é cotado em moeda americana e um real mais fraco anula parte do alívio. O petróleo é um dos ativos mais voláteis do mundo, e uma mudança no cenário geopolítico pode reverter a queda em poucos dias. Por isso, não vale montar o orçamento contando com gasolina mais barata, nem mudar a carteira por causa de um único pregão. Quem quer acompanhar o efeito do câmbio pode usar o Conversor de Moedas do site, e a reserva de emergência continua sendo a melhor proteção contra esse tipo de oscilação."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "bolsa",
+        "rotulo": "Brent (US$ por barril), 11/12",
+        "valor": "US$ 84,77",
+        "variacao": "-6,0%",
+        "secundarios": [
+          {
+            "rotulo": "WTI",
+            "valor": "US$ 77,20",
+            "variacao": "-5,75%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo (EFE)",
+          "url": "https://www.gazetadopovo.com.br/economia/brent-despenca-6-e-fecha-a-us-8477-menor-nivel-desde-o-fim-de-agosto/"
+        },
+        {
+          "nome": "Jornal de Brasília (AFP)",
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/petroleo-fecha-em-baixa-2/"
+        },
+        {
+          "nome": "3News",
+          "url": "https://3news.com/business/economy/oil-price-lowest-since-august"
+        },
+        {
+          "nome": "Cooperativa (EFE)",
+          "url": "https://cooperativa.cl/noticias/economia/materias-primas/petroleo/el-brent-cayo-6-entre-las-esperanzas-de-una-desescalada-en-medio-oriente/2026-12-11/203602.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-13-2.png",
+        "alt": "Petróleo Brent cai de US$ 90,18 para US$ 84,77 o barril entre 10 e 11/12/2026, recuo de US$ 5,41 (−6%), menor fechamento desde agosto; o WTI caiu 5,75%, a US$ 77,20."
+      },
+      "slug": "2026-12-11-petroleo-brent-cai-6-a-us-84-77-menor-fechamento-desde-agosto-apos"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "09/12/2026",
+      "publicado": "13/12/2026",
+      "titulo": "Broadcom vende US$ 22,3 bilhões em chips de IA no trimestre, alta de 245%, e eleva previsão para 2027",
+      "resumo": "A fabricante de chips quase dobrou a receita em um ano, para US$ 35,4 bilhões, e agora espera US$ 125 bilhões em vendas ligadas à inteligência artificial no ano fiscal de 2027.",
+      "texto": [
+        "A Broadcom, uma das maiores fabricantes de chips do mundo, divulgou em 9 de dezembro o resultado do quarto trimestre do seu ano fiscal, encerrado em 1º de novembro. A receita somou US$ 35,44 bilhões, alta de 97% sobre os US$ 18,02 bilhões do mesmo período de 2025. Só os semicondutores para inteligência artificial renderam US$ 22,3 bilhões, 245% a mais que um ano antes, o equivalente a cerca de 63% das vendas totais. O lucro por ação ajustado foi de US$ 3,91, ante US$ 1,95 um ano antes.",
+        "O salto vem dos processadores sob medida que a Broadcom desenha para grandes empresas de tecnologia treinarem e rodarem modelos de IA, e dos equipamentos de rede que ligam esses chips nos data centers. A corrida das gigantes do setor por capacidade de computação fez das encomendas de chips um dos principais termômetros da expansão da IA. Para o primeiro trimestre do ano fiscal de 2027, que termina em janeiro, a empresa projeta receita de cerca de US$ 38,7 bilhões, o dobro de um ano antes, com US$ 26 bilhões vindos de chips de IA. O presidente-executivo, Hock Tan, afirmou que os fundamentos do negócio de IA \"continuam fortes\".",
+        "Na teleconferência com analistas, a companhia elevou de US$ 115 bilhões para US$ 125 bilhões a previsão de receita com IA no ano fiscal de 2027. A Broadcom também aumentou em 11% o dividendo trimestral, para US$ 0,72 por ação, a ser pago em 31 de dezembro, e aprovou a recompra de até US$ 20 bilhões em ações até o fim de 2027. O resultado chega num momento de dúvidas do mercado sobre o tamanho e o financiamento dos investimentos em IA, que vêm provocando oscilações fortes nas ações de tecnologia."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, o balanço da Broadcom é um sinal de que o dinheiro gasto em inteligência artificial continua virando receita para quem fornece a infraestrutura: chips e redes dos data centers. Isso importa mesmo para quem não tem ações americanas, porque muitos fundos internacionais, ETFs de tecnologia e BDRs negociados na B3 têm peso grande nessas empresas, e o desempenho delas mexe com o patrimônio de quem diversificou para fora. Ao mesmo tempo, uma alta de 245% em um ano mostra como o setor depende de poucos clientes gigantes e de um ciclo de investimento que pode desacelerar.",
+        "O que acompanhar: se as grandes empresas de tecnologia mantêm os planos de gastos com data centers em 2027 e se as previsões da própria Broadcom se confirmam trimestre a trimestre. Para quem investe no exterior, o resultado em reais depende também do dólar, que pode ampliar ou reduzir o ganho, e o Conversor de Moedas do site ajuda a fazer essa conta. Concentrar a carteira num único tema, por mais promissor que pareça, aumenta o risco; diversificação e horizonte longo, como o usado na Calculadora do Milhão, ajudam a atravessar as fases de euforia e de correção do setor."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "ia",
+        "titulo": "Receita com IA prevista para o ano fiscal de 2027",
+        "a": {
+          "rotulo": "Previsão anterior",
+          "valor": "US$ 115 bi"
+        },
+        "b": {
+          "rotulo": "Nova previsão",
+          "valor": "US$ 125 bi"
+        },
+        "variacao": "+8,7%"
+      },
+      "fontes": [
+        {
+          "nome": "Broadcom (comunicado de resultados, SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "nome": "Investing.com (transcrição da teleconferência)",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-13-3.png",
+        "alt": "Receita da Broadcom no quarto trimestre fiscal de 2026: US$ 35,4 bilhões, dos quais US$ 22,3 bilhões (cerca de 63%) em chips de inteligência artificial, alta de 245% em um ano."
+      },
+      "slug": "2026-12-09-broadcom-vende-us-22-3-bilhoes-em-chips-de-ia-no-trimestre-alta-de"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "11/12/2026",
+      "publicado": "13/12/2026",
+      "titulo": "China confirma Xi Jinping no G20 em Miami, e Trump diz que vai estender a trégua comercial",
+      "resumo": "A cúpula de 14 e 15 de dezembro deve reunir os presidentes dos EUA e da China, que discutirão a trégua tarifária entre os dois países, com vencimento em janeiro.",
+      "texto": [
+        "O governo chinês confirmou na sexta-feira, 11 de dezembro, que o presidente Xi Jinping vai participar da cúpula de líderes do G20 em Miami, na Flórida, marcada para 14 e 15 de dezembro. Segundo o Ministério das Relações Exteriores da China, Xi fará um discurso no encontro. Um dia antes, o presidente americano, Donald Trump, afirmou que os Estados Unidos vão estender a trégua comercial com a China, que vence em janeiro. Pequim não confirmou a prorrogação e encaminhou as perguntas sobre o assunto às autoridades responsáveis.",
+        "A trégua interrompeu a escalada da guerra tarifária entre as duas maiores economias do mundo. Em troca da pausa, Pequim se comprometeu a ampliar as compras de produtos agrícolas americanos, principalmente soja, e suspendeu por tempo limitado restrições às exportações de terras raras, minerais usados em eletrônicos e carros elétricos. A reunião em Miami deve indicar se a pausa continua em 2027. Os controles americanos sobre a venda de chips avançados de inteligência artificial para a China seguem como ponto de atrito entre os dois governos.",
+        "Para o Brasil, o desfecho importa porque a China é a maior compradora da soja brasileira, e compras maiores nos Estados Unidos podem disputar espaço com o grão nacional. Uma trégua prolongada, por outro lado, tende a reduzir a incerteza nos mercados globais, o que costuma favorecer moedas de países emergentes, como o real. A cúpula ocorre num momento de oscilação forte nas bolsas e nos preços das commodities, com o petróleo no menor nível desde agosto. O resultado da conversa entre Trump e Xi deve ser conhecido nesta semana."
+      ],
+      "analise": [
+        "Para quem cuida do próprio dinheiro, o encontro entre Trump e Xi pesa principalmente pelo câmbio e pelas commodities. Quando a tensão entre EUA e China sobe, investidores costumam buscar proteção no dólar, e o real tende a se desvalorizar, o que encarece viagens, compras em sites estrangeiros e produtos importados. Uma trégua estendida reduz esse risco no curto prazo, mas não resolve as disputas de fundo, como a dos chips de IA. Para o agronegócio brasileiro, o efeito é ambíguo: menos tensão ajuda o comércio global, mas mais compras chinesas de soja americana disputam espaço com a nossa.",
+        "O que acompanhar: o comunicado depois da cúpula e, principalmente, se a China confirma oficialmente a prorrogação, já que até agora só o lado americano falou. Quem tem viagem ou compra em dólar marcada para os próximos meses pode diluir a compra da moeda ao longo do tempo, em vez de tentar acertar o melhor dia, e usar o Conversor de Moedas do site para planejar o gasto. Nos investimentos, notícias de política comercial costumam provocar oscilações fortes e passageiras; o mais importante é manter a reserva de emergência em renda fixa e não tomar decisões de longo prazo com base em uma única reunião."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "cambio",
+        "titulo": "G20 em Miami"
+      },
+      "fontes": [
+        {
+          "nome": "World Today News",
+          "url": "https://www.world-today-news.com/trump-vows-to-extend-trade-truce-as-xi-arrives-for-miami-g20-beijing-stays-silent/"
+        },
+        {
+          "nome": "Particle",
+          "url": "https://particle.news/story/trump-says-us-will-extend-trade-truce-as-xi-heads-to-miami-g20"
+        },
+        {
+          "nome": "Particle",
+          "url": "https://particle.news/story/g20-opens-in-miami-as-trump-and-xi-meet-to-weigh-extension-of-us-china-trade-truce"
+        }
+      ],
+      "slug": "2026-12-11-china-confirma-xi-jinping-no-g20-em-miami-e-trump-diz-que-vai"
+    },
     {
       "editoria": "Economia",
       "data": "11/12/2026",
