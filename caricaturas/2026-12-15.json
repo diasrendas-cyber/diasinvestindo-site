@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-15",
+  "itens": [
+    {
+      "slug": "2026-12-14-stf-tem-4-votos-a-0-para-manter-a-jornada-de-42-horas-a-partir-de",
+      "n": 1,
+      "modo": "misto",
+      "pessoa": "Flávio Dino",
+      "cor_fundo": "#1F5FA8",
+      "prompt": "Stylized editorial caricature of Flávio Dino, Brazilian Supreme Court justice, round full face, short graying dark hair with receding hairline, thick eyebrows and a calm, attentive, serious expression, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid deep blue background (#1F5FA8), one single flat background color. Wearing a black judicial robe over a white shirt and dark tie, holding a large round wall clock with a blank face and two hands. Left side: a modernist courthouse with slender curved white columns and a flat roof in stark white and black. Right side: minimalist white and yellow vector icons representing shorter working hours, a blank calendar page, a worker's hard hat, a balance scale and a briefcase. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-15-1.png",
+      "alt": "Caricatura do ministro Flávio Dino, relator no STF, segurando um relógio, ao lado do gráfico com dez círculos: quatro votos por manter a jornada de 42 horas a partir de 16/12, seis ministros por votar e 2 votos faltando para a maioria de 6 (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "STF tem 4 votos a 0 para manter a jornada de 42 horas a partir de amanhã. https://diasinvestindo.com.br/noticias/2026-12-14-stf-tem-4-votos-a-0-para-manter-a-jornada-de-42-horas-a-partir-de/",
+      "resultado": "falhou: créditos insuficientes no ElevenLabs (restam 149, a imagem exige 406)"
+    }
+  ]
+}
