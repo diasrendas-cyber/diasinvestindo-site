@@ -1,14 +1,225 @@
 {
-  "atualizado": "15/12/2026",
+  "atualizado": "16/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "163.550",
-    "ibovVar": "-0,98%",
+    "ibov": "162.466",
+    "ibovVar": "-0,66%",
     "dolar": "R$ 5,77",
-    "dolarVar": "+0,40%",
-    "data": "14/12/2026"
+    "dolarVar": "-0,03%",
+    "data": "15/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "15/12/2026",
+      "publicado": "16/12/2026",
+      "titulo": "STF decide por 7 a 3, e jornada de 42 horas começa nesta quarta, sem corte de salário",
+      "resumo": "Tribunal rejeitou o adiamento pedido por entidades empresariais; em dezembro de 2027 o limite cai para 40 horas semanais.",
+      "texto": [
+        "O Supremo Tribunal Federal concluiu na noite de terça-feira, 15 de dezembro, o julgamento que confirma o fim da escala 6x1, por 7 votos a 3. Com isso, a jornada máxima cai de 44 para 42 horas semanais a partir desta quarta-feira, 16, com dois dias de descanso remunerado por semana. O salário mensal não pode ser reduzido. Acompanharam o relator, Flávio Dino, os ministros Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes, Cristiano Zanin, Dias Toffoli e Nunes Marques.",
+        "As quatro ações foram movidas por entidades empresariais, que pediam mais prazo para se adaptar à Emenda Constitucional 141/2026. Luiz Fux e André Mendonça votaram por adiar o início. Edson Fachin aceitou a data, mas discordou de um ponto: para ele, o tempo que passa da oitava hora diária deveria ser pago como extra. Prevaleceu a regra do relator, que permite, sem acordo coletivo, dividir as 42 horas em cinco dias de até 8 horas e 24 minutos, sem adicional pelos 24 minutos durante a transição.",
+        "Acordos e convenções coletivas podem distribuir as horas de outra forma, desde que preservem os descansos. Cláusulas incompatíveis com a emenda deixam de valer agora, e empresas e sindicatos têm 90 dias para renegociar as contrapartidas. Micro e pequenas empresas seguem a regra geral até que o Congresso aprove uma lei específica. A etapa seguinte já tem data: em 16 de dezembro de 2027, o limite passa para 40 horas semanais."
+      ],
+      "analise": [
+        "Com o mesmo salário e menos horas, cada hora de trabalho passa a valer cerca de 4,8% mais para quem cumpria as 44 horas (a conta é 44 dividido por 42). Isso não aparece como aumento no contracheque, mas tende a pesar quando houver hora extra, porque ela é calculada sobre o valor da hora. O risco está do outro lado: se a empresa reorganizar os turnos e cortar extras, a renda total do mês pode cair. Antes de assumir uma parcela nova, refaça o orçamento só com o salário fixo e veja se ele fecha.",
+        "Nos próximos dias, guarde três documentos: o comunicado da empresa com a nova escala, o registro de ponto e o contracheque de janeiro, para conferir se as 42 horas e as duas folgas foram respeitadas. Os 90 dias de renegociação também merecem atenção, porque benefícios ligados à jornada antiga podem mudar. Para o pequeno empregador, o custo chega antes de qualquer ganho de produtividade, e vale simular a folha com as 42 horas e já com as 40 de 2027. O artigo do site sobre reserva de emergência ajuda a calcular um colchão para essa fase."
+      ],
+      "arte": {
+        "tipo": "rosca",
+        "tema": "emprego",
+        "titulo": "Placar final no STF",
+        "partes": [
+          {
+            "rotulo": "Manter a data",
+            "valor": 7
+          },
+          {
+            "rotulo": "Divergentes",
+            "valor": 3
+          }
+        ],
+        "centro": "7 a 3"
+      },
+      "fontes": [
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/justica/com-divergencias-de-fux-fachin-e-mendonca-stf-conclui-julgamento-e-mantem-fim-da-escala-6x1-para-esta-quarta"
+        },
+        {
+          "nome": "TVT News",
+          "url": "https://tvtnews.com.br/fim-da-escala-6x1-hoje-marca-inicio-da-escala-5x2"
+        },
+        {
+          "nome": "Agenda do Poder",
+          "url": "https://agendadopoder.com.br/fim-da-escala-6x1-stf-tem-8-votos-a-1-para-nova-jornada-comecar-nesta-quarta/"
+        },
+        {
+          "nome": "Rede 98",
+          "url": "https://rede98.com.br/noticias/stf-forma-maioria-para-manter-fim-da-escala-6x1-a-partir-desta-quarta-feira-16-entenda-o-que-muda/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-16-1.png",
+        "alt": "Linha em degraus da jornada máxima semanal: 44 horas até 15/12/2026, 42 horas a partir de 16/12/2026 e 40 horas a partir de 16/12/2027, sem redução do salário mensal."
+      },
+      "slug": "2026-12-15-stf-decide-por-7-a-3-e-jornada-de-42-horas-comeca-nesta-quarta-sem"
+    },
+    {
+      "editoria": "Juros",
+      "data": "15/12/2026",
+      "publicado": "16/12/2026",
+      "titulo": "Ata do Copom projeta inflação de 5,1% em 2027, acima do teto, e não dá prazo para cortar a Selic",
+      "resumo": "Banco Central vê a economia perder força, mas diz que as expectativas de inflação ainda pedem juros altos por mais tempo.",
+      "texto": [
+        "O Banco Central elevou de 4,7% para 5,1% a sua projeção de inflação para 2027, segundo a ata da última reunião do Copom, divulgada na terça-feira, 15 de dezembro. Para 2026, a estimativa é de 5,5%. As duas ficam acima do teto da meta, de 4,5%. Para o segundo trimestre de 2028, prazo que o comitê usa para calibrar os juros, a projeção é de 3,6%, dentro da faixa, mas ainda distante do centro de 3%. A Selic foi mantida em 13,75% ao ano, em decisão unânime.",
+        "O documento descreve uma economia que desacelera, com mais força nos setores sensíveis aos juros, mas com desemprego ainda em níveis historicamente baixos. Os rendimentos dos trabalhadores crescem acima da produtividade, o que pode pressionar preços. O comitê também cita o petróleo, os conflitos no Oriente Médio e a piora das expectativas de inflação para prazos mais longos. Os cálculos partem de um dólar a R$ 5,70.",
+        "A ata não traz prazo para a volta dos cortes, interrompidos em novembro, e afirma que o Banco Central pode agir com firmeza se choques de oferta se espalharem para outros preços. Os próximos sinais chegam na quinta-feira, 17, com o Relatório de Política Monetária. A próxima decisão sobre a Selic está marcada para 26 e 27 de janeiro de 2027. Os analistas consultados pelo Banco Central esperam que a taxa termine 2027 em 13%."
+      ],
+      "analise": [
+        "A combinação de juros e inflação da ata tem dois lados para o seu bolso. Se a Selic ficasse em 13,75% durante todo o ano de 2027 e a inflação fosse de 5,1%, como projeta o Banco Central, uma aplicação que rende a taxa cheia teria ganho real em torno de 8% no ano, antes do imposto. É uma simulação, não uma previsão, porque os juros podem cair no caminho. Na outra ponta, quem tem dívida cara paga muito mais do que isso, e por isso trocar ou quitar o crédito mais caro costuma render mais do que qualquer aplicação.",
+        "Para decidir prazos, observe menos a data do próximo corte e mais a direção das projeções: enquanto o número de 2027 subir, a pausa tende a se prolongar. Um título prefixado trava a taxa de hoje, mas oscila se for vendido antes do vencimento; o pós-fixado acompanha a Selic e combina com a reserva; o atrelado ao IPCA protege o poder de compra em metas longas. O artigo do site sobre o Tesouro Direto compara os três, e a Calculadora do Milhão permite testar o plano com juros menores, para não depender do cenário atual."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "juros",
+        "titulo": "Projeções do BC para o IPCA",
+        "pontos": [
+          [
+            "2026",
+            5.5
+          ],
+          [
+            "2027",
+            5.1
+          ],
+          [
+            "2º tri 2028",
+            3.6
+          ]
+        ],
+        "rotular": true,
+        "sufixo": "%",
+        "decimais": 1,
+        "destaque": "Teto da meta: 4,5%"
+      },
+      "fontes": [
+        {
+          "nome": "CartaCapital",
+          "url": "https://www.cartacapital.com.br/economia/copom-ve-inflacao-pressionada-e-defende-selic-alta-por-mais-tempo/"
+        },
+        {
+          "nome": "18 Horas",
+          "url": "https://18horas.com.br/economia/ata-do-copom-expectativa-de-inflacao-nao-permite-corte-de-juros-diz-banco-central/"
+        },
+        {
+          "nome": "Acionista",
+          "url": "https://acionista.com.br/ata-copom-dezembro-2026/"
+        },
+        {
+          "nome": "Remessa Online",
+          "url": "https://www.remessaonline.com.br/blog/ata-do-copom-dezembro-2026/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-16-2.png",
+        "alt": "Projeções do Banco Central para a inflação em 12 meses: 5,5% no fim de 2026 e 5,1% no fim de 2027, acima do teto de 4,5%, e 3,6% no segundo trimestre de 2028, dentro da faixa, mas acima da meta de 3%."
+      },
+      "slug": "2026-12-15-ata-do-copom-projeta-inflacao-de-5-1-em-2027-acima-do-teto-e-nao-da"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "15/12/2026",
+      "publicado": "16/12/2026",
+      "titulo": "Ibovespa cai 0,66%, a 162.466 pontos, na décima queda em 11 pregões de dezembro; dólar fica em R$ 5,77",
+      "resumo": "Petrobras e bancos puxaram a quarta baixa seguida, e o índice renovou o menor fechamento desde 13 de janeiro.",
+      "texto": [
+        "O Ibovespa fechou a terça-feira, 15 de dezembro, em queda de 0,66%, aos 162.466 pontos, no menor fechamento desde 13 de janeiro. Foi a quarta baixa seguida e a décima em 11 pregões de dezembro. No mês, o índice já perde 8,91%, quase 16 mil pontos, e a alta acumulada no ano encolheu para menos de 1%. O dólar comercial ficou praticamente parado, com recuo de 0,03%, a R$ 5,77, depois de passar de R$ 5,80 durante o dia.",
+        "A Petrobras pesou, com queda de 1,29% nas ações preferenciais, porque o petróleo Brent recuou 1,9%, para US$ 83,17 o barril. Entre os bancos, o Itaú caiu 1,90%, o Banco do Brasil, 0,93%, e o Bradesco, 0,88%. Magazine Luiza foi na direção contrária e subiu 3,89%. A ata do Copom reforçou a leitura de juros altos por mais tempo, e o exterior não ajudou: em Nova York, o S&P 500 perdeu 1,30% e o Dow Jones, 1,62%.",
+        "Nesta quarta-feira, os investidores acompanham os dados de vendas no varejo e de produção industrial dos Estados Unidos. Na quinta, 17, o Banco Central divulga o Relatório de Política Monetária, e o Banco Central Europeu e o Banco da Inglaterra anunciam suas decisões de juros. O Banco do Japão decide na sexta, 18. São eventos que podem mexer com o câmbio e com as ações mesmo em um período de negócios mais fracos, com a chegada das festas de fim de ano."
+      ],
+      "analise": [
+        "Perdas e ganhos não são simétricos, e dezembro é um bom exemplo. Depois de cair 8,91%, o Ibovespa precisa subir cerca de 9,8% para voltar ao ponto em que estava no fim de novembro, porque a alta parte de uma base menor. Quanto maior a queda, mais essa diferença cresce. É por isso que o tamanho da fatia em ações importa tanto: ela deve caber no prazo que você tem para esperar a recuperação, que ninguém sabe quanto dura, e não na vontade de recuperar logo o que foi perdido.",
+        "Se a queda tira o seu sono, o problema pode estar na proporção da carteira, e não no momento do mercado. Uma forma prática de decidir é escrever hoje qual porcentagem você aceita ter em ações e em que datas vai conferir, por exemplo duas vezes por ano, ajustando com os aportes novos. O dinheiro das contas de janeiro, como IPVA, IPTU e material escolar, deve ficar fora da bolsa. O Simulador de Aposentadoria do site ajuda a ver quanto um mês ruim pesa em um plano de muitos anos."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "bolsa",
+        "rotulo": "Ibovespa",
+        "valor": "162.466",
+        "variacao": "-0,66%",
+        "secundarios": [
+          {
+            "rotulo": "Dólar",
+            "valor": "R$ 5,77",
+            "variacao": "-0,03%"
+          },
+          {
+            "rotulo": "Brent",
+            "valor": "US$ 83,17",
+            "variacao": "-1,9%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-tem-4a-queda-seguida-e-fecha-abaixo-dos-163-mil-com-petrobras-e-bancos/"
+        },
+        {
+          "nome": "Investing.com",
+          "url": "https://br.investing.com/news/stock-market-news/ibovespa-hoje-cai-ao-menor-nivel-desde-janeiro-com-petr4-dolar-fica-em-r-577-2154749"
+        },
+        {
+          "nome": "Suno",
+          "url": "https://www.suno.com.br/noticias/ibovespa-dezembro-queda-copom-magalu/"
+        },
+        {
+          "nome": "Terra (Reuters)",
+          "url": "https://www.terra.com.br/economia/ibovespa-fecha-na-minima-do-dia-abaixo-de-163-mil-pontos,25f285d92b7a9b71ab9fe35a6f3ef225t32ec7tt.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-16-3.png",
+        "alt": "Onze quadrados representam os pregões de dezembro até o dia 15: dez em vermelho, de queda, e só o de 09/12 em cinza, de alta. O Ibovespa perde 8,91% no mês e precisaria subir cerca de 9,8% para voltar ao nível do fim de novembro."
+      },
+      "slug": "2026-12-15-ibovespa-cai-0-66-a-162-466-pontos-na-decima-queda-em-11-pregoes-de"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "14/12/2026",
+      "publicado": "16/12/2026",
+      "titulo": "Nubank permite ligar ChatGPT e Claude à conta para consultar gastos e preparar Pix, com aprovação por senha",
+      "resumo": "Função gratuita começa por parte dos clientes Croma e Ultravioleta; a inteligência artificial não conclui pagamentos sozinha.",
+      "texto": [
+        "O Nubank começou a liberar na segunda-feira, 14 de dezembro, a conexão de assistentes de inteligência artificial à conta dos clientes. Com ela, ferramentas como ChatGPT, Claude e Grok podem consultar saldo, movimentações, faturas e limites do cartão, conforme a autorização de cada pessoa. Também podem preparar um pagamento por Pix em compras online. A conexão é gratuita e chega aos poucos, primeiro para parte dos clientes dos segmentos Croma e Ultravioleta, com lista de espera.",
+        "O assistente não movimenta dinheiro por conta própria: cada pagamento vai para o aplicativo do banco, onde o cliente confere a loja e o valor e aprova com senha. Nesta fase, a ferramenta não faz Pix para pessoas, não paga com cartão, não contrata empréstimo e não mexe em investimentos. O cliente escolhe quais dados quer compartilhar, define limites por pagamento e por dia e pode encerrar a conexão no aplicativo quando quiser.",
+        "A novidade usa o MCP, um padrão aberto que permite a programas de inteligência artificial conversar com outros serviços. O lançamento veio antes do previsto, já que o presidente do Nubank, David Vélez, havia falado em abrir a conta a assistentes externos a partir de 2027. O banco não informou quando todos os clientes terão acesso. O próximo teste será o uso no dia a dia, tanto pela praticidade quanto pela segurança dos dados financeiros que passam a circular fora do aplicativo."
+      ],
+      "analise": [
+        "O ganho mais concreto para o seu bolso está na organização, não no pagamento. Um assistente que lê o extrato pode agrupar gastos por categoria, apontar assinaturas esquecidas e comparar faturas em minutos, tarefa que muita gente abandona por falta de tempo. Só que enxergar o gasto não é o mesmo que cortá-lo, e essas ferramentas erram contas e classificações. Confira os totais com o extrato original antes de mudar o orçamento, e desconfie de respostas sobre investimentos dadas sem conhecer seus prazos e suas dívidas.",
+        "Se a opção aparecer para você, comece autorizando só consultas, com o mínimo de dados, e deixe os pagamentos para depois. Ao liberar o Pix, escolha limites baixos e leia o nome do recebedor antes de digitar a senha, porque a aprovação continua sendo sua. Vale também revisar as conexões ativas de tempos em tempos e entrar sempre pelo aplicativo do banco, nunca por link recebido em mensagem. Quem não tem acesso pode fazer o mesmo diagnóstico com o artigo do site que mostra para onde vai o seu dinheiro."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "IA conectada à conta"
+      },
+      "fontes": [
+        {
+          "nome": "Comunidade Nubank (comunicado da empresa)",
+          "url": "https://comunidade.nubank.com.br/roda-de-conversa/post/nubank-para-ias-agora-da-para-conectar-agentes-de-ia-a-conta-e-preparar-GsR4bz74ZPARG0j"
+        },
+        {
+          "nome": "Tecnoblog",
+          "url": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/"
+        },
+        {
+          "nome": "Alta Renda Blog",
+          "url": "https://altarendablog.com.br/2026/12/15/nubank-libera-chatgpt-e-claude-na-conta-veja-o-que-a-ia-pode-fazer-com-seu-dinheiro/"
+        }
+      ],
+      "slug": "2026-12-14-nubank-permite-ligar-chatgpt-e-claude-a-conta-para-consultar-gastos-e"
+    },
     {
       "editoria": "Economia",
       "data": "14/12/2026",
