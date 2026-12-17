@@ -12,9 +12,9 @@ CONFIG = {
     # abrem um e-mail para contato@diasinvestindo.com.br, para nenhum clique se perder.
     "checkout": "https://pay.hotmart.com/M108815005A",
     # Preço de teste (dez/2026). Trocar aqui troca em toda a página e nos dados estruturados.
-    "preco": "R$ 69,90",
-    "preco_numero": 69.90,
-    "preco_obs": "Preço de lançamento, válido até 31/12/2026. Pagamento único, sem mensalidade.",
+    "preco": "R$ 27",
+    "preco_numero": 27.00,
+    "preco_obs": "Pagamento único, sem mensalidade. O Nível 2 pode ser adicionado logo depois da compra.",
     "garantia": "Garantia de 7 dias: se não servir para você, devolvemos o valor integral.",
     # Conta da Hotmart para o script do Launcher (vazio = sem o script).
     "hotmart_account": "bfbceefc-f214-3153-b635-a2342f290df9",
@@ -25,7 +25,7 @@ CONFIG = {
 }
 
 TITULO = "Dívida Zero: diagnóstico e plano para sair das dívidas | DiasInvestindo"
-DESCRICAO = "Dois guias e duas planilhas que mostram, em 15 minutos, quanto sobra no mês, qual é a sua situação e o que pagar primeiro. R$ 69,90, pagamento único."
+DESCRICAO = "Um guia e uma planilha que mostram, em 15 minutos, quanto sobra no mês, qual é a sua situação e o que pagar primeiro. R$ 27, pagamento único. Revista interativa grátis."
 URL = "/dividazero/"
 EMAIL = "contato@diasinvestindo.com.br"
 
@@ -39,7 +39,7 @@ def faq():
         ("Preciso entender de planilha?",
          "Não. A Planilha Essencial tem três abas e faz as contas sozinha: você digita a renda, os gastos e as dívidas, e ela mostra o seu perfil e a lista do que pagar primeiro. Ela vem preenchida com um exemplo para você ver como fica antes de colocar os seus números."),
         ("Funciona no celular?",
-         "A Planilha Essencial foi feita para funcionar no celular. Os guias são PDFs. A Planilha Completa, do nível 2, é mais confortável no computador."),
+         "A Planilha Essencial foi feita para funcionar no celular. Os guias são PDFs. A revista interativa foi feita para o celular. A Planilha Completa, do nível 2, é mais confortável no computador."),
         ("E se nem o essencial cabe no mês?",
          "O guia trata disso. Nos perfis 4 e 5, a orientação é proteger primeiro casa, comida e saúde, renegociar o que não cabe e procurar ajuda gratuita no Procon ou na Defensoria Pública, com a lista do que levar ao atendimento."),
         ("Meus dados ficam com quem?",

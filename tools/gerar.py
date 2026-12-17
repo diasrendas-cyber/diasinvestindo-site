@@ -394,7 +394,7 @@ def main():
     hoje = iso(dados["atualizado"])
     urls = [(f"{SITE}/", hoje, "daily"), (f"{SITE}/noticias/", hoje, "daily"), (f"{SITE}/privacidade/", "2026-11-06", "yearly"),
             (f"{SITE}/diana/", "2026-11-18", "yearly"), (f"{SITE}/diana/politica-de-privacidade/", "2026-11-14", "yearly"),
-            (f"{SITE}/dividazero/", "2026-12-05", "monthly")]
+            (f"{SITE}/dividazero/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/revista/", "2026-12-17", "monthly")]
     urls += [(f"{SITE}/{p_[0]}/", iso(INST.ATUALIZADO), "yearly") for p_ in INST.PAGINAS]
     urls += [(f"{SITE}/artigos/", hoje, "weekly")] + [(f"{SITE}/{c}/", hoje, "weekly") for c in ART.CATEGORIAS if c != "produtividade" or SECOES["produtividade"]]
     urls += [(f"{SITE}/artigos/{a['slug']}/", iso(a["data"]), "monthly") for a in arts]

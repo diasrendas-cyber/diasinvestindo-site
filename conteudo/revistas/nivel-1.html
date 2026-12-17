@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revista Dívida Zero</title>
+<meta name="claude:search" content="Revista Dívida Zero: uma revista de dez páginas para folhear, feita a partir do ebook Dívida Zero, Nível 1, Guia Essencial. Mostra os cinco passos para sair das dívidas, com simuladores que funcionam: cortes por nível de gasto, conferência de juros, cálculo do perfil, ordem de pagamento, comparador de propostas e mensagem pronta para negociar. Visual de revista impressa sobre mesa escura, papel creme, círculos laranja e tipografia Inter Tight.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--desk:#0C0C0B;--dfg:#ECE9E2;--dmu:#8E8B84;--paper:#F1EDE4;--ink:#1E2638;--or:#D9582E;--sage:#A9BEB6;--stone:#D8D6D0;--sand:#E7DCC6;--sun:#F2C12E;--navy:#333F70;--red:#B3261E;--grn:#2F6B3A;--hair:rgba(30,38,56,.22);--f:'Inter Tight','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--desk)}
+body{margin:0;color:var(--dfg);font:15px/1.5 var(--f);min-height:100dvh;display:flex;flex-direction:column;overflow-x:clip;padding:12px max(12px,env(safe-area-inset-left)) 14px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.bar{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;max-width:1240px;width:100%;margin:0 auto 8px}
+.bar h1{margin:0;font-size:1.25rem;font-weight:700;letter-spacing:-.02em}
+.bar small{color:var(--dmu);font-size:.85rem}
+.bar .grow{flex:1}
+.nb{appearance:none;border:0;background:#1E1D1B;color:var(--dfg);height:36px;min-width:44px;padding:0 14px;border-radius:2px;cursor:pointer;font-size:.85rem;font-weight:600}
+.nb:hover{background:#2A2926}.nb:disabled{opacity:.35;cursor:default}
+.stage{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.wide{display:none;--ph:min(calc(100dvh - 140px),calc((100vw - 60px) / 2 / .68),900px);--pw:calc(var(--ph) * .68);padding:6px 0 12px}
+.book{position:relative;width:calc(var(--pw) * 2);height:var(--ph);perspective:2600px;transition:transform .9s cubic-bezier(.6,0,.3,1)}
+.book.k0{transform:translateX(calc(var(--pw) * -.5))}.book.kend{transform:translateX(calc(var(--pw) * .5))}
+.book::before{content:"";position:absolute;inset:3% 2% -2% 2%;background:rgba(0,0,0,.75);filter:blur(22px);z-index:-1}
+.leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-style:preserve-3d;transform-origin:0 50%;transition:transform .9s cubic-bezier(.6,0,.3,1)}
+.leaf.fl{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;container-type:size;cursor:pointer;overflow:hidden}
+.face.b{transform:rotateY(180deg)}
+.face.f .pg{border-radius:0 1.4cqi 1.4cqi 0}.face.b .pg{border-radius:1.4cqi 0 0 1.4cqi}
+.face.f .pg::before{background:linear-gradient(90deg,rgba(20,16,10,.28),rgba(20,16,10,.06) 3%,transparent 10%)}
+.face.b .pg::before{background:linear-gradient(270deg,rgba(20,16,10,.3),rgba(20,16,10,.07) 3%,transparent 10%)}
+.narrow{width:100%;--mw:min(calc(100vw - 40px),calc((100dvh - 190px) * .68),560px)}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px calc(50% - var(--mw) / 2) 16px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.slot{flex:0 0 var(--mw);aspect-ratio:.68;scroll-snap-align:center;container-type:size;position:relative;overflow:hidden;border-radius:1.4cqi;box-shadow:0 14px 30px rgba(0,0,0,.6)}
+@media (min-width:900px) and (min-height:560px){.wide{display:block}.narrow{display:none}}
+.nav{display:flex;align-items:center;gap:10px}
+.dots{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.dots button{appearance:none;border:0;background:none;width:24px;height:28px;display:grid;place-items:center;cursor:pointer}
+.dots button::before{content:"";width:8px;height:8px;background:#3A3833}
+.dots button[aria-current=true]::before{background:var(--or)}
+.hint{margin:0;font-size:.78rem;color:var(--dmu);text-align:center}
+</style>
+<header class="bar">
+  <h1>Dívida Zero</h1><small>A revista do Guia Essencial · Nível 1</small>
+  <span class="grow"></span>
+</header>
+
+<style>
+/* ---------- the paper ---------- */
+.pg{position:absolute;inset:0;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--f);font-size:2.5cqi;line-height:1.45;padding:10cqi 7.5cqi 8cqi 8cqi;display:flex;flex-direction:column;gap:2.4cqi}
+.pg::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:9}
+.pg::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;z-index:8;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.pg>*{position:relative;z-index:1}
+.fo{position:absolute!important;top:4cqi;left:8cqi;right:7.5cqi;display:flex;justify-content:space-between;gap:3cqi;font-size:2.2cqi;font-weight:700}
+.fo span:last-child{font-weight:400}
+.kick{margin:0;font-size:2.3cqi;font-weight:600;color:var(--or)}
+.hd{margin:0;font-size:8.6cqi;font-weight:400;line-height:1;letter-spacing:-.04em;text-wrap:balance}
+.lede{margin:0;font-size:3cqi;line-height:1.38}
+.sm{font-size:2.1cqi;color:rgba(30,38,56,.68);margin:0}
+.cols{column-count:2;column-gap:4cqi;font-size:2.2cqi;line-height:1.5}
+.cols p{margin:0 0 1.3cqi}
+.rule{height:.25cqi;background:var(--ink);flex:none}
+b,strong{font-weight:650}
+.pg button,.pg input{font-family:var(--f)}
+.btn{appearance:none;border:0;cursor:pointer;background:var(--ink);color:#fff;font-size:2.2cqi;font-weight:600;padding:1.3cqi 2.2cqi;border-radius:.6cqi}
+.btn.or{background:var(--or)}
+.btn.gh{background:none;color:var(--ink);box-shadow:inset 0 0 0 .25cqi var(--ink)}
+.fld{display:flex;flex-direction:column;gap:.5cqi;font-size:2cqi;font-weight:600}
+.fld input{width:100%;border:0;border-bottom:.3cqi solid var(--ink);background:rgba(255,255,255,.55);padding:.9cqi 1.2cqi;font-size:2.8cqi;font-weight:600;border-radius:.6cqi .6cqi 0 0;font-variant-numeric:tabular-nums}
+.fld input:focus{outline:none;background:#fff;border-color:var(--or)}
+.box{background:var(--sand);border-radius:1.4cqi;padding:2.6cqi 3cqi;display:flex;flex-direction:column;gap:1.6cqi}
+.box h3{margin:0;font-size:3.4cqi;font-weight:600;letter-spacing:-.025em;line-height:1.1}
+.ok{color:var(--grn)}.bad{color:var(--red)}
+.tag{display:inline-block;font-size:1.8cqi;font-weight:700;padding:.4cqi 1.2cqi;border-radius:2cqi;white-space:nowrap}
+.tag.ok{background:#DDE9DA}.tag.bad{background:#F5D9D3}
+
+/* cover */
+.p1{padding:9cqi 7.5cqi 8cqi 31cqi;background:
+  radial-gradient(circle closest-side,var(--or) 98.5%,transparent 100%) right -6cqi bottom 22cqi/48cqi 48cqi no-repeat,
+  linear-gradient(var(--sage),var(--sage)) right 36cqi top 60cqi/7cqi 22cqi no-repeat,
+  linear-gradient(var(--stone),var(--stone)) right 0 top 52cqi/40cqi calc(100% - 52cqi) no-repeat,var(--paper)}
+.ctitle{position:absolute!important;left:5cqi;bottom:8cqi;margin:0;writing-mode:vertical-rl;transform:rotate(180deg);font-size:19.5cqi;line-height:.8;letter-spacing:-.05em;font-weight:800;color:var(--or);white-space:nowrap}
+.ctop{display:flex;justify-content:space-between;align-items:flex-start;gap:3cqi;font-size:2.3cqi;font-weight:600}
+.ctop span:last-child{font-size:7cqi;font-weight:400;letter-spacing:-.04em;line-height:.9}
+.ced{margin:-3cqi 0 0;font-size:2.3cqi}
+.chero{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 30cqi;grid-template-rows:auto auto 1fr;column-gap:4cqi;padding-top:7cqi}
+.chero h2{grid-column:1/-1;margin:0;font-size:8.4cqi;font-weight:500;line-height:.98;letter-spacing:-.045em}
+.chero .see{grid-column:1/-1;margin-top:1.6cqi}
+.see{display:block;font-size:2.2cqi;font-weight:600;color:var(--or)}
+.see::after{content:" \2192"}
+.teas{grid-column:1;grid-row:3;align-self:end;margin-bottom:5cqi}
+.teas p{margin:0;padding:2cqi 0;border-top:.2cqi solid var(--hair)}
+.teas b{display:block;font-size:2.8cqi;font-weight:500;line-height:1.2}
+.cph{grid-column:2;grid-row:3;align-self:end;margin:5cqi 0 2cqi}
+.ph{background:#141414;border-radius:4cqi;padding:1.1cqi;aspect-ratio:9/18.4;box-shadow:0 2cqi 4cqi rgba(0,0,0,.25)}
+.sc{height:100%;border-radius:3cqi;background:#F6F5F1;padding:4.6cqi 2.2cqi 2cqi;display:flex;flex-direction:column;gap:1.4cqi;font-size:1.65cqi;line-height:1.25;color:#141414;overflow:hidden}
+.sc .top{font-size:1.4cqi;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border-bottom:.2cqi solid #141414;padding-bottom:.8cqi}
+.sc .big{font-size:3.4cqi;font-weight:600;letter-spacing:-.04em;line-height:1}
+.sc .mute{color:#6B6860}
+.sc .bar2{height:1cqi;background:#DAD7CF;position:relative}.sc .bar2 i{position:absolute;inset:0 auto 0 0;background:var(--or)}
+.sc ul{list-style:none;margin:0;padding:0}
+.sc li{display:flex;justify-content:space-between;gap:1cqi;padding:.8cqi 0;border-top:.15cqi solid #C9C6BE}
+.sc .d{width:1.4cqi;height:1.4cqi;border-radius:50%;flex:none;margin-top:.2cqi}
+
+/* contents */
+.p2{background:radial-gradient(circle closest-side,var(--sage) 98.5%,transparent 100%) right -34cqi top 96cqi/68cqi 68cqi no-repeat,var(--paper)}
+.p2 .hd{font-size:11cqi;font-weight:300}
+.toc{list-style:none;margin:0;padding:0}
+.toc button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:9cqi 1fr;gap:2cqi;align-items:baseline;width:100%;padding:1.25cqi 0;border-bottom:.2cqi solid var(--hair)}
+.toc .n{font-size:5cqi;color:var(--or);letter-spacing:-.05em;line-height:.9}
+.toc .t{font-size:3cqi;font-weight:500;letter-spacing:-.02em}
+.toc button:hover .t{color:var(--or)}
+.toc button:focus-visible{outline:.4cqi solid var(--or)}
+.note{margin-top:auto;max-width:54cqi;padding-top:2cqi;border-top:.25cqi solid var(--ink);font-size:2.05cqi}
+.note p:first-child::first-line{font-weight:700}
+.kit{display:grid;grid-template-columns:auto 1fr;gap:.4cqi 2cqi;font-size:1.95cqi;margin:0}
+.kit dt{font-weight:700}.kit dd{margin:0}
+
+/* passo 1 */
+.p3{background:radial-gradient(circle closest-side,var(--sage) 98.5%,transparent 100%) left -34cqi top 96cqi/68cqi 68cqi no-repeat,var(--paper)}
+.lv{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.lv li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4cqi 3cqi;align-items:center;padding:1.15cqi 0;border-top:.2cqi solid var(--hair)}
+.lv li:last-child{border-bottom:.2cqi solid var(--hair)}
+.lv .nm{font-size:3.2cqi;font-weight:600;letter-spacing:-.03em;display:flex;align-items:center;gap:1.4cqi}
+.lv .sw{width:2.4cqi;height:2.4cqi;border-radius:50%;flex:none}
+.lv .ds{grid-column:1;font-size:2cqi;color:rgba(30,38,56,.75)}
+.lv .vals{grid-column:2;grid-row:1/span 2;display:flex;flex-direction:column;align-items:flex-end;gap:.7cqi;text-align:right}
+.lv .vals b{font-size:3cqi;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.lv .vals s{font-size:2cqi;color:rgba(30,38,56,.55)}
+.tg{appearance:none;border:0;cursor:pointer;font-size:1.85cqi;font-weight:700;padding:.8cqi 1.6cqi;border-radius:2cqi;background:none;box-shadow:inset 0 0 0 .22cqi var(--ink);color:var(--ink)}
+.tg[aria-pressed=true]{background:var(--ink);color:#fff}
+.sum{margin-top:auto;background:var(--navy);color:#fff;border-radius:1.4cqi;padding:2.6cqi 3cqi;display:grid;grid-template-columns:1fr 1fr;gap:1.4cqi 3cqi}
+.sum span{font-size:2cqi;color:#C9CDE0}
+.sum b{display:block;font-size:5.4cqi;font-weight:500;letter-spacing:-.045em;line-height:1;color:#fff}
+.sum .trk{grid-column:1/-1;height:1.4cqi;background:rgba(255,255,255,.18);position:relative;border-radius:1cqi;overflow:hidden}
+.sum .trk i{position:absolute;inset:0 auto 0 0;background:var(--sun);transition:width .45s cubic-bezier(.3,.1,.2,1)}
+.sum p{grid-column:1/-1;margin:0;font-size:2cqi;color:#E3E5EF}
+
+/* numbers */
+.p4{padding-top:0;background:linear-gradient(var(--sand),var(--sand)) left 0 bottom 0/100% 22cqi no-repeat,var(--paper)}
+.nbig{margin:8cqi 0 0 -1cqi;display:flex;flex-direction:column}
+.nbig .v{font-size:21cqi;font-weight:500;letter-spacing:-.075em;line-height:.84;white-space:nowrap}
+.nbig .u{font-size:5.4cqi;font-weight:500;letter-spacing:-.045em;line-height:1;margin:2cqi 0 0 14cqi;max-width:42cqi}
+.nlede{margin:4cqi 0 0;font-size:3.6cqi;font-weight:400;letter-spacing:-.02em;line-height:1.2;max-width:64cqi}
+.nlede::before{content:"";display:block;width:4.4cqi;height:.3cqi;background:var(--ink);margin-bottom:2cqi}
+.stats{display:grid;grid-template-columns:1fr 1fr;column-gap:5cqi;margin:2cqi 0 0}
+.stats div{padding:1.5cqi 0 1.7cqi;border-top:.2cqi solid var(--hair)}
+.stats dt{font-size:5.2cqi;font-weight:500;letter-spacing:-.05em;line-height:1}
+.stats dd{margin:.8cqi 0 0;font-size:2.2cqi}
+.p4 .cols{column-count:3;column-gap:3.4cqi;font-size:1.95cqi;margin-top:auto;padding-top:2.2cqi;border-top:.25cqi solid var(--ink)}
+
+/* passo 2 */
+.p5{background:linear-gradient(var(--or),var(--or)) right 0 top 0/2.6cqi 100% no-repeat,var(--paper)}
+.tb{width:100%;border-collapse:collapse;font-size:2.05cqi;font-variant-numeric:tabular-nums}
+.tb th{font-size:1.8cqi;font-weight:700;text-align:right;padding:0 0 .8cqi;border-bottom:.25cqi solid var(--ink)}
+.tb th:first-child,.tb td:first-child{text-align:left}
+.tb td{text-align:right;padding:1.15cqi 0 1.15cqi 1.4cqi;border-bottom:.2cqi solid var(--hair);vertical-align:top}
+.tb td:first-child{padding-left:0;font-weight:600}
+.tb td small{display:block;font-weight:400;font-size:1.75cqi;color:rgba(30,38,56,.6)}
+.tb tr.red td{color:var(--red)}
+.tb tfoot td{font-weight:700;border:0}
+.src{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.4cqi 3cqi;font-size:1.95cqi}
+.src li{padding-top:1cqi;border-top:.2cqi solid var(--hair)}
+.src b{display:block;font-size:2.2cqi}
+.src a{color:var(--or);font-weight:600}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2cqi}
+.res{font-size:2.4cqi;font-weight:600;line-height:1.3;margin:0}
+
+/* perfil */
+.p6{background:linear-gradient(var(--sage),var(--sage)) left 0 top 0/2.6cqi 100% no-repeat,var(--paper)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6cqi 2.6cqi}
+.ck{display:flex;align-items:center;gap:1.4cqi;font-size:2.1cqi;font-weight:600;cursor:pointer}
+.ck input{width:2.8cqi;height:2.8cqi;accent-color:var(--or);margin:0}
+.outs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2cqi;border-top:.25cqi solid var(--ink);padding-top:1.6cqi}
+.outs span{font-size:1.9cqi}
+.outs b{display:block;font-size:4.2cqi;font-weight:500;letter-spacing:-.045em;line-height:1.05;font-variant-numeric:tabular-nums}
+.pf{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.pf li{display:grid;grid-template-columns:6cqi minmax(0,1fr);gap:0 2cqi;padding:1.2cqi 1.6cqi;border-top:.2cqi solid var(--hair);transition:background .3s}
+.pf li .n{grid-row:1/span 2;font-size:4.4cqi;font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--or)}
+.pf li b{font-size:2.5cqi;font-weight:600}
+.pf li span{font-size:1.9cqi;color:rgba(30,38,56,.75)}
+.pf li.on{background:var(--ink);color:#fff;border-radius:1cqi;border-color:transparent}
+.pf li.on span{color:#C9CDE0}.pf li.on .n{color:var(--sun)}
+
+/* ordem */
+.p7{background:linear-gradient(var(--stone),var(--stone)) right 0 top 0/26cqi 100% no-repeat,var(--paper)}
+.lad{list-style:none;margin:0;padding:0;counter-reset:l;display:flex;flex-direction:column;gap:.9cqi;max-width:66cqi}
+.lad li{counter-increment:l;display:grid;grid-template-columns:6cqi 1fr;align-items:baseline;font-size:2.3cqi;padding:1.1cqi 0;border-top:.2cqi solid var(--hair)}
+.lad li::before{content:counter(l);font-size:4.6cqi;font-weight:500;color:var(--or);letter-spacing:-.05em;line-height:.9}
+.lad li:nth-child(-n+2){font-weight:600}
+.wall{margin:0;background:var(--or);color:#fff;padding:2.4cqi 3cqi;border-radius:1.4cqi;font-size:2.6cqi;font-weight:600;line-height:1.3}
+.rng{display:flex;align-items:center;gap:2cqi;font-size:2.1cqi;font-weight:600}
+.rng input{flex:1;accent-color:var(--or);height:4cqi}
+.rng output{font-size:4cqi;font-weight:500;letter-spacing:-.04em;min-width:18cqi;text-align:right;font-variant-numeric:tabular-nums}
+.q{list-style:none;margin:0;padding:0}
+.q li{display:grid;grid-template-columns:4cqi minmax(0,1fr) auto auto;gap:2cqi;align-items:center;padding:1cqi 0;border-top:.2cqi solid var(--hair);font-size:2.15cqi}
+.q li i{font-style:normal;font-weight:700;color:rgba(30,38,56,.5)}
+.q li em{font-style:normal;font-variant-numeric:tabular-nums;font-weight:600}
+
+/* negociar */
+.p8{background:radial-gradient(circle closest-side,var(--sun) 98.5%,transparent 100%) right -22cqi bottom -26cqi/48cqi 48cqi no-repeat,var(--paper)}
+.rules{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqi 3cqi;font-size:2.05cqi}
+.rules li{padding-top:1.2cqi;border-top:.25cqi solid var(--ink)}
+.rules b{display:block;font-size:2.6cqi;letter-spacing:-.02em;margin-bottom:.4cqi}
+.cmp{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr)) auto;gap:1cqi 1.6cqi;align-items:end;font-size:1.9cqi}
+.cmp .lb{font-weight:700;font-size:2.4cqi;align-self:center}
+.cmp .fld input{font-size:2.4cqi;padding:.6cqi .9cqi}
+.cmp .tot{text-align:right;font-variant-numeric:tabular-nums;align-self:center}
+.cmp .tot b{display:block;font-size:3cqi;font-weight:600;letter-spacing:-.03em}
+.msg{margin:0;font-size:2.15cqi;line-height:1.45;background:#fff;padding:1.8cqi 2.2cqi;border-radius:1cqi;border-left:.8cqi solid var(--or)}
+.msg mark{background:#FBE5B0;color:inherit;padding:0 .3cqi}
+.row{display:flex;gap:2cqi;align-items:flex-end;flex-wrap:wrap}
+.row .fld{flex:1}
+
+/* plano */
+.p9{background:radial-gradient(circle closest-side,var(--sun) 98.5%,transparent 100%) left -22cqi bottom -30cqi/48cqi 48cqi no-repeat,var(--paper)}
+.todo{list-style:none;margin:0;padding:0}
+.todo li{border-top:.2cqi solid var(--hair)}
+.todo button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:4cqi 1fr auto;gap:2cqi;align-items:center;width:100%;padding:1.25cqi 0;font-size:2.35cqi}
+.todo .bx{width:3.2cqi;height:3.2cqi;border:.3cqi solid var(--ink);border-radius:.6cqi;display:grid;place-items:center;font-size:2.2cqi;font-weight:800;color:#fff}
+.todo button[aria-pressed=true] .bx{background:var(--or);border-color:var(--or)}
+.todo button[aria-pressed=true] .tx{text-decoration:line-through;text-decoration-thickness:.15cqi;color:rgba(30,38,56,.55)}
+.todo .st{font-size:1.8cqi;font-weight:700;color:rgba(30,38,56,.5)}
+.todo button:focus-visible{outline:.4cqi solid var(--or)}
+.prog{display:flex;align-items:center;gap:2cqi;font-size:2.1cqi;font-weight:600}
+.prog .trk{flex:1;height:1cqi;background:var(--stone);border-radius:1cqi;overflow:hidden}
+.prog .trk i{display:block;height:100%;background:var(--or);transition:width .4s}
+.nx{list-style:none;margin:0;padding:0}
+.nx li{display:grid;grid-template-columns:27cqi minmax(0,1fr);gap:2.6cqi;padding:1.1cqi 1.4cqi;border-top:.2cqi solid var(--hair);font-size:1.95cqi;transition:background .3s}
+.nx li b{font-size:2.3cqi}
+.nx li.on{background:var(--ink);color:#fff;border-radius:1cqi;border-color:transparent}
+
+/* contracapa */
+.p10{justify-content:flex-start;gap:3.4cqi;background:radial-gradient(circle closest-side,var(--or) 98.5%,transparent 100%) right -12cqi bottom -4cqi/54cqi 54cqi no-repeat,var(--paper)}
+.signoff{margin:0;font-size:12cqi;font-weight:300;line-height:.88;letter-spacing:-.065em}
+.help{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2cqi;max-width:64cqi}
+.help li{background:var(--navy);color:#fff;border-radius:1.4cqi;padding:2.4cqi 3cqi;font-size:2.15cqi;line-height:1.45}
+.help li:nth-child(3){background:var(--sand);color:var(--ink)}
+.help b{display:block;font-size:3.2cqi;font-weight:600;letter-spacing:-.03em;margin-bottom:.6cqi}
+.help a{color:var(--sun);font-weight:600}
+.colo{margin-top:auto;max-width:50cqi;font-size:1.9cqi;border-top:.25cqi solid var(--ink);padding-top:1.6cqi}
+.colo p{margin:0 0 .8cqi}
+.mark{position:absolute!important;right:7.5cqi;bottom:8cqi;font-size:4.4cqi;font-weight:800;letter-spacing:-.04em;color:#fff;text-align:right;line-height:1}
+.mark small{display:block;font-size:2.1cqi;font-weight:500;letter-spacing:0;margin-top:.6cqi}
+</style>
+
+<main class="stage">
+  <div class="wide"><div class="book k0" id="book" aria-label="Revista, vista em página dupla"></div></div>
+  <div class="narrow"><div class="strip" id="strip" aria-label="Revista, uma página por vez"></div></div>
+  <div class="nav">
+    <button class="nb" id="prev" type="button" aria-label="Página anterior">&larr;</button>
+    <ol class="dots" id="dots"></ol>
+    <button class="nb" id="next" type="button" aria-label="Próxima página">&rarr;</button>
+  </div>
+  <p class="hint">Clique na página ou use as setas do teclado para folhear. Os simuladores funcionam.</p>
+</main>
+<p id="live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
+
+<script>
+{
+const NP=10;
+const $=s=>document.querySelector(s);
+const brl=(v,d)=>{const n=Math.round(v*100)/100;const dec=d??(n%1?2:0);return "R$\u00a0"+n.toLocaleString("pt-BR",{minimumFractionDigits:dec,maximumFractionDigits:dec})};
+const pct=v=>v.toLocaleString("pt-BR",{maximumFractionDigits:1})+"%";
+const num=v=>{const x=parseFloat(String(v).replace(/\./g,"").replace(",","."));return isFinite(x)?x:0};
+
+/* ---------- dados do exemplo (família fictícia do guia) ---------- */
+const RENDA=11100;
+const LV=[
+ {k:"ess",n:"Essencial",c:"#2F6B3A",d:"Moradia, comida, água, luz, saúde, transporte para o trabalho, escola. Protegido: só procure versões mais baratas.",a:6900,m:6750},
+ {k:"obr",n:"Obrigação",c:"#333F70",d:"Condomínio, impostos, pensão alimentícia. Atrasar traz perda séria: pague logo depois do essencial.",a:900,m:900},
+ {k:"aju",n:"Ajustável",c:"#D9A441",d:"Celular, internet, seguros, academia. Tem versão mais barata: renegocie ou troque.",a:1270,m:970},
+ {k:"opc",n:"Opcional",c:"#D9582E",d:"Delivery, streaming, roupas, compras por impulso. É o primeiro lugar para cortar.",a:1800,m:550}
+];
+const DEB=[
+ {n:"Cartão de crédito",s:4200,j:14,p:380,pr:"Cara",o:2},
+ {n:"Cheque especial",s:1800,j:8,p:200,pr:"Cara",o:3},
+ {n:"Empréstimo pessoal",s:2900,j:4.5,p:230,pr:"Normal",o:4},
+ {n:"Carnê da loja",s:1150,j:3,p:120,pr:"Normal",o:5},
+ {n:"Conta de água atrasada",s:280,j:1,p:80,pr:"Alta",o:1}
+];
+const PERF=[
+ ["Prevenção","Folga confortável e nenhuma dívida cara (juros a partir de 5% ao mês).","Manter o controle e completar a reserva."],
+ ["Organização","As parcelas cabem com folga, mas ainda há dívida cara.","Passar para o nível 2 e acelerar as dívidas caras."],
+ ["Recuperação","As parcelas cabem, mas levam mais de 30% da renda ou a folga é menor que 10% da renda.","Passar para o nível 2: negociar e seguir o plano de 90 dias."],
+ ["Crítico","Mesmo com os cortes, o disponível não cobre as parcelas mínimas.","Ficar no nível 1: proteger o essencial e renegociar."],
+ ["Superendividamento potencial","Nem cortando tudo o que não é essencial as parcelas cabem, ou sobra menos que o mínimo existencial de R$ 600.","Ficar no nível 1 e procurar ajuda gratuita."]
+];
+const NEXT=[
+ "Mantenha este controle todo mês. O nível 2 ajuda a completar a reserva e a se preparar para investir.",
+ "Vá para o nível 2 (Guia Completo e Planilha Completa) para escolher a estratégia de quitação.",
+ "Vá para o nível 2 para comparar propostas, escolher a estratégia e seguir o plano de 90 dias.",
+ "Fique no nível 1. Siga a lista O que pagar primeiro, renegocie o que não cabe e procure o Procon.",
+ "Fique no nível 1 e procure ajuda gratuita antes de fechar novos acordos."
+];
+const TODO=["Aplicar as metas de corte, começando pelo opcional","Pagar em dia as dívidas que estão em verde","Procurar os credores das que estão em vermelho antes do vencimento","Emitir o relatório do Registrato e conferir os contratos","No fim do mês, atualizar os saldos e refazer o resultado"];
+const TOC=[[3,"Passo 1: o que entra e o que sai"],[4,"A família em números"],[5,"Passo 2: liste suas dívidas"],[6,"Passo 3: descubra seu perfil"],[7,"Passo 4: o que pagar primeiro"],[8,"Como negociar com segurança"],[9,"Passo 5: o plano do mês"],[10,"Quem pode ajudar de graça"]];
+
+/* ---------- estado ---------- */
+const S={k:0,cut:{ess:true,obr:true,aju:true,opc:true},c:{renda:11100,gastos:9170,essob:7650,reserva:200,parc:1010,cara:true},chk:{saldo:4200,juros:14,parcela:380},sl:1730,cmp:{ae:0,ap:420,an:12,be:300,bp:290,bn:18},msg:{mes:"700",vista:"3500"},done:{0:true}};
+
+const perfil=c=>{const disp=c.renda-c.gastos-c.reserva,folga=disp-c.parc,dep=c.renda-c.essob;
+  let p=1;if(dep-c.parc<600)p=5;else if(disp<c.parc)p=4;else if(c.parc>.3*c.renda||folga<.1*c.renda)p=3;else if(c.cara)p=2;
+  return{disp,folga,dep,p}};
+
+/* ---------- páginas ---------- */
+const fo=(n,t)=>`<div class="fo"><span>${n<10?"0"+n:n} / 10</span><span>${t}</span></div>`;
+const inp=(k,v,l,cls="")=>`<label class="fld ${cls}">${l}<input type="text" inputmode="decimal" data-k="${k}" value="${v}" autocomplete="off"></label>`;
+
+const P={
+1:()=>{const r=perfil(S.c);return `<h2 class="ctitle">Dívida Zero</h2>
+ <div class="ctop"><span>Nível 1 · Guia Essencial</span><span>Ed. 01</span></div>
+ <p class="ced">Dias Investindo · Dezembro de 2026</p>
+ <div class="chero"><h2>Saia do vermelho em cinco passos.</h2><span class="see">Comece na página 3</span>
+  <div class="teas"><p><b>15 minutos e uma planilha</b><span class="see">Página 3</span></p><p><b>Os 5 perfis: em qual você está?</b><span class="see">Página 6</span></p><p><b>Mensagem pronta para negociar</b><span class="see">Página 8</span></p></div>
+  <div class="cph"><div class="ph" role="img" aria-label="Celular mostrando o resultado da planilha: perfil ${r.p}, ${PERF[r.p-1][0]}"><div class="sc">
+   <span class="top">Meu resultado</span>
+   <span class="mute">Seu perfil</span><span class="big">${r.p}. ${PERF[r.p-1][0].split(" ")[0]}</span>
+   <span class="mute">Folga no mês</span><span class="big">${brl(r.folga)}</span>
+   <div class="bar2"><i style="width:${Math.max(0,Math.min(100,S.c.parc/Math.max(1,r.disp)*100)).toFixed(0)}%"></i></div>
+   <span class="mute">Parcelas usam ${pct(Math.min(999,S.c.parc/Math.max(1,r.disp)*100))} do disponível</span>
+   <ul>${[["Água atrasada","#2F6B3A"],["Cartão","#B3261E"],["Cheque especial","#2F6B3A"]].map(x=>`<li><span>${x[0]}</span><span class="d" style="background:${x[1]}"></span></li>`).join("")}</ul>
+  </div></div></div>
+ </div>`},
+2:()=>`<h2 class="hd">Sumário</h2><div class="rule"></div>
+ <ol class="toc">${TOC.map(e=>`<li><button type="button" data-go="${e[0]}"><span class="n">${e[0]}</span><span class="t">${e[1]}</span></button></li>`).join("")}</ol>
+ <div class="cols note"><p>Carta ao leitor. Em 15 minutos, com este guia e a Planilha Essencial, você vai saber quanto sobra no mês, qual é a sua situação e o que pagar primeiro. Todo mundo começa aqui.</p>
+ <p>Duas regras valem do começo ao fim. Primeiro a segurança, depois a velocidade: casa, comida, saúde e transporte para o trabalho vêm antes de qualquer parcela. E cada situação pede uma resposta: quem ainda paga tudo precisa de organização; quem não fecha o mês precisa de proteção e, às vezes, de ajuda.</p>
+ <dl class="kit"><dt>1</dt><dd>Comece aqui: Guia Essencial</dd><dt>2</dt><dd>Planilha Essencial (três abas)</dd><dt>3</dt><dd>Guia Completo, no nível 2</dd><dt>4</dt><dd>Planilha Completa, no nível 2</dd></dl></div>
+ ${fo(2,"Sumário")}`,
+3:()=>{const tot=LV.reduce((a,l)=>a+(S.cut[l.k]?l.m:l.a),0),cut=LV.reduce((a,l)=>a+l.a,0)-tot;
+ return `<p class="kick">Passo 1 · Na planilha: aba Meu mês</p><h2 class="hd">O que entra e o que sai</h2>
+ <p class="lede">Lance a renda líquida de cada pessoa e os gastos da casa pela média dos últimos 3 meses, sem as parcelas de dívidas. Depois, dê a cada gasto um nível e uma meta de corte, de baixo para cima.</p>
+ <ul class="lv">${LV.map(l=>`<li><span class="nm"><span class="sw" style="background:${l.c}"></span>${l.n}</span><span class="ds">${l.d}</span>
+  <span class="vals"><b>${brl(S.cut[l.k]?l.m:l.a)}</b>${l.m<l.a?`<s>${brl(l.a)}</s><button type="button" class="tg" data-cut="${l.k}" aria-pressed="${S.cut[l.k]}">${S.cut[l.k]?"Meta aplicada":"Aplicar meta"}</button>`:`<span class="sm">sem corte</span>`}</span></li>`).join("")}</ul>
+ <div class="sum"><div><span>Gastos da casa</span><b>${brl(tot)}</b></div><div><span>Sobra antes das dívidas</span><b>${brl(RENDA-tot)}</b></div>
+  <div class="trk" aria-hidden="true"><i style="width:${(tot/RENDA*100).toFixed(1)}%"></i></div>
+  <p>${cut?`As metas cortam ${brl(cut)} por mês. Deixe um valor pequeno para lazer: plano sem nenhum prazer costuma ser abandonado.`:"Sem metas, a casa consome quase toda a renda de R$ 11.100. Toque em Aplicar meta."}</p></div>
+ <p class="sm">Família fictícia do guia: casal com dois filhos, renda líquida de R$ 11.100.</p>${fo(3,"Passo 1")}`},
+4:()=>`<div class="nbig"><span class="v">R$ 720</span><span class="u">de folga por mês depois das parcelas</span></div>
+ <p class="nlede">A família do exemplo paga tudo em dia, mas a folga é menor que 10% da renda. Por isso está no perfil 3, Recuperação.</p>
+ <dl class="stats">${[["R$ 11.100","renda líquida do casal"],["R$ 1.700","cortados nos gastos da casa"],["R$ 10.330","em dívidas, somando cinco credores"],["14% ao mês","de juros no cartão, a dívida mais cara"],["R$ 1.010","em parcelas mínimas por mês"],["R$ 1.730","disponíveis para as dívidas"]].map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join("")}</dl>
+ <div class="cols"><p>A família é fictícia e os mesmos números vêm preenchidos na planilha, para você ver como fica antes de colocar os seus.</p><p>Os gastos da casa somavam R$ 10.870. Com as metas, caíram para R$ 9.170. O maior corte veio do opcional: delivery, roupas e compras por impulso.</p><p>O perfil não é um rótulo: ele muda conforme você avança. Refaça o resultado todo mês e acompanhe a folga crescer.</p></div>
+ ${fo(4,"A família em números")}`,
+5:()=>{const t=DEB.reduce((a,d)=>({s:a.s+d.s,p:a.p+d.p}),{s:0,p:0});
+ return `<p class="kick">Passo 2 · Na planilha: aba Minhas dívidas</p><h2 class="hd">Liste suas dívidas</h2>
+ <p class="lede">Uma linha por dívida, por menor que seja: credor, saldo, juros ao mês, parcela e o que acontece se atrasar.</p>
+ <table class="tb"><thead><tr><th>Dívida</th><th>Saldo</th><th>Juros/mês</th><th>Parcela</th></tr></thead><tbody>
+ ${DEB.map(d=>{const jm=d.s*d.j/100,red=d.p<=jm;return `<tr class="${red?"red":""}"><td>${d.n}<small>${red?"Parcela não cobre os juros: a dívida cresce":"Prioridade "+d.pr.toLowerCase()}</small></td><td>${brl(d.s)}</td><td>${pct(d.j)}<small>${brl(jm)}</small></td><td>${brl(d.p)}</td></tr>`}).join("")}
+ </tbody><tfoot><tr><td>Total</td><td>${brl(t.s)}</td><td></td><td>${brl(t.p)}</td></tr></tfoot></table>
+ <ul class="src"><li><b>Registrato, do Banco Central</b>Gratuito. Entre com a conta gov.br e emita o Relatório de Empréstimos e Financiamentos (SCR). <a href="https://www.bcb.gov.br/cidadaniafinanceira/registrato" target="_blank" rel="noopener">Acessar</a></li><li><b>Serasa, SPC Brasil e Boa Vista</b>Consulte o CPF para ver o que está negativado.</li><li><b>Faturas e boletos</b>Extratos, carnês e faturas do cartão.</li><li><b>O que não é banco</b>Aluguel, condomínio, escola, impostos, dívidas com parentes.</li></ul>
+ <div class="box"><h3>A parcela cobre os juros?</h3><div class="g3">${inp("chk.saldo",S.chk.saldo,"Saldo (R$)")}${inp("chk.juros",String(S.chk.juros).replace(".",","),"Juros ao mês (%)")}${inp("chk.parcela",S.chk.parcela,"Parcela (R$)")}</div><p class="res" data-out="chk"></p></div>
+ ${fo(5,"Passo 2")}`},
+6:()=>`<p class="kick">Passo 3 · Na planilha: aba Meu resultado</p><h2 class="hd">Descubra seu perfil</h2>
+ <p class="lede" style="font-size:2.6cqi">Já vem com os números da família do exemplo. Troque pelos seus.</p>
+ <div class="g2">${inp("c.renda",S.c.renda,"Renda líquida")}${inp("c.gastos",S.c.gastos,"Gastos da casa, com as metas")}${inp("c.essob",S.c.essob,"Essencial + obrigações")}${inp("c.reserva",S.c.reserva,"Para a reserva no mês")}${inp("c.parc",S.c.parc,"Soma das parcelas mínimas")}
+ <label class="ck"><input type="checkbox" data-k="c.cara"${S.c.cara?" checked":""}>Tenho dívida com juros a partir de 5% ao mês</label></div>
+ <div class="outs" data-out="calc"></div>
+ <ol class="pf" data-out="pf"></ol>
+ ${fo(6,"Passo 3")}`,
+7:()=>`<p class="kick">Passo 4</p><h2 class="hd">O que pagar primeiro</h2>
+ <ol class="lad"><li>Essencial: casa, comida, contas da casa, saúde, transporte para o trabalho.</li><li>Obrigações e dívidas de prioridade alta: condomínio, impostos, pensão, bem em garantia, água e luz atrasadas.</li><li>Dívidas mais caras: cartão e cheque especial.</li><li>As demais dívidas.</li></ol>
+ <p class="wall">Nenhuma parcela, acordo ou pagamento extra pode sair do dinheiro dos itens 1 e 2.</p>
+ <div class="rng"><span>Dinheiro do mês para as dívidas</span></div>
+ <div class="rng"><input type="range" min="0" max="2000" step="10" value="${S.sl}" data-k="sl" aria-label="Dinheiro do mês para as dívidas"><output data-out="slv"></output></div>
+ <ol class="q" data-out="q"></ol>
+ <p class="sm">Pague as que estão em verde. Procure os credores das que estão em vermelho antes do vencimento, com uma proposta que caiba.</p>
+ ${fo(7,"Passo 4")}`,
+8:()=>`<p class="kick">Antes de fechar acordo</p><h2 class="hd">Como negociar com segurança</h2>
+ <ul class="rules"><li><b>Compare o custo total</b>Entrada + parcela × número de parcelas. A parcela menor pode sair mais cara.</li><li><b>Só aceite o que cabe</b>Acordo que não cabe quebra, e o próximo vem pior.</li><li><b>Tudo por escrito</b>Peça a proposta por escrito e anote o protocolo de cada contato.</li><li><b>Só o canal oficial</b>Nunca pague taxa para "liberar" acordo: é golpe. Não existe site do governo que renegocie por você.</li></ul>
+ <div class="box"><h3>Compare duas propostas</h3><div class="cmp">
+  <span></span><span>Entrada</span><span>Parcela</span><span>Nº</span><span class="tot">Custo total</span>
+  <span class="lb">A</span>${inp("cmp.ae",S.cmp.ae,"")}${inp("cmp.ap",S.cmp.ap,"")}${inp("cmp.an",S.cmp.an,"")}<span class="tot" data-out="ta"></span>
+  <span class="lb">B</span>${inp("cmp.be",S.cmp.be,"")}${inp("cmp.bp",S.cmp.bp,"")}${inp("cmp.bn",S.cmp.bn,"")}<span class="tot" data-out="tb"></span>
+ </div><p class="res" data-out="cmpr"></p></div>
+ <div class="row">${inp("msg.mes",S.msg.mes,"Consigo pagar por mês (R$)")}${inp("msg.vista",S.msg.vista,"Ou à vista (R$)")}<button type="button" class="btn or" data-copy>Copiar mensagem</button></div>
+ <p class="msg" data-out="msg"></p>
+ ${fo(8,"Negociação")}`,
+9:()=>{const r=perfil(S.c),d=TODO.filter((_,i)=>S.done[i]).length;
+ return `<p class="kick">Passo 5 · Na planilha: aba Meu resultado</p><h2 class="hd">O plano do mês e o próximo passo</h2>
+ <p class="lede" style="font-size:2.6cqi">Cinco ações para este mês. Marque cada uma como feita e, no fim do mês, refaça o resultado.</p>
+ <ul class="todo">${TODO.map((t,i)=>`<li><button type="button" data-todo="${i}" aria-pressed="${!!S.done[i]}"><span class="bx">${S.done[i]?"✓":""}</span><span class="tx">${t}</span><span class="st">${S.done[i]?"Feito":"A fazer"}</span></button></li>`).join("")}</ul>
+ <div class="prog"><span>${d} de 5 feitas</span><span class="trk"><i style="width:${d*20}%"></i></span></div>
+ <ol class="nx">${NEXT.map((t,i)=>`<li class="${r.p===i+1?"on":""}"><b>${i+1}. ${PERF[i][0]}</b><span>${t}</span></li>`).join("")}</ol>
+ <p class="sm">Exemplo de plano para o perfil 3. O perfil destacado vem da calculadora da página 6.</p>
+ ${fo(9,"Passo 5")}`},
+10:()=>`<h2 class="signoff">Dívida tem saída.</h2>
+ <ul class="help"><li><b>Procon</b>Pode reunir todos os credores numa audiência de conciliação e montar um plano que preserve o mínimo existencial. <a href="https://sindecnacional.mj.gov.br/report/Mapa" target="_blank" rel="noopener">Lista oficial de Procons</a></li>
+ <li><b>Defensoria Pública</b>Advogado gratuito para quem não pode pagar um. Orienta, tenta o acordo e, se preciso, pede a repactuação das dívidas na Justiça. <a href="https://www.cnj.jus.br/poder-judiciario/defensoria-publica/" target="_blank" rel="noopener">Defensorias no site do CNJ</a></li>
+ <li><b>Leve ao atendimento</b>Documento com foto, comprovante de renda e de residência, o relatório do Registrato e a planilha impressa.</li></ul>
+ <div class="colo"><p><b>Dívida Zero, Nível 1.</b> Revista do Guia Essencial. Continua no nível 2, com o Guia Completo e a Planilha Completa.</p><p>Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual. Regras citadas valem em dezembro de 2026; o mínimo existencial está fixado em R$ 600 e pode ser revisto.</p></div>
+ <div class="mark">Dias Investindo<small>@diasinvestindo</small></div>
+ ${fo(10,"Contracapa")}`
+};
+
+/* ---------- saídas que mudam ao digitar ---------- */
+function outs(){
+ const r=perfil(S.c);
+ const jm=S.chk.saldo*S.chk.juros/100,ab=S.chk.parcela-jm;
+ set("chk",S.chk.saldo<=0?"Informe o saldo da dívida.":ab<=0?`<span class="bad">Parcela não cobre os juros: a dívida cresce ${brl(-ab)} por mês.</span> Candidata à negociação.`:`<span class="ok">Cobre os juros de ${brl(jm)}.</span> Sobram ${brl(ab)} por mês para abater o saldo.`);
+ set("calc",[["Disponível para as dívidas",r.disp],["Folga",r.folga],["Renda depois do essencial",r.dep]].map(x=>`<div><span>${x[0]}</span><b class="${x[1]<0?"bad":""}">${brl(x[1])}</b></div>`).join(""));
+ set("pf",PERF.map((p,i)=>`<li class="${r.p===i+1?"on":""}"><span class="n">${i+1}</span><b>${p[0]}</b><span>${r.p===i+1?"Agora: "+p[2]:p[1]}</span></li>`).join(""));
+ set("slv",brl(S.sl));
+ let rem=S.sl;const q=[...DEB].sort((a,b)=>a.o-b.o).map(d=>{const ok=d.p<=rem;if(ok)rem-=d.p;return `<li><i>${d.o}</i><span>${d.n}</span><em>${brl(d.p)}</em><span class="tag ${ok?"ok":"bad"}">${ok?"Manter em dia":"Renegociar"}</span></li>`});
+ set("q",q.join(""));
+ const c=S.cmp,ta=c.ae+c.ap*c.an,tb=c.be+c.bp*c.bn;
+ set("ta",`<b>${brl(ta)}</b>`);set("tb",`<b>${brl(tb)}</b>`);
+ const lowP=c.ap<c.bp?"A":c.bp<c.ap?"B":null,cheap=ta<tb?"A":tb<ta?"B":null;
+ set("cmpr",!cheap?"As duas custam o mesmo no total.":`A proposta ${cheap} custa ${brl(Math.abs(ta-tb))} a menos no total.${lowP&&lowP!==cheap?` A ${lowP} tem a parcela menor, mas sai mais cara.`:""}`);
+ set("msg",msgText(true));
+ // capa e passo 5 dependem do perfil
+ if(S._p!==r.p||S._f!==r.folga){S._p=r.p;S._f=r.folga;paint(1);paint(9)}
+}
+const msgText=h=>{const m=num(S.msg.mes),v=num(S.msg.vista),w=x=>h?`<mark>${x}</mark>`:x;
+ return `Olá, sou ${w("[nome]")}, CPF ${w("[número]")}. Quero negociar a dívida do contrato ${w("[número]")}. Hoje consigo pagar até ${w(m?brl(m):"R$ [valor]")} por mês, ou ${w(v?brl(v):"R$ [valor]")} à vista. Conseguem uma condição nesse valor? Peço a proposta por escrito.`};
+function set(k,h){document.querySelectorAll(`[data-out="${k}"]`).forEach(e=>e.innerHTML=h)}
+
+/* ---------- montagem ---------- */
+const book=$("#book"),strip=$("#strip"),face={},slot={};
+function build(){
+ for(let i=0;i<NP/2;i++){const l=document.createElement("div");l.className="leaf";l.dataset.i=i;
+  const f=document.createElement("div");f.className="face f";f.dataset.p=2*i+1;
+  const b=document.createElement("div");b.className="face b";b.dataset.p=2*i+2;
+  l.append(f,b);book.append(l);face[2*i+1]=f;face[2*i+2]=b}
+ for(let n=1;n<=NP;n++){const s=document.createElement("div");s.className="slot";s.dataset.p=n;strip.append(s);slot[n]=s}
+ $("#dots").innerHTML=Array.from({length:NP},(_,i)=>`<li><button type="button" data-dot="${i+1}" aria-label="Página ${i+1}"></button></li>`).join("");
+ for(let n=1;n<=NP;n++)paint(n);
+ outs();layout(false);
+}
+function paint(n){const h=`<article class="pg p${n}" aria-label="Página ${n}">${P[n]()}</article>`;
+ [face[n],slot[n]].forEach(el=>{const a=document.activeElement,keep=a&&el.contains(a)&&a.matches("[data-cut],[data-todo]")?(a.dataset.cut?`[data-cut="${a.dataset.cut}"]`:`[data-todo="${a.dataset.todo}"]`):null;
+  el.innerHTML=h;if(keep)el.querySelector(keep)?.focus({preventScroll:true})});
+ if(n===5||n===6||n===7||n===8)outs();}
+
+/* ---------- folhear ---------- */
+const wide=()=>matchMedia("(min-width:900px) and (min-height:560px)").matches;
+function layout(anim){
+ const k=S.k;book.classList.toggle("k0",k===0);book.classList.toggle("kend",k===NP/2);
+ book.querySelectorAll(".leaf").forEach((l,i)=>{const fl=i<k;l.classList.toggle("fl",fl);
+  l.style.zIndex=l.dataset.mv?50:fl?i+1:NP-i;if(!anim)l.style.transition="none";else l.style.transition="";
+  l.querySelector(".f").inert=!(fl?false:i===k);l.querySelector(".b").inert=!(fl&&i===k-1)});
+ if(!anim)requestAnimationFrame(()=>book.querySelectorAll(".leaf").forEach(l=>l.style.transition=""));
+ const cur=wide()?[2*k,2*k+1].filter(p=>p>=1&&p<=NP):[S.cur||1];
+ document.querySelectorAll("[data-dot]").forEach(b=>b.setAttribute("aria-current",cur.includes(+b.dataset.dot)));
+ $("#prev").disabled=wide()?k===0:(S.cur||1)===1;$("#next").disabled=wide()?k===NP/2:(S.cur||1)===NP;
+}
+function turn(to){to=Math.max(0,Math.min(NP/2,to));if(to===S.k)return;
+ const dir=to>S.k?1:-1;const moving=dir>0?S.k:S.k-1;const l=book.querySelectorAll(".leaf")[moving];
+ book.querySelectorAll(".leaf").forEach(x=>delete x.dataset.mv);if(l)l.dataset.mv=1;S.k=to;layout(true);
+ clearTimeout(turn.t);turn.t=setTimeout(()=>{if(l)delete l.dataset.mv;layout(true)},950);
+ $("#live").textContent="Páginas "+[2*to,2*to+1].filter(p=>p>=1&&p<=NP).join(" e ");}
+function goTo(p){if(wide()){turn(Math.floor(p/2))}else{slot[p]?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",inline:"center",block:"nearest"});S.cur=p;layout(false)}}
+function step(d){if(wide())turn(S.k+d);else goTo(Math.max(1,Math.min(NP,(S.cur||1)+d)))}
+$("#prev").onclick=()=>step(-1);$("#next").onclick=()=>step(1);
+$("#dots").addEventListener("click",e=>{const b=e.target.closest("[data-dot]");if(b)goTo(+b.dataset.dot)});
+addEventListener("keydown",e=>{if(e.target.matches("input"))return;if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+strip.addEventListener("scroll",()=>{const w=strip.firstElementChild.getBoundingClientRect().width+18;const c=Math.round(strip.scrollLeft/w)+1;if(c!==S.cur){S.cur=c;layout(false)}},{passive:true});
+addEventListener("resize",()=>layout(false));
+
+/* ---------- interações ---------- */
+document.addEventListener("click",e=>{
+ const g=e.target.closest("[data-go]");if(g){goTo(+g.dataset.go);return}
+ const c=e.target.closest("[data-cut]");if(c){S.cut[c.dataset.cut]=!S.cut[c.dataset.cut];paint(3);snap();return}
+ const t=e.target.closest("[data-todo]");if(t){S.done[t.dataset.todo]=!S.done[t.dataset.todo];paint(9);snap();return}
+ const cp=e.target.closest("[data-copy]");if(cp){const txt=msgText(false);
+  const done=ok=>{document.querySelectorAll("[data-copy]").forEach(b=>b.textContent=ok?"Copiada":"Selecione o texto e copie");setTimeout(()=>document.querySelectorAll("[data-copy]").forEach(b=>b.textContent="Copiar mensagem"),1800)};
+  try{navigator.clipboard.writeText(txt).then(()=>done(1),()=>done(0))}catch(_){done(0)}return}
+ const f=e.target.closest(".face");
+ if(f&&!e.target.closest("button,input,a,label,select,textarea,table,.box,.q,.rng")){const p=+f.dataset.p;step(p%2?1:-1)}
+});
+document.addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;
+ const v=e.target.type==="checkbox"?e.target.checked:e.target.type==="range"?+e.target.value:k.startsWith("msg.")?e.target.value:num(e.target.value);
+ const [a,b]=k.split(".");if(b)S[a][b]=v;else S[a]=v;
+ document.querySelectorAll(`[data-k="${k}"]`).forEach(x=>{if(x!==e.target){if(x.type==="checkbox")x.checked=v;else x.value=e.target.value}});
+ outs();snap();});
+
+/* ---------- guardar o estado entre versões ---------- */
+const snap=()=>{};
+window.claude?.hot?.snapshot?.(()=>({cut:S.cut,c:S.c,chk:S.chk,sl:S.sl,cmp:S.cmp,msg:S.msg,done:S.done}));
+const start=d=>{if(d&&d.c){for(const x of["cut","c","chk","cmp","msg","done"])if(d[x])Object.assign(S[x],d[x]);if(typeof d.sl==="number")S.sl=d.sl}build()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
