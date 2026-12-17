@@ -388,6 +388,9 @@ def main():
     open(caminho("dividazero", "nivel-2", "index.html"), "w", encoding="utf-8").write(DZ2.pagina_nivel2(pagina, SITE, dados, caminho("conteudo", "dividazero2.html")))
     os.makedirs(caminho("dividazero", "nivel-2", "oferta"), exist_ok=True)
     open(caminho("dividazero", "nivel-2", "oferta", "index.html"), "w", encoding="utf-8").write(DZ2.pagina_oferta(pagina, SITE, dados, caminho("conteudo", "dividazero2-oferta.html")))
+    for c_, h_ in DZ2.paginas_obrigado(pagina, SITE, dados).items():
+        os.makedirs(caminho(*c_.split("/")), exist_ok=True)
+        open(caminho(*c_.split("/"), "index.html"), "w", encoding="utf-8").write(h_)
 
     # índice da busca da home: todas as notícias e artigos (título, resumo, editoria, data e endereço)
     busca = [{"k": "Notícia", "t": n["titulo"], "r": n["resumo"], "c": n["editoria"], "d": n.get("publicado", n["data"]), "u": f"/noticias/{n['slug']}/"} for n in todas]

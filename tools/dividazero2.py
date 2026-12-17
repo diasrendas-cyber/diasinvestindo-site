@@ -119,3 +119,25 @@ def pagina_oferta(pagina, site, dados, arquivo_modelo):
                 aviso="Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual.")
     rascunho = pagina(titulo, desc, f"{site}{URL_OFERTA}", corpo, dados, **args)
     return pagina(titulo, desc, f"{site}{URL_OFERTA}", corpo, dados, csp=DZ._csp(rascunho), **args)
+
+
+# ---------- páginas de obrigado do funil ----------
+OBRIGADO = {
+    "dividazero/obrigado": ("Nível 1", "O acesso ao Dívida Zero Nível 1 chega no seu e-mail, enviado pela Hotmart. Abra o arquivo 1 - Comece aqui e, em seguida, a Planilha Essencial.",
+                            '<p>Quando o seu resultado mandar avançar, o Nível 2 está em <a href="/dividazero/nivel-2/">diasinvestindo.com.br/dividazero/nivel-2</a>.</p>'),
+    "dividazero/obrigado-nivel-2": ("Níveis 1 e 2", "O acesso aos Níveis 1 e 2 do Dívida Zero chega no seu e-mail, enviado pela Hotmart, em duas mensagens. Comece pelo arquivo 1 - Comece aqui; o Guia Completo e a Planilha Completa entram quando você for montar o plano.", ""),
+}
+
+
+def paginas_obrigado(pagina, site, dados):
+    saida = {}
+    for caminho_, (nivel, texto, extra_txt) in OBRIGADO.items():
+        corpo = (f'<div class="dz dz-up" id="dividazero"><section class="dz-up-topo">'
+                 f'<p class="dz-up-ok">✓ Compra confirmada: Dívida Zero · {esc(nivel)}</p>'
+                 f'<h1>Obrigado! Seu plano começa agora</h1><p class="dz-sub">{esc(texto)}</p>'
+                 '<p>Não chegou em alguns minutos? Confira a caixa de spam e as promoções, ou acesse <a href="https://consumer.hotmart.com/">consumer.hotmart.com</a> com o e-mail da compra.</p>'
+                 f'{extra_txt}<p>Dúvidas: <a href="mailto:{DZ.EMAIL}">{DZ.EMAIL}</a>.</p></section></div>')
+        extra = '<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
+        saida[caminho_] = pagina("Compra confirmada | DiasInvestindo", "Compra do Dívida Zero confirmada.", f"{site}/{caminho_}/",
+                                 corpo, dados, extra_head=extra, cheia=True, indexar=False)
+    return saida
