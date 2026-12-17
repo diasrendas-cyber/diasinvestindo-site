@@ -11,7 +11,7 @@ esc = DZ.esc
 CONFIG = {
     # Checkout do produto "Dívida Zero · Nível 2 — Guia Completo" (Hotmart, ID 9309987, oferta 2jn7rwc4).
     # Enquanto estiver vazio, os botões abrem um e-mail para contato@diasinvestindo.com.br.
-    "checkout": "",
+    "checkout": "https://pay.hotmart.com/M109033070S?off=2jn7rwc4",
     "preco": "R$ 37",
     "preco_numero": 37.00,
     "preco_obs": "Pagamento único, sem mensalidade. Em até 12x no cartão.",
