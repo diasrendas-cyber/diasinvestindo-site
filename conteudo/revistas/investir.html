@@ -473,6 +473,11 @@ b,strong{font-weight:650}
 .n16{justify-content:flex-start;gap:2.6cqi;background:radial-gradient(circle closest-side,var(--navy) 98.5%,transparent 100%) right -12cqi bottom -4cqi/54cqi 54cqi no-repeat,var(--paper)}
 .n16 .mark{color:#fff}
 .n10 .mark,.n14 .mark,.n12 .mark,.n18 .mark{color:inherit}
+.n1 .ctitle{color:var(--sand)}
+.n1 .chero{grid-template-rows:auto auto auto 1fr}
+.n1 .chero .ttl{font-size:10.4cqi;font-weight:700;line-height:.94;letter-spacing:-.05em;color:var(--navy)}
+.n1 .chero .tsub{grid-column:1/-1;margin:1.6cqi 0 0;font-size:3.2cqi;line-height:1.2;letter-spacing:-.02em}
+.n1 .teas{grid-row:4}.n1 .cph{grid-row:4}
 .big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqi}
 .big3>div{border-radius:1.2cqi;padding:1.8cqi 2.2cqi;font-size:1.9cqi;background:#fff;box-shadow:inset 0 0 0 .2cqi var(--hair)}
 .big3 b{display:block;font-size:5.6cqi;font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--or)}
@@ -560,9 +565,9 @@ const inp=(k,v,l,cls="",mode="decimal")=>`<label class="fld ${cls}">${l}<input t
 
 const P={
 1:()=>{const v=fvser(1730,60,0.008);return `<h2 class="ctitle">Investir</h2>
- <div class="ctop"><span>Como começar a investir</span><span></span></div>
+ <div class="ctop"><span>Guia prático em 10 passos</span><span></span></div>
  <p class="ced">Dias Investindo · Dezembro de 2026</p>
- <div class="chero"><h2>Do primeiro real à carteira que trabalha por você.</h2><span class="see">Comece na página 3</span>
+ <div class="chero"><h2 class="ttl">Como começar a investir</h2><p class="tsub">Do primeiro real à carteira que trabalha por você.</p><span class="see">Comece na página 3</span>
   <div class="teas"><p><b>Teste: qual é o seu perfil?</b><span class="see">Página 6</span></p><p><b>Quanto o imposto leva do rendimento</b><span class="see">Página 10</span></p><p><b>O simulador de juros compostos</b><span class="see">Página 13</span></p></div>
   <div class="cph"><div class="ph" role="img" aria-label="Celular com a simulação de R$ 1.730 por mês por 5 anos"><div class="sc">
    <span class="top">Juros compostos</span>
