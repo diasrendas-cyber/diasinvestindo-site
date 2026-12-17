@@ -35,7 +35,8 @@ button,input{font:inherit;color:inherit}
 .leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-style:preserve-3d;transform-origin:0 50%;transition:transform .9s cubic-bezier(.6,0,.3,1)}
 .leaf.fl{transform:rotateY(-180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;container-type:size;cursor:pointer;overflow:hidden}
-.face.b{transform:rotateY(180deg)}
+.face.f{-webkit-transform:rotateY(0deg) translateZ(.1px);transform:rotateY(0deg) translateZ(.1px)}.face.b{-webkit-transform:rotateY(180deg) translateZ(.1px);transform:rotateY(180deg) translateZ(.1px)}
+.leaf{-webkit-transform-style:preserve-3d}.leaf .face{transition:visibility 0s linear .45s}.leaf.fl .face.f,.leaf:not(.fl) .face.b{visibility:hidden}
 .face.f .pg{border-radius:0 1.4cqi 1.4cqi 0}.face.b .pg{border-radius:1.4cqi 0 0 1.4cqi}
 .face.f .pg::before{background:linear-gradient(90deg,rgba(20,16,10,.28),rgba(20,16,10,.06) 3%,transparent 10%)}
 .face.b .pg::before{background:linear-gradient(270deg,rgba(20,16,10,.3),rgba(20,16,10,.07) 3%,transparent 10%)}
