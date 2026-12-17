@@ -15,6 +15,7 @@ import institucional as INST
 import diana as DIANA
 import dividazero as DZ
 import dividazero2 as DZ2
+import investir as INV
 from datetime import date
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -388,6 +389,8 @@ def main():
     open(caminho("dividazero", "nivel-2", "index.html"), "w", encoding="utf-8").write(DZ2.pagina_nivel2(pagina, SITE, dados, caminho("conteudo", "dividazero2.html")))
     os.makedirs(caminho("dividazero", "nivel-2", "oferta"), exist_ok=True)
     open(caminho("dividazero", "nivel-2", "oferta", "index.html"), "w", encoding="utf-8").write(DZ2.pagina_oferta(pagina, SITE, dados, caminho("conteudo", "dividazero2-oferta.html")))
+    os.makedirs(caminho("comecar-a-investir"), exist_ok=True)
+    open(caminho("comecar-a-investir", "index.html"), "w", encoding="utf-8").write(INV.pagina_investir(pagina, SITE, dados, caminho("conteudo", "investir.html")))
     for c_, h_ in DZ2.paginas_obrigado(pagina, SITE, dados).items():
         os.makedirs(caminho(*c_.split("/")), exist_ok=True)
         open(caminho(*c_.split("/"), "index.html"), "w", encoding="utf-8").write(h_)
@@ -402,7 +405,7 @@ def main():
     hoje = iso(dados["atualizado"])
     urls = [(f"{SITE}/", hoje, "daily"), (f"{SITE}/noticias/", hoje, "daily"), (f"{SITE}/privacidade/", "2026-11-06", "yearly"),
             (f"{SITE}/diana/", "2026-11-18", "yearly"), (f"{SITE}/diana/politica-de-privacidade/", "2026-11-14", "yearly"),
-            (f"{SITE}/dividazero/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/revista/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/nivel-2/", "2026-12-17", "monthly")]
+            (f"{SITE}/dividazero/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/revista/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/nivel-2/", "2026-12-17", "monthly"), (f"{SITE}/comecar-a-investir/", "2026-12-17", "monthly")]
     urls += [(f"{SITE}/{p_[0]}/", iso(INST.ATUALIZADO), "yearly") for p_ in INST.PAGINAS]
     urls += [(f"{SITE}/artigos/", hoje, "weekly")] + [(f"{SITE}/{c}/", hoje, "weekly") for c in ART.CATEGORIAS if c != "produtividade" or SECOES["produtividade"]]
     urls += [(f"{SITE}/artigos/{a['slug']}/", iso(a["data"]), "monthly") for a in arts]

@@ -140,3 +140,5 @@ if __name__ == "__main__":
     gravar("dividazero/revista", amostra())
     gravar(f"dividazero/{ACESSO}/nivel-1", completa("nivel-1.html", "Nível 1"))
     gravar(f"dividazero/{ACESSO}/nivel-2", completa("nivel-2.html", "Nível 2"))
+    # revista do guia "Como Começar a Investir" (link vai dentro do PDF do produto da Hotmart)
+    gravar("comecar-a-investir/acesso-8e5cce15/revista", completa("investir.html", "Investir"))
