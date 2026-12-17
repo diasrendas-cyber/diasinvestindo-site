@@ -101,6 +101,13 @@ main.cheia{padding-top:14px}
 .tela-nums.dz2-duas{grid-template-columns:repeat(2,1fr)}
 .dz-dores .dz-arq h3{margin:10px 0 8px}
 
+.dz-up{max-width:760px}
+.dz-up-topo{padding:18px 0 30px}
+.dz-up-topo h1{font-size:clamp(28px,4.4vw,42px);font-weight:800;margin:14px 0;letter-spacing:-.02em}
+.dz-up-ok{background:var(--dz-ok-soft);color:var(--dz-ok);font:700 16px var(--display);border-radius:10px;padding:10px 14px;margin-bottom:16px}
+.dz-up-lista li{padding:8px 0 8px 28px}
+#hotmart-sales-funnel{margin-top:14px;min-height:120px}
+
 @media (max-width:860px){
   .dz-hero{grid-template-columns:1fr;gap:28px}
   .dz-dores{grid-template-columns:1fr}

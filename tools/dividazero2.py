@@ -101,3 +101,21 @@ def pagina_nivel2(pagina, site, dados, arquivo_modelo):
 
 def DZ_faq_html():
     return "\n".join(f'<details class="dz-faq"><summary><h3>{esc(p)}</h3></summary><p>{esc(r)}</p></details>' for p, r in faq())
+
+
+# ---------- página de oferta logo depois da compra do Nível 1 (funil da Hotmart "Dívida Zero N1 para N2", ID 311763) ----------
+URL_OFERTA = "/dividazero/nivel-2/oferta/"
+_WIDGET = ('<!-- HOTMART - Sales Funnel Widget -->\n<div id="hotmart-sales-funnel"></div>\n'
+           '<script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>\n'
+           "<script>checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')</script>\n")
+
+
+def pagina_oferta(pagina, site, dados, arquivo_modelo):
+    corpo = open(arquivo_modelo, encoding="utf-8").read().replace("{{widget}}", _WIDGET)
+    extra = '<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
+    titulo = "Sua compra foi confirmada: conheça o Nível 2 | DiasInvestindo"
+    desc = "Oferta para quem acabou de comprar o Dívida Zero Nível 1."
+    args = dict(extra_head=extra, cheia=True, indexar=False,
+                aviso="Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual.")
+    rascunho = pagina(titulo, desc, f"{site}{URL_OFERTA}", corpo, dados, **args)
+    return pagina(titulo, desc, f"{site}{URL_OFERTA}", corpo, dados, csp=DZ._csp(rascunho), **args)
