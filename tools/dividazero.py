@@ -87,7 +87,7 @@ def pagina_dividazero(pagina, site, dados, arquivo_modelo):
     extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
              + _jsonld(site) + ga + _SRC_JS + _hotmart_launcher() + _meta_pixel())
     aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."
-    args = dict(extra_head=extra, cheia=True, aviso=aviso)
+    args = dict(extra_head=extra, cheia=True, regua=False, aviso=aviso)
     rascunho = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, **args)
     return pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, csp=_csp(rascunho), **args)
 

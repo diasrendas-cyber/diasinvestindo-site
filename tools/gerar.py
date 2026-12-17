@@ -139,9 +139,11 @@ def arte_div(arte):
     return f'<div class="art" data-arte="{esc(json.dumps(arte or {"tipo": "cena", "tema": "bolsa"}, ensure_ascii=False))}"></div>'
 
 
-def pagina(titulo, descricao, url, corpo, dados, tipo="website", extra_head="", cheia=False, aviso="", og_imagem="", csp=CSP_BASICA, og_dim=(1200, 630), indexar=True):
+def pagina(titulo, descricao, url, corpo, dados, tipo="website", extra_head="", cheia=False, aviso="", og_imagem="", csp=CSP_BASICA, og_dim=(1200, 630), indexar=True, regua=True):
     """Moldura comum: cabeçalho, régua, faixa de patrocínio, coluna lateral e rodapé.
-    cheia=True: página de produto em largura total, sem anúncios (sem AdSense, faixa ou coluna lateral)."""
+    cheia=True: página de produto em largura total, sem anúncios (sem AdSense, faixa ou coluna lateral).
+    regua=False: sem a régua de indicadores (Selic, Ibovespa, dólar) no cabeçalho."""
+    regua_html = f'  <div class="ticker"><div class="wrap" aria-label="Indicadores de mercado">{ticker_html(dados.get("ticker", {}))}</div></div>\n' if regua else ""
     adsense = "" if cheia else ADSENSE_HEAD
     faixa = "" if cheia else FAIXA
     if cheia:
@@ -184,8 +186,7 @@ def pagina(titulo, descricao, url, corpo, dados, tipo="website", extra_head="", 
       <a class="nav-diana" href="/diana/" aria-current="{nav_diana}">Diana <span class="novo">novo</span></a>
     </nav>
   </div>
-  <div class="ticker"><div class="wrap" aria-label="Indicadores de mercado">{ticker_html(dados.get("ticker", {}))}</div></div>
-</header>
+{regua_html}</header>
 {faixa}{miolo}
 <footer class="site"><div class="wrap">
   <p><strong style="color:var(--ink)">DiasInvestindo</strong> · viva os dias investindo em você · diasinvestindo.com.br · @diasinvestindo</p>

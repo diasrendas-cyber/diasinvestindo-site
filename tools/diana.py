@@ -95,7 +95,7 @@ def pagina_diana(pagina, site, dados, arquivo_modelo):
     extra = ('<link rel="stylesheet" href="/assets/diana.css">\n<meta name="theme-color" content="#0F6E55">\n'
              + _jsonld(site) + ga + '<script defer src="/assets/diana.js"></script>\n')
     aviso = "A Diana organiza e calcula com base nas informações que você envia. Ela não faz recomendação de investimento."
-    args = dict(extra_head=extra, cheia=True, aviso=aviso, og_imagem=f"{site}{OG}")
+    args = dict(extra_head=extra, cheia=True, regua=False, aviso=aviso, og_imagem=f"{site}{OG}")
     # 1ª passada só para achar os scripts embutidos e liberar exatamente eles (hash) na política de segurança
     rascunho = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, **args)
     final = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, csp=_csp(rascunho), **args)
