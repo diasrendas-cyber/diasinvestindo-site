@@ -14,6 +14,7 @@ import artigos as ART
 import institucional as INST
 import diana as DIANA
 import dividazero as DZ
+import dividazero2 as DZ2
 from datetime import date
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -383,6 +384,8 @@ def main():
     open(caminho("diana", "index.html"), "w", encoding="utf-8").write(DIANA.pagina_diana(pagina, SITE, dados, caminho("conteudo", "diana.html")))
     os.makedirs(caminho("dividazero"), exist_ok=True)
     open(caminho("dividazero", "index.html"), "w", encoding="utf-8").write(DZ.pagina_dividazero(pagina, SITE, dados, caminho("conteudo", "dividazero.html")))
+    os.makedirs(caminho("dividazero", "nivel-2"), exist_ok=True)
+    open(caminho("dividazero", "nivel-2", "index.html"), "w", encoding="utf-8").write(DZ2.pagina_nivel2(pagina, SITE, dados, caminho("conteudo", "dividazero2.html")))
 
     # índice da busca da home: todas as notícias e artigos (título, resumo, editoria, data e endereço)
     busca = [{"k": "Notícia", "t": n["titulo"], "r": n["resumo"], "c": n["editoria"], "d": n.get("publicado", n["data"]), "u": f"/noticias/{n['slug']}/"} for n in todas]
@@ -394,7 +397,7 @@ def main():
     hoje = iso(dados["atualizado"])
     urls = [(f"{SITE}/", hoje, "daily"), (f"{SITE}/noticias/", hoje, "daily"), (f"{SITE}/privacidade/", "2026-11-06", "yearly"),
             (f"{SITE}/diana/", "2026-11-18", "yearly"), (f"{SITE}/diana/politica-de-privacidade/", "2026-11-14", "yearly"),
-            (f"{SITE}/dividazero/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/revista/", "2026-12-17", "monthly")]
+            (f"{SITE}/dividazero/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/revista/", "2026-12-17", "monthly"), (f"{SITE}/dividazero/nivel-2/", "2026-12-17", "monthly")]
     urls += [(f"{SITE}/{p_[0]}/", iso(INST.ATUALIZADO), "yearly") for p_ in INST.PAGINAS]
     urls += [(f"{SITE}/artigos/", hoje, "weekly")] + [(f"{SITE}/{c}/", hoje, "weekly") for c in ART.CATEGORIAS if c != "produtividade" or SECOES["produtividade"]]
     urls += [(f"{SITE}/artigos/{a['slug']}/", iso(a["data"]), "monthly") for a in arts]

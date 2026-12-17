@@ -98,6 +98,9 @@ main.cheia{padding-top:14px}
 .dz-faq p{color:var(--muted);padding-bottom:12px}
 .dz-nota{font-size:14px;color:var(--muted);padding:20px 0 8px;border-top:1px solid var(--line)}
 
+.tela-nums.dz2-duas{grid-template-columns:repeat(2,1fr)}
+.dz-dores .dz-arq h3{margin:10px 0 8px}
+
 @media (max-width:860px){
   .dz-hero{grid-template-columns:1fr;gap:28px}
   .dz-dores{grid-template-columns:1fr}

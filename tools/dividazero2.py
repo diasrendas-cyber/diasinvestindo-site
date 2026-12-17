@@ -1,0 +1,103 @@
+"""Página de vendas do Dívida Zero · Nível 2 (/dividazero/nivel-2/), gerada por tools/gerar.py
+a partir de conteudo/dividazero2.html. Reaproveita o CSS, o rastreio e a política de segurança do Nível 1 (dividazero.py).
+
+PARA TROCAR PREÇO OU CHECKOUT, MUDE O DICIONÁRIO CONFIG ABAIXO e rode: python3 tools/gerar.py
+"""
+import json, re
+import dividazero as DZ
+
+esc = DZ.esc
+
+CONFIG = {
+    # Checkout do produto "Dívida Zero · Nível 2 — Guia Completo" (Hotmart, ID 9309987, oferta 2jn7rwc4).
+    # Enquanto estiver vazio, os botões abrem um e-mail para contato@diasinvestindo.com.br.
+    "checkout": "",
+    "preco": "R$ 37",
+    "preco_numero": 37.00,
+    "preco_obs": "Pagamento único, sem mensalidade. Em até 12x no cartão.",
+    "garantia": "Garantia de 7 dias: se não servir para você, devolvemos o valor integral.",
+}
+
+TITULO = "Dívida Zero Nível 2: plano de quitação, negociação e 90 dias | DiasInvestindo"
+DESCRICAO = ("Guia Completo, Planilha Completa e revista interativa: avalanche ou bola de neve, cronograma até a última parcela, "
+             "mensagens e carta prontas para negociar, seus direitos e a reserva. R$ 37, pagamento único.")
+URL = "/dividazero/nivel-2/"
+
+
+def faq():
+    return [
+        ("Preciso ter comprado o Nível 1?",
+         "Não. O Guia Completo começa do diagnóstico (lista das dívidas, orçamento e perfil) e vai até o plano de pagamento, a negociação e a reserva. "
+         "Quem já tem o Nível 1 continua de onde parou, com a mesma família do exemplo e os mesmos números."),
+        ("Qual a diferença para o Nível 1?",
+         "O Nível 1 diz em qual situação você está e o que pagar primeiro. O Nível 2 monta o plano inteiro: em quanto tempo você sai, quanto paga de juros "
+         "em cada estratégia, como negociar cada dívida e o que fazer nos próximos 90 dias."),
+        ("O Dívida Zero negocia as dívidas por mim?",
+         "Não. Ele entrega o roteiro da ligação, seis mensagens e uma carta prontas e os critérios para aceitar ou recusar uma proposta. "
+         "A conversa com o credor é sua, sempre pelo canal oficial dele."),
+        ("A planilha funciona no celular?",
+         "A Planilha Completa tem mais abas e é mais confortável no computador. A revista interativa e os PDFs funcionam bem no celular."),
+        ("E se a minha situação for de superendividamento?",
+         "O guia explica o que a lei garante (CDC, art. 54-A), como funciona a repactuação com todos os credores e onde pedir ajuda gratuita: "
+         "Procon, Defensoria Pública, Tribunal de Justiça e núcleos de prática jurídica, com a lista do que levar ao atendimento."),
+        ("As regras estão atualizadas?",
+         "O guia cita as regras em vigor em dezembro de 2026: teto de juros do rotativo (Lei 14.690/2023), limite do cheque especial, Súmulas 323 e 548 do STJ "
+         "e o mínimo existencial de R$ 600. Regras podem mudar; o guia indica as fontes oficiais para você conferir."),
+        ("Como funciona a garantia?",
+         "Você tem 7 dias a partir da compra. Se achar que o Nível 2 não serve para você, pede o reembolso e recebe o valor integral."),
+    ]
+
+
+def _cta_href():
+    c = CONFIG["checkout"].strip()
+    return esc(c) if c else esc(f"mailto:{DZ.EMAIL}?subject=Quero o Dívida Zero Nível 2")
+
+
+def _jsonld(site):
+    c = CONFIG
+    org = {"@type": "Organization", "@id": f"{site}/#organizacao", "name": "DiasInvestindo", "url": f"{site}/",
+           "email": DZ.EMAIL, "sameAs": ["https://www.instagram.com/diasinvestindo/"]}
+    prod = {"@type": "Product", "@id": f"{site}{URL}#produto", "name": "Dívida Zero · Nível 2 — Guia Completo",
+            "description": DESCRICAO, "brand": {"@id": f"{site}/#organizacao"}, "url": f"{site}{URL}",
+            "offers": {"@type": "Offer", "price": f'{c["preco_numero"]:.2f}', "priceCurrency": "BRL",
+                       "url": f"{site}{URL}#oferta", "availability": "https://schema.org/InStock"}}
+    faqpage = {"@type": "FAQPage", "@id": f"{site}{URL}#faq", "mainEntity": [
+        {"@type": "Question", "name": p, "acceptedAnswer": {"@type": "Answer", "text": r}} for p, r in faq()]}
+    trilha = {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Início", "item": f"{site}/"},
+        {"@type": "ListItem", "position": 2, "name": "Dívida Zero", "item": f"{site}/dividazero/"},
+        {"@type": "ListItem", "position": 3, "name": "Nível 2", "item": f"{site}{URL}"}]}
+    dados = {"@context": "https://schema.org", "@graph": [org, prod, faqpage, trilha]}
+    return '<script type="application/ld+json">' + json.dumps(dados, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
+
+
+def _meta_pixel():
+    pid = DZ.CONFIG.get("meta_pixel", "").strip()
+    if not pid:
+        return ""
+    return ('<script>\n'
+            "!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};"
+            "if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;"
+            "s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');\n"
+            f"fbq('init','{esc(pid)}');fbq('track','PageView');\n"
+            'document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest(\'a[href^="https://pay.hotmart.com/"]\');'
+            f'if(a)fbq("track","InitiateCheckout",{{value:{CONFIG["preco_numero"]},currency:"BRL"}});}});\n'
+            "</script>\n")
+
+
+def pagina_nivel2(pagina, site, dados, arquivo_modelo):
+    c = CONFIG
+    corpo = open(arquivo_modelo, encoding="utf-8").read()
+    trocas = {"faq": DZ_faq_html(), "preco": esc(c["preco"]), "preco_obs": esc(c["preco_obs"]),
+              "garantia": esc(c["garantia"]), "cta": _cta_href()}
+    corpo = re.sub(r"\{\{(\w+)\}\}", lambda m: trocas[m.group(1)], corpo)
+    extra = ('<link rel="stylesheet" href="/assets/dividazero.css">\n<meta name="theme-color" content="#123A63">\n'
+             + _jsonld(site) + DZ._SRC_JS + DZ._hotmart_launcher() + _meta_pixel())
+    aviso = "Ferramenta educativa. Não constitui aconselhamento financeiro ou jurídico individual."
+    args = dict(extra_head=extra, cheia=True, aviso=aviso)
+    rascunho = pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, **args)
+    return pagina(TITULO, DESCRICAO, f"{site}{URL}", corpo, dados, csp=DZ._csp(rascunho), **args)
+
+
+def DZ_faq_html():
+    return "\n".join(f'<details class="dz-faq"><summary><h3>{esc(p)}</h3></summary><p>{esc(r)}</p></details>' for p, r in faq())
