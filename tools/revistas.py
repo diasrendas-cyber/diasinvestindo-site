@@ -13,7 +13,7 @@ import os, re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ACESSO = "acesso-ea02f457"
-CHECKOUT = "https://pay.hotmart.com/M108815005A"
+CHECKOUT = "https://pay.hotmart.com/M108815005A?off=zwb5hns8"
 PRECO = "R$ 27"
 GA4 = "G-E6MXKJ1MRD"
 PIXEL = "2633042717161802"
