@@ -1,14 +1,248 @@
 {
-  "atualizado": "16/12/2026",
+  "atualizado": "17/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "162.466",
-    "ibovVar": "-0,66%",
-    "dolar": "R$ 5,77",
-    "dolarVar": "-0,03%",
-    "data": "15/12/2026"
+    "ibov": "163.610",
+    "ibovVar": "+0,70%",
+    "dolar": "R$ 5,777",
+    "dolarVar": "+0,09%",
+    "data": "16/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "16/12/2026",
+      "publicado": "17/12/2026",
+      "titulo": "Lei do IR de 5% sobre LCI, LCA, CRI e CRA é sancionada sem vetos e alcança também FIIs e Fiagros",
+      "resumo": "Cobrança vale para títulos emitidos a partir de 1º de janeiro de 2027; papéis emitidos e pagos até 31 de dezembro seguem isentos até o vencimento.",
+      "texto": [
+        "Foi publicada na quarta-feira, 16 de dezembro, a Lei 15.588, que cria o Imposto de Renda de 5% sobre os rendimentos de LCI, LCA, LIG, CRI e CRA, títulos até agora isentos para pessoas físicas. O texto foi sancionado na terça-feira, 15, sem vetos, pelo presidente em exercício, Geraldo Alckmin. A alíquota é a mesma para qualquer prazo, com retenção na fonte, e atinge os títulos emitidos a partir de 1º de janeiro de 2027. Os que forem emitidos e integralizados até 31 de dezembro de 2026 continuam isentos até o vencimento, mesmo se forem revendidos depois.",
+        "A novidade que entrou na reta final, por mudança do Senado, foi a inclusão dos fundos imobiliários e dos Fiagros. Nesse caso, quem paga os 5% é o próprio fundo, de forma definitiva, sobre o que receber dos novos papéis que comprar. O aluguel recebido pelos fundos fica fora da conta, e a distribuição mensal ao cotista pessoa física segue isenta, desde que cumpridos os requisitos já existentes. A mesma lei eleva de 20% para 25% a CSLL dos bancos e cria uma contribuição de 5% sobre a receita de grandes plataformas digitais, ambas a partir de abril.",
+        "As estimativas de arrecadação do pacote em 2027 vão de R$ 20 bilhões, segundo o relator no Senado, a R$ 22 bilhões, segundo o Planalto. Falta agora a regulamentação da Receita Federal, sem prazo definido. Entre as dúvidas em aberto está a renovação automática de LCI e LCA: a lei não diz se uma aplicação que vence e é reaplicada pelo banco conta como título novo. Debêntures incentivadas continuam isentas, e a expectativa do mercado é que bancos e empresas dividam parte do custo com o investidor por meio das taxas oferecidas."
+      ],
+      "analise": [
+        "A conta que interessa é a da taxa líquida. Uma LCI nova que pague 90% do CDI passará a render 85,5% do CDI depois dos 5% de imposto. Um CDB de 100% do CDI, com resgate entre 361 e 720 dias, paga 17,5% de IR e entrega 82,5%. Ou seja, a letra ainda pode ganhar, mas por uma margem menor, e a comparação terá de ser refeita em cada oferta. Para quem tem fundos imobiliários de papel, o efeito é indireto e lento: um CRI novo de 14% ao ano renderá 13,3% para o fundo, e isso aparece aos poucos nos rendimentos mensais, à medida que os títulos antigos vencem. Fundos de imóveis, que vivem de aluguel, sentem pouco.",
+        "O cuidado imediato é prático: se você tem LCI ou LCA que vence nas próximas semanas, pergunte ao banco se existe renovação automática e em que data o novo título será emitido, porque é a data de emissão que define o imposto. Isso não é motivo para correr e prender em dezembro um dinheiro de que você pode precisar em janeiro: letras têm carência, e a reserva de emergência pede liquidez antes de isenção. O artigo do site sobre reserva de emergência compara as opções com resgate rápido, e a Calculadora do Milhão mostra quanto uma pequena diferença na taxa líquida pesa em prazos longos."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "tesouro",
+        "titulo": "LCI de 90% do CDI: quanto sobra",
+        "a": {
+          "rotulo": "Emitida até 31/12",
+          "valor": "90%",
+          "nota": "isenta"
+        },
+        "b": {
+          "rotulo": "Emitida em 2027",
+          "valor": "85,5%",
+          "nota": "com IR de 5%"
+        },
+        "nota": "Em % do CDI, rendimento líquido"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+        },
+        {
+          "nome": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk/"
+        },
+        {
+          "nome": "InfoMoney (Reuters)",
+          "url": "https://www.infomoney.com.br/politica/lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-17-1.png",
+        "alt": "Linha do tempo com dois títulos: o emitido até 31/12/2026 segue isento de imposto até o vencimento, e o emitido a partir de 01/01/2027 paga 5% de IR sobre o rendimento. A data de emissão define quem paga."
+      },
+      "slug": "2026-12-16-lei-do-ir-de-5-sobre-lci-lca-cri-e-cra-e-sancionada-sem-vetos-e"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "16/12/2026",
+      "publicado": "17/12/2026",
+      "titulo": "Ibovespa sobe 0,70%, a 163.610 pontos, e interrompe quatro quedas seguidas; dólar fecha a R$ 5,777",
+      "resumo": "Bancos e a melhora das bolsas americanas sustentaram a segunda alta em 12 pregões de dezembro, mas o índice ainda perde 8,26% no mês.",
+      "texto": [
+        "O Ibovespa fechou a quarta-feira, 16 de dezembro, em alta de 0,70%, aos 163.610 pontos, e interrompeu uma sequência de quatro quedas. Foi apenas o segundo avanço em 12 pregões de dezembro. No mês, o índice ainda acumula perda de 8,26%, e no ano a alta é de 1,54%. O dólar comercial ficou perto da estabilidade, com variação de +0,09%, cotado a R$ 5,777, depois de passar de R$ 5,80 na máxima do dia.",
+        "Os bancos puxaram a recuperação, com destaque para o Bradesco, cujas ações preferenciais subiram 2,37%. Na direção oposta, a Vale recuou 1,1%. O petróleo Brent avançou 3,62%, para US$ 86,18 o barril, com a queda dos estoques americanos e as tensões no Oriente Médio. Em Nova York, o S&P 500 ganhou cerca de 1,2% e o Dow Jones, 0,43%, com as ações de tecnologia à frente. Os juros dos títulos do Tesouro americano também subiram, o que limitou uma queda do dólar por aqui.",
+        "A agenda desta quinta-feira, 17, é carregada. O Banco Central publica o Relatório de Política Monetária do quarto trimestre, e o presidente da instituição, Gabriel Galípolo, e o diretor Paulo Picchetti dão entrevista às 11h. O Banco da Inglaterra e o Banco Central Europeu anunciam suas decisões de juros, e o Congresso tem sessão marcada para votar o Orçamento de 2027. Com a aproximação do Natal, o volume de negócios tende a cair, o que pode ampliar as oscilações."
+      ],
+      "analise": [
+        "Um dia de alta depois de quatro quedas dá alívio, mas a proporção ajuda a manter os pés no chão: o índice perdeu 15.882 pontos entre 30 de novembro e 15 de dezembro e recuperou 1.144 na quarta, cerca de 7% do que havia caído. Isso não diz que a queda vai continuar nem que acabou; diz apenas que um pregão é amostra pequena para concluir qualquer coisa. Quem investe todo mês não precisa acertar o dia da virada, porque compra em preços diferentes ao longo do tempo. Quem está pensando em entrar ou sair por causa de uma única manchete costuma decidir com emoção, e não com plano.",
+        "Há um cuidado prático para as próximas duas semanas: com menos negócios entre o Natal e o Ano-Novo, a diferença entre o preço de compra e o de venda pode aumentar, sobretudo em ações e fundos menos negociados. Se você já tem uma operação planejada, uma ordem com preço limite evita surpresa; se não tem, não há obrigação de fazer nada. No câmbio, o dólar perto de R$ 5,78 encarece viagens e compras lá fora, e dividir a compra em partes reduz o risco de pegar o pior dia. O Conversor de Moedas do site mostra o custo em reais pela cotação oficial."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "bolsa",
+        "rotulo": "Ibovespa",
+        "valor": "163.610",
+        "variacao": "+0,70%",
+        "secundarios": [
+          {
+            "rotulo": "Dólar",
+            "valor": "R$ 5,777",
+            "variacao": "+0,09%"
+          },
+          {
+            "rotulo": "Brent",
+            "valor": "US$ 86,18",
+            "variacao": "+3,62%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Bem Paraná (Folhapress)",
+          "url": "https://www.bemparana.com.br/noticias/economia/dolar-fecha-a-r-577-bolsa-sobe-apos-quatro-pregoes-de-queda/"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/noticias/ibovespa-volta-aos-163-mil-pontos-apos-quatro-quedas-seguidas-e-dolar-fecha-a-r-577/"
+        },
+        {
+          "nome": "Floresta Notícias (Estadão Conteúdo)",
+          "url": "https://www.florestanoticias.com/2026/12/16/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-16-12-2026"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/relatorio-politica-monetaria-orcamento-2027-bce-boj-agenda-17122026/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-17-2.png",
+        "alt": "Linha do Ibovespa de 30/11 a 16/12/2026: queda de 178.348 para 162.466 pontos até 15/12 e alta para 163.610 em 16/12. O avanço recuperou 1.144 pontos, cerca de 7% da perda de 15.882 pontos no mês."
+      },
+      "slug": "2026-12-16-ibovespa-sobe-0-70-a-163-610-pontos-e-interrompe-quatro-quedas"
+    },
+    {
+      "editoria": "Economia",
+      "data": "17/12/2026",
+      "publicado": "17/12/2026",
+      "titulo": "Congresso marca para hoje a votação do Orçamento de 2027, de R$ 7,45 trilhões, após adiamento",
+      "resumo": "Comissão analisa o relatório final às 10h e a sessão conjunta está convocada para as 12h, com a lei de diretrizes e 36 vetos na mesma pauta.",
+      "texto": [
+        "O Congresso Nacional convocou para esta quinta-feira, 17 de dezembro, a votação do Orçamento de 2027, que soma R$ 7,45 trilhões na proposta original do governo. A Comissão Mista de Orçamento marcou para as 10h a análise do relatório final do senador Eduardo Braga, e a sessão conjunta de deputados e senadores está prevista para as 12h. Na mesma pauta estão a Lei de Diretrizes Orçamentárias e 36 vetos presidenciais. A sessão, que seria na terça-feira, 15, foi adiada, e o recesso parlamentar começa no dia 23.",
+        "Pouco mais da metade do total, R$ 3,82 trilhões, é de despesas financeiras, ligadas principalmente à dívida pública. As despesas primárias, que pagam aposentadorias, salários, saúde, educação e programas sociais, somam R$ 3,42 trilhões, e o investimento das estatais, R$ 209,7 bilhões. A proposta prevê R$ 272,2 bilhões para a saúde. Com o pacote fiscal aprovado neste mês, a comissão elevou a previsão de receita em R$ 52,2 bilhões, dos quais R$ 31,5 bilhões ficam com a União depois dos repasses a estados e municípios.",
+        "A meta fiscal de 2027 é um superávit primário de R$ 73,2 bilhões, equivalente a 0,5% do PIB, com tolerância que permite um resultado mínimo de R$ 36,6 bilhões. A previsão de crescimento da economia usada nas contas caiu de 2,5% para 1,8%. O relatório final também precisa incorporar o salário mínimo de R$ 1.743 já confirmado pelo governo, já que a proposta enviada em agosto trazia R$ 1.741. Se forem aprovados, os dois textos seguem para a sanção presidencial; um novo adiamento ainda é possível."
+      ],
+      "analise": [
+        "O Orçamento parece distante, mas chega ao seu bolso por dois caminhos. O direto são os pagamentos que dependem dele: aposentadorias do INSS, BPC, Bolsa Família, Farmácia Popular e o salário mínimo. O indireto, e talvez o mais importante para quem investe ou deve, são os juros. Quando o mercado acredita que a meta será cumprida, tende a cobrar menos para emprestar ao governo, e isso se espalha para o financiamento da casa, o crédito pessoal e as taxas do Tesouro Direto. Quando duvida, acontece o contrário. Por isso o número a observar hoje não é o total de trilhões, e sim se a meta de R$ 73,2 bilhões sai da votação com receitas consideradas realistas.",
+        "Para o seu planejamento, vale usar a mesma lógica do governo, com mais prudência: projetar 2027 com a renda que já é certa, e não com a que talvez venha. Monte uma previsão mês a mês, separe despesas obrigatórias de escolhas e deixe uma margem para imprevistos antes de assumir novas parcelas. O artigo do site sobre descobrir para onde vai o seu dinheiro traz uma planilha que serve de ponto de partida. Quem tem títulos prefixados ou Tesouro IPCA+ deve lembrar que notícias fiscais fazem o preço desses papéis oscilar antes do vencimento, o que só vira perda para quem precisa vender no meio do caminho."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "fiscal",
+        "titulo": "Orçamento de 2027: R$ 7,45 trilhões",
+        "subtitulo": "Proposta original, em R$ trilhões",
+        "prefixo": "R$ ",
+        "sufixo": " tri",
+        "decimais": 2,
+        "barras": [
+          {
+            "rotulo": "Financeiras",
+            "valor": 3.82,
+            "destaque": true
+          },
+          {
+            "rotulo": "Primárias",
+            "valor": 3.42
+          },
+          {
+            "rotulo": "Estatais",
+            "valor": 0.21
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-semana-orcamento-de-2027-com-medidas-de-ajuste-fiscal/"
+        },
+        {
+          "nome": "Times Brasil (Estadão Conteúdo)",
+          "url": "https://timesbrasil.com.br/brasil/cmo-agenda-votacao-do-orcamento-para-quinta-feira-e-cancela-reunioes-desta-terca-e-quarta/"
+        },
+        {
+          "nome": "TMC",
+          "url": "https://tmc.com.br/politica/congresso-vota-orcamento-ldo-2027-ajuste-fiscal/"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta"
+        },
+        {
+          "nome": "Monitor Mercantil",
+          "url": "https://monitormercantil.com.br/comissao-mista-de-orcamento-aprova-ldo-de-2027/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-17-3.png",
+        "alt": "Grade de 100 quadrados que representa os R$ 7,45 trilhões da proposta de Orçamento de 2027: 51 são despesas financeiras (R$ 3,82 trilhões), 46 são despesas primárias (R$ 3,42 trilhões) e 3 são investimento das estatais (R$ 209,7 bilhões)."
+      },
+      "slug": "2026-12-17-congresso-marca-para-hoje-a-votacao-do-orcamento-de-2027-de-r-7-45"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "15/12/2026",
+      "publicado": "17/12/2026",
+      "titulo": "IA já eleva a produtividade nos EUA, mas ainda não chegou aos salários, aponta estudo da Anthropic",
+      "resumo": "Setores mais expostos à IA produzem mais de 20% a mais por hora do que antes do ChatGPT; nos menos expostos, o ganho foi de 3%.",
+      "texto": [
+        "A Anthropic, empresa que desenvolve o Claude, publicou em 15 de dezembro uma nova edição do seu índice econômico sobre inteligência artificial. Segundo o relatório, os trabalhadores dos setores americanos mais expostos à tecnologia produzem hoje mais de 20% a mais por hora do que antes do lançamento do ChatGPT, em novembro de 2022. Nos setores menos expostos, o avanço foi de 3%. Pela estimativa que os autores chamam de cautelosa, a IA soma de 0,3 a 1 ponto percentual por ano ao crescimento da produtividade do país desde 2025.",
+        "O ganho, porém, ainda não aparece no bolso nem no desemprego. O estudo afirma que a IA não afetou de forma visível os salários ou a desocupação, e que o crescimento da remuneração perdeu força desde 2025 tanto para os grupos mais expostos quanto para os demais. Na pesquisa com usuários do Claude, a parcela de tarefas que eles dizem que a IA faria inteiramente sozinha passou de 36% em abril para 44% em outubro. Os mesmos entrevistados esperam 51% em abril de 2027.",
+        "Os próprios autores pedem cautela. A empresa tem interesse comercial no tema, a pesquisa ouviu cerca de 650 pessoas empregadas que usam o Claude em planos pessoais, sem ponderação para representar o mercado de trabalho, e fatores como juros, comércio e trabalho remoto também mexem com a produtividade. Entre os sinais a acompanhar estão as contratações e a formação de profissionais: a matrícula em cursos de computação de quatro anos nos Estados Unidos caiu quase 20% em relação ao pico de 2024."
+      ],
+      "analise": [
+        "Produzir mais não significa, por si só, ganhar mais. Se os ganhos da IA estão aparecendo primeiro na produção das empresas, quem vive de salário não deve contar com um aumento automático no orçamento de 2027. O dado dos 44% também pede leitura cuidadosa: é a opinião de pessoas que já usam a ferramenta, um grupo que não representa todos os trabalhadores, e não uma medida de empregos que vão desaparecer. O recado útil é outro: parte das tarefas muda depressa, e vale listar quais das suas são repetitivas e quais dependem de julgamento, relacionamento ou responsabilidade.",
+        "Na prática, a melhor proteção combina carreira e finanças. Do lado da carreira, separar uma quantia pequena e fixa para aprender, e registrar o tempo economizado, dá argumento concreto em uma conversa sobre salário ou preço do serviço. Do lado do dinheiro, uma reserva de emergência compatível com a estabilidade da sua renda compra tempo para se adaptar se a função mudar; o artigo do site sobre a reserva ajuda a definir onde deixá-la. Para quem investe, produtividade maior em um setor não garante lucro para todas as empresas dele nem justifica qualquer preço de ação, e a diversificação segue sendo a resposta para essa incerteza."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "ia",
+        "titulo": "Tarefas que a IA faria sozinha",
+        "pontos": [
+          [
+            "Abr/26",
+            36
+          ],
+          [
+            "Out/26",
+            44
+          ]
+        ],
+        "rotular": true,
+        "sufixo": "%",
+        "decimais": 0,
+        "destaque": "Opinião de usuários do Claude"
+      },
+      "fontes": [
+        {
+          "nome": "Anthropic",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/anthropic-survey-workers-say-ai-could-do-44-of-their-tasks-up-from-36/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-17-4.png",
+        "alt": "Linha com a parcela de tarefas que usuários do Claude dizem que a IA faria inteiramente sozinha: 36% em abril de 2026, 44% em outubro de 2026 e 51% esperados para abril de 2027, em linha tracejada."
+      },
+      "slug": "2026-12-15-ia-ja-eleva-a-produtividade-nos-eua-mas-ainda-nao-chegou-aos-salarios"
+    },
     {
       "editoria": "Economia",
       "data": "15/12/2026",
