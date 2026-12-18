@@ -123,7 +123,7 @@ def _meta_pixel():
             "s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');\n"
             f"fbq('init','{esc(pid)}');fbq('track','PageView');\n"
             'document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest(\'a[href^="https://pay.hotmart.com/"]\');'
-            f'if(a)fbq("track","InitiateCheckout",{{value:{CONFIG["preco_numero"]},currency:"BRL"}});}});\n'
+            f'if(a){{fbq("track","InitiateCheckout",{{value:{CONFIG["preco_numero"]},currency:"BRL"}});if(window.gtag)gtag("event","begin_checkout",{{value:{CONFIG["preco_numero"]},currency:"BRL"}})}}}});\n'
             "</script>\n")
 
 
