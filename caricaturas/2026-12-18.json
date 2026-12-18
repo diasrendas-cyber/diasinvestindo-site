@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-18",
+  "itens": [
+    {
+      "slug": "2026-12-17-bc-corta-pela-metade-a-previsao-do-pib-de-2027-para-0-7-e-ve-inflacao",
+      "n": 1,
+      "modo": "misto",
+      "pessoa": "Gabriel Galípolo",
+      "cor_fundo": "#1F5FA8",
+      "prompt": "Stylized editorial caricature of Gabriel Galípolo, president of the Central Bank of Brazil, a man in his early forties with short dark brown hair, trimmed dark beard with a few grey hairs and a calm, attentive and serious expression, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid deep blue background (#1F5FA8), one single flat background color. Wearing a dark navy suit, white shirt and plain tie, holding a blank closed report folder with one hand and a large percent-free blank thermometer with the other. Left side: a tall modernist central bank tower in stark white and black. Right side: minimalist white and yellow vector icons representing slower economic growth and rising consumer prices, such as a shopping basket, a small factory, a coin and an hourglass. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-18-1.png",
+      "alt": "Caricatura de Gabriel Galípolo com uma pasta, ao lado de gráfico com as projeções do BC para 2027: inflação de 3,9% para 5,1%, acima do teto de 4,5%, e PIB de 1,4% para 0,7% (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "BC corta de 1,4% para 0,7% a previsão do PIB de 2027 e vê inflação de 5,1%. https://diasinvestindo.com.br/noticias/2026-12-17-bc-corta-pela-metade-a-previsao-do-pib-de-2027-para-0-7-e-ve-inflacao/",
+      "resultado": "falhou: ElevenLabs sem vaga para gerações gratuitas no momento; a imagem não começou e nada foi cobrado"
+    }
+  ]
+}
