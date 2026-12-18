@@ -517,7 +517,7 @@ const MSGS=[
 ];
 
 /* ---------- estado ---------- */
-const S={k:0,cm:{renda:11100,desp:10870,parc:1190},c:{renda:11100,gastos:9170,essob:7170,reserva:200,parc:1190,cara:true},qz:{need:true,cash:false,alt:false,big:true},bud:1730,strat:"av",
+const S={k:0,cm:{renda:11100,desp:10870,parc:1190},c:{renda:11100,gastos:9170,essob:7170,reserva:200,parc:1010,cara:true},qz:{need:true,cash:false,alt:false,big:true},bud:1730,strat:"av",
  cmp:{ae:300,ap:250,an:12,be:0,bp:165,bn:24},
  ct:{nome:"",credor:"",tipo:"cartão de crédito",contrato:"",motivo:"redução de renda",vista:"1550",nparc:"6",vparc:"390"},
  rs:{ess:7170,mult:1,tem:200,ap:200}};
@@ -597,7 +597,7 @@ const P={
  <div class="two"><div><b>Três perguntas antes de cortar</b>Alguém da casa fica sem o básico? Existe versão mais barata que resolve o mesmo problema? Eu usei isso nos últimos 30 dias?</div><div><b>Anote tudo por 30 dias</b>Procure padrões (dias em que gasta mais), vazamentos (gastos pequenos e frequentes) e desvios (categorias sempre acima do previsto).</div></div>
  ${fo(5,"Capítulo 2")}`},
 6:()=>`<p class="kick">Capítulo 2 · Descubra seu perfil</p><h2 class="hd">Em qual dos 5 perfis você está?</h2>
- <p class="lede" style="font-size:2.5cqi">Já vem com os números da família do exemplo, com as metas de corte do capítulo 3. Troque pelos seus.</p>
+ <p class="lede" style="font-size:2.5cqi">Já vem com a família do exemplo e os cortes do capítulo 3. A conta de água atrasada é paga de uma vez, fora das parcelas. Troque pelos seus.</p>
  <div class="g2">${inp("c.renda",S.c.renda,"Renda líquida")}${inp("c.gastos",S.c.gastos,"Despesas da casa, com as metas")}${inp("c.essob",S.c.essob,"Essencial + obrigações")}${inp("c.reserva",S.c.reserva,"Para a reserva no mês")}${inp("c.parc",S.c.parc,"Soma das parcelas mínimas")}
  <label class="ck"><input type="checkbox" data-k="c.cara"${S.c.cara?" checked":""}>Tenho dívida com juros a partir de 5% ao mês</label></div>
  <div class="outs" data-out="calc"></div>
