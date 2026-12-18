@@ -171,6 +171,12 @@ b,strong{font-weight:650}
 .tb td small{display:block;font-weight:400;font-size:1.75cqi;color:rgba(30,38,56,.6)}
 .tb tr.red td{color:var(--red)}
 .tb tfoot td{font-weight:700;border:0}
+.tbi td{padding-top:.7cqi;padding-bottom:.7cqi}.tbi td:not(:first-child){width:17%}
+.tbi input{width:100%;border:0;border-bottom:.2cqi solid var(--ink);background:rgba(255,255,255,.55);font:inherit;font-weight:600;text-align:right;padding:.4cqi .6cqi;border-radius:.4cqi .4cqi 0 0;color:inherit}
+.tbi input:focus{outline:none;background:#fff;border-color:var(--or)}
+.lvi{width:16cqi;border:0;border-bottom:.3cqi solid var(--ink);background:rgba(255,255,255,.55);font:inherit;font-size:2.8cqi;font-weight:600;text-align:right;padding:.6cqi 1cqi;border-radius:.6cqi .6cqi 0 0;font-variant-numeric:tabular-nums}
+.lvi:focus{outline:none;background:#fff;border-color:var(--or)}
+.ren{margin-bottom:1.2cqi;align-items:end}.exb{justify-self:start;align-self:end;margin-bottom:.4cqi}
 .src{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1.4cqi 3cqi;font-size:1.95cqi}
 .src li{padding-top:1cqi;border-top:.2cqi solid var(--hair)}
 .src b{display:block;font-size:2.2cqi}
@@ -309,7 +315,7 @@ const TODO=["Cortar os gastos opcionais e renegociar celular, internet e seguros
 const TOC=[[3,"Passo 1: o que entra e o que sai"],[4,"A família em números"],[5,"Passo 2: liste suas dívidas"],[6,"Passo 3: descubra seu perfil"],[7,"Passo 4: o que pagar primeiro"],[8,"Como negociar com segurança"],[9,"Passo 5: o plano do mês"],[10,"Quem pode ajudar de graça"]];
 
 /* ---------- estado ---------- */
-const S={k:0,cut:{ess:true,obr:true,aju:true,opc:true},c:{renda:11100,gastos:9170,essob:7170,reserva:200,parc:1010,cara:true},chk:{saldo:3500,juros:14,parcela:350},sl:1730,cmp:{ae:0,ap:420,an:12,be:300,bp:290,bn:18},msg:{mes:"700",vista:"3500"},done:{0:true}};
+const S={k:0,mes:{renda:11100,ess:6520,obr:650,aju:1440,opc:560},d:DEB.map(x=>({s:x.s,j:x.j,p:x.p})),cut:{ess:true,obr:true,aju:true,opc:true},c:{renda:11100,gastos:9170,essob:7170,reserva:200,parc:1010,cara:true},chk:{saldo:3500,juros:14,parcela:350},sl:1730,cmp:{ae:0,ap:420,an:12,be:300,bp:290,bn:18},msg:{mes:"700",vista:"3500"},done:{0:true}};
 
 const perfil=c=>{const disp=c.renda-c.gastos-c.reserva,folga=disp-c.parc,dep=c.renda-c.essob;
   let p=1;if(dep-c.parc<600)p=5;else if(disp<c.parc)p=4;else if(c.parc>.3*c.renda||folga<.1*c.renda)p=3;else if(c.cara)p=2;
@@ -339,29 +345,29 @@ const P={
  <div class="cols note"><p>Carta ao leitor. Em 15 minutos, com este guia e a Planilha Essencial, você vai saber quanto sobra no mês, qual é a sua situação e o que pagar primeiro. Todo mundo começa aqui.</p>
  <p>Duas regras valem do começo ao fim: primeiro a segurança, depois a velocidade; e cada situação pede uma resposta. Casa, comida, saúde e transporte para o trabalho vêm antes de qualquer parcela.</p></div>
  ${fo(2,"Sumário")}`,
-3:()=>{const tot=LV.reduce((a,l)=>a+(S.cut[l.k]?l.m:l.a),0),cut=LV.reduce((a,l)=>a+l.a,0)-tot;
+3:()=>{const metas=LV.every(l=>S.mes[l.k]===l.m);
  return `<p class="kick">Passo 1 · Na planilha: aba Meu mês</p><h2 class="hd">O que entra e o que sai</h2>
- <p class="lede">Lance a renda líquida de cada pessoa e os gastos da casa pela média dos últimos 3 meses, sem as parcelas de dívidas. Depois, dê a cada gasto um nível e uma meta de corte, de baixo para cima.</p>
+ <p class="lede">Lance a renda líquida da casa e os gastos do mês, sem as parcelas de dívidas. Já vem com a família do exemplo: troque pelos seus.</p>
+ <div class="g2 ren">${inp("mes.renda",S.mes.renda,"Renda líquida do mês (R$)")}<button type="button" class="tg exb" data-ex="${metas?"a":"m"}">${metas?"Exemplo sem as metas de corte":"Exemplo com as metas de corte"}</button></div>
  <ul class="lv">${LV.map(l=>`<li><span class="nm"><span class="sw" style="background:${l.c}"></span>${l.n}</span><span class="ds">${l.d}</span>
-  <span class="vals"><b>${brl(S.cut[l.k]?l.m:l.a)}</b>${l.m<l.a?`<s>${brl(l.a)}</s><button type="button" class="tg" data-cut="${l.k}" aria-pressed="${S.cut[l.k]}">${S.cut[l.k]?"Meta aplicada":"Aplicar meta"}</button>`:`<span class="sm">sem corte</span>`}</span></li>`).join("")}</ul>
- <div class="sum"><div><span>Gastos da casa</span><b>${brl(tot)}</b></div><div><span>Sobra antes das dívidas</span><b>${brl(RENDA-tot)}</b></div>
-  <div class="trk" aria-hidden="true"><i style="width:${(tot/RENDA*100).toFixed(1)}%"></i></div>
-  <p>${cut?`As metas cortam ${brl(cut)} por mês. Deixe um valor pequeno para lazer: plano sem nenhum prazer costuma ser abandonado.`:"Sem metas, a casa consome quase toda a renda de R$ 11.100. Toque em Aplicar meta."}</p></div>
- <p class="sm">Família fictícia do guia: casal com dois filhos, renda líquida de R$ 11.100.</p>${fo(3,"Passo 1")}`},
+  <span class="vals"><input type="text" inputmode="decimal" class="lvi" data-k="mes.${l.k}" value="${S.mes[l.k]}" autocomplete="off" aria-label="Gasto ${l.n} (R$)"></span></li>`).join("")}</ul>
+ <div class="sum"><div><span>Gastos da casa</span><b data-out="gtot"></b></div><div><span>Sobra antes das dívidas</span><b data-out="sobra"></b></div>
+  <div class="trk" aria-hidden="true"><i data-out="trk"></i></div>
+  <p data-out="mesmsg"></p></div>
+ ${fo(3,"Passo 1")}`},
 4:()=>`<div class="nbig"><span class="v">R$ 720</span><span class="u">de folga por mês depois das parcelas</span></div>
  <p class="nlede">A família do exemplo paga tudo em dia, mas a folga é menor que 10% da renda. Por isso está no perfil 3, Recuperação.</p>
  <dl class="stats">${[["R$ 11.100","renda líquida do casal"],["R$ 1.700","cortados nos gastos da casa"],["R$ 10.330","em cinco dívidas, do cartão à conta de água"],["14% ao mês","de juros no cartão, a dívida mais cara"],["R$ 1.010","em parcelas mínimas por mês"],["R$ 1.730","disponíveis para as dívidas"]].map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join("")}</dl>
  <div class="cols"><p>A família é fictícia e os mesmos números vêm preenchidos na planilha, para você ver como fica antes de colocar os seus.</p><p>Os gastos da casa somavam R$ 10.870. Com as metas, caíram para R$ 9.170. O maior corte veio do opcional: delivery, roupas e compras por impulso.</p><p>O perfil não é um rótulo: ele muda conforme você avança. Refaça o resultado todo mês e acompanhe a folga crescer.</p></div>
  ${fo(4,"A família em números")}`,
-5:()=>{const t=DEB.reduce((a,d)=>({s:a.s+d.s,p:a.p+(d.q?0:d.p)}),{s:0,p:0});
- return `<p class="kick">Passo 2 · Na planilha: aba Minhas dívidas</p><h2 class="hd">Liste suas dívidas</h2>
- <p class="lede">Uma linha por dívida, por menor que seja: credor, saldo, juros ao mês, parcela e o que acontece se atrasar.</p>
- <table class="tb"><thead><tr><th>Dívida</th><th>Saldo</th><th>Juros/mês</th><th>Parcela</th></tr></thead><tbody>
- ${DEB.map(d=>{const jm=d.s*d.j/100,red=!d.q&&d.p<=jm;return `<tr class="${red?"red":""}"><td>${d.n}<small>${red?"Parcela não cobre os juros: a dívida cresce":d.q?"Prioridade alta: pagar de uma vez":"Prioridade "+d.pr.toLowerCase()}</small></td><td>${brl(d.s)}</td><td>${pct(d.j)}<small>${brl(jm)}</small></td><td>${d.q?"À vista":brl(d.p)}</td></tr>`}).join("")}
- </tbody><tfoot><tr><td>Total<small>Parcelas mínimas das quatro em aberto</small></td><td>${brl(t.s)}</td><td></td><td>${brl(t.p)}</td></tr></tfoot></table>
+5:()=>`<p class="kick">Passo 2 · Na planilha: aba Minhas dívidas</p><h2 class="hd">Liste suas dívidas</h2>
+ <p class="lede">Uma linha por dívida, por menor que seja. Troque pelos seus números; deixe 0 no que você não tem.</p>
+ <table class="tb tbi"><thead><tr><th>Dívida</th><th>Saldo (R$)</th><th>Juros/mês (%)</th><th>Parcela (R$)</th></tr></thead><tbody>
+ ${DEB.map((d,i)=>`<tr data-row="${i}"><td>${d.n}<small data-out="st${i}"></small></td><td><input type="text" inputmode="decimal" data-k="d.${i}.s" value="${S.d[i].s}" aria-label="Saldo ${d.n}"></td><td><input type="text" inputmode="decimal" data-k="d.${i}.j" value="${String(S.d[i].j).replace(".",",")}" aria-label="Juros ao mês ${d.n}"><small data-out="jm${i}"></small></td><td><input type="text" inputmode="decimal" data-k="d.${i}.p" value="${S.d[i].p}" aria-label="Parcela ${d.n}"></td></tr>`).join("")}
+ </tbody><tfoot><tr><td>Total<small>Parcelas mínimas por mês</small></td><td data-out="tsal"></td><td></td><td data-out="tpar"></td></tr></tfoot></table>
  <ul class="src"><li><b>Registrato, do Banco Central</b>Gratuito. Entre com a conta gov.br e emita o Relatório de Empréstimos e Financiamentos (SCR). <a href="https://www.bcb.gov.br/cidadaniafinanceira/registrato" target="_blank" rel="noopener">Acessar</a></li><li><b>Serasa, SPC Brasil e Boa Vista</b>Consulte o CPF para ver o que está negativado.</li><li><b>Faturas e boletos</b>Extratos, carnês e faturas do cartão.</li><li><b>O que não é banco</b>Aluguel, condomínio, escola, impostos, dívidas com parentes.</li></ul>
  <div class="box"><h3>A parcela cobre os juros?</h3><div class="g3">${inp("chk.saldo",S.chk.saldo,"Saldo (R$)")}${inp("chk.juros",String(S.chk.juros).replace(".",","),"Juros ao mês (%)")}${inp("chk.parcela",S.chk.parcela,"Parcela (R$)")}</div><p class="res" data-out="chk"></p></div>
- ${fo(5,"Passo 2")}`},
+ ${fo(5,"Passo 2")}`,
 6:()=>`<p class="kick">Passo 3 · Na planilha: aba Meu resultado</p><h2 class="hd">Descubra seu perfil</h2>
  <p class="lede" style="font-size:2.6cqi">Já vem com os números da família do exemplo. Troque pelos seus.</p>
  <div class="g2">${inp("c.renda",S.c.renda,"Renda líquida")}${inp("c.gastos",S.c.gastos,"Gastos da casa, com as metas")}${inp("c.essob",S.c.essob,"Essencial + obrigações")}${inp("c.reserva",S.c.reserva,"Para a reserva no mês")}${inp("c.parc",S.c.parc,"Soma das parcelas mínimas")}
@@ -406,13 +412,23 @@ const P={
 
 /* ---------- saídas que mudam ao digitar ---------- */
 function outs(){
+ const tot=LV.reduce((a,l)=>a+S.mes[l.k],0),sob=S.mes.renda-tot;
+ set("gtot",brl(tot));set("sobra",brl(sob));document.querySelectorAll('[data-out="sobra"]').forEach(e=>e.style.color=sob<0?"#F2A08F":"");
+ document.querySelectorAll('[data-out="trk"]').forEach(e=>e.style.width=Math.min(100,S.mes.renda>0?tot/S.mes.renda*100:100).toFixed(1)+"%");
+ set("mesmsg",S.mes.renda<=0?"Informe a renda líquida do mês.":sob<0?`<span class="bad">Os gastos passam da renda em ${brl(-sob)}.</span> Corte de baixo para cima: o opcional primeiro, depois o ajustável.`:`Sobram ${brl(sob)} para as dívidas e a reserva. Deixe um valor pequeno para lazer: plano sem nenhum prazer costuma ser abandonado.`);
+ let ts=0,tp=0;
+ DEB.forEach((d,i)=>{const x=S.d[i],jm=x.s*x.j/100,red=x.s>0&&x.j>0&&!d.q&&x.p<=jm;if(!d.q)tp+=x.p;ts+=x.s;
+  set("st"+i,x.s<=0?"Sem dívida":red?`Parcela não cobre os juros: cresce ${brl(jm-x.p)} por mês`:d.q?"Prioridade alta: pagar de uma vez":"Prioridade "+d.pr.toLowerCase());
+  set("jm"+i,x.s>0&&x.j>0?brl(jm):"");
+  document.querySelectorAll(`[data-row="${i}"]`).forEach(e=>e.classList.toggle("red",red))});
+ set("tsal",brl(ts));set("tpar",brl(tp));
  const r=perfil(S.c);
  const jm=S.chk.saldo*S.chk.juros/100,ab=S.chk.parcela-jm;
  set("chk",S.chk.saldo<=0?"Informe o saldo da dívida.":!(S.chk.juros>0)?"Informe os juros ao mês.":ab<=0?`<span class="bad">Parcela não cobre os juros: a dívida cresce ${brl(-ab)} por mês.</span> Candidata à negociação.`:`<span class="ok">Cobre os juros de ${brl(jm)}.</span> Sobram ${brl(ab)} por mês para abater o saldo.`);
  set("calc",[["Disponível para as dívidas",r.disp],["Folga",r.folga],["Renda depois do essencial",r.dep]].map(x=>`<div><span>${x[0]}</span><b class="${x[1]<0?"bad":""}">${brl(x[1])}</b></div>`).join(""));
  set("pf",PERF.map((p,i)=>`<li class="${r.p===i+1?"on":""}"><span class="n">${i+1}</span><b>${p[0]}</b><span>${r.p===i+1?"Agora: "+p[2]:p[1]}</span></li>`).join(""));
  set("slv",brl(S.sl));
- let rem=S.sl;const q=[...DEB].sort((a,b)=>a.o-b.o).map(d=>{const ok=d.p<=rem;if(ok)rem-=d.p;return `<li><i>${d.o}</i><span>${d.n}</span><em>${brl(d.p)}</em><span class="tag ${ok?"ok":"bad"}">${ok?"Manter em dia":"Renegociar"}</span></li>`});
+ let rem=S.sl;const q=DEB.map((d,i)=>({...d,p:S.d[i].p,s:S.d[i].s})).filter(d=>d.s>0).sort((a,b)=>a.o-b.o).map(d=>{const ok=d.p<=rem;if(ok)rem-=d.p;return `<li><i>${d.o}</i><span>${d.n}</span><em>${brl(d.p)}</em><span class="tag ${ok?"ok":"bad"}">${ok?"Manter em dia":"Renegociar"}</span></li>`});
  set("q",q.join(""));
  const c=S.cmp,ta=c.ae+c.ap*c.an,tb=c.be+c.bp*c.bn;
  set("ta",`<b>${brl(ta)}</b>`);set("tb",`<b>${brl(tb)}</b>`);
@@ -441,7 +457,7 @@ function build(){
 function paint(n){const h=`<article class="pg p${n}" aria-label="Página ${n}">${P[n]()}</article>`;
  [face[n],slot[n]].forEach(el=>{const a=document.activeElement,keep=a&&el.contains(a)&&a.matches("[data-cut],[data-todo]")?(a.dataset.cut?`[data-cut="${a.dataset.cut}"]`:`[data-todo="${a.dataset.todo}"]`):null;
   el.innerHTML=h;if(keep)el.querySelector(keep)?.focus({preventScroll:true})});
- if(n===5||n===6||n===7||n===8)outs();}
+ if(n===3||n===5||n===6||n===7||n===8)outs();}
 
 /* ---------- folhear ---------- */
 const wide=()=>matchMedia("(min-width:900px) and (min-height:560px)").matches;
@@ -471,7 +487,7 @@ addEventListener("resize",()=>layout(false));
 /* ---------- interações ---------- */
 document.addEventListener("click",e=>{
  const g=e.target.closest("[data-go]");if(g){goTo(+g.dataset.go);return}
- const c=e.target.closest("[data-cut]");if(c){S.cut[c.dataset.cut]=!S.cut[c.dataset.cut];paint(3);snap();return}
+ const ex=e.target.closest("[data-ex]");if(ex){LV.forEach(l=>S.mes[l.k]=ex.dataset.ex==="m"?l.m:l.a);S.mes.renda=11100;paint(3);sync(true);snap();return}
  const t=e.target.closest("[data-todo]");if(t){S.done[t.dataset.todo]=!S.done[t.dataset.todo];paint(9);snap();return}
  const cp=e.target.closest("[data-copy]");if(cp){const txt=msgText(false);
   const done=ok=>{document.querySelectorAll("[data-copy]").forEach(b=>b.textContent=ok?"Copiada":"Selecione o texto e copie");setTimeout(()=>document.querySelectorAll("[data-copy]").forEach(b=>b.textContent="Copiar mensagem"),1800)};
@@ -481,14 +497,19 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;
  const v=e.target.type==="checkbox"?e.target.checked:e.target.type==="range"?+e.target.value:k.startsWith("msg.")?e.target.value:num(e.target.value);
- const [a,b]=k.split(".");if(b)S[a][b]=v;else S[a]=v;
+ const [a,b,c2]=k.split(".");if(c2)S[a][+b][c2]=v;else if(b)S[a][b]=v;else S[a]=v;
+ if(a==="mes"||a==="d")sync(false);
  document.querySelectorAll(`[data-k="${k}"]`).forEach(x=>{if(x!==e.target){if(x.type==="checkbox")x.checked=v;else x.value=e.target.value}});
  outs();snap();});
 
+/* páginas 3 e 5 alimentam a calculadora de perfil (página 6) */
+function sync(all){const m=S.mes;S.c.renda=m.renda;S.c.gastos=m.ess+m.obr+m.aju+m.opc;S.c.essob=m.ess+m.obr;
+ S.c.parc=DEB.reduce((a,d,i)=>a+(d.q?0:S.d[i].p),0);S.c.cara=DEB.some((d,i)=>S.d[i].s>0&&S.d[i].j>=5);
+ const keep=document.activeElement;paint(6);if(all)paint(5);keep?.focus?.({preventScroll:true});outs()}
 /* ---------- guardar o estado entre versões ---------- */
 const snap=()=>{};
-window.claude?.hot?.snapshot?.(()=>({cut:S.cut,c:S.c,chk:S.chk,sl:S.sl,cmp:S.cmp,msg:S.msg,done:S.done}));
-const start=d=>{if(d&&d.c){for(const x of["cut","c","chk","cmp","msg","done"])if(d[x])Object.assign(S[x],d[x]);if(typeof d.sl==="number")S.sl=d.sl}build()};
+window.claude?.hot?.snapshot?.(()=>({mes:S.mes,d:S.d,cut:S.cut,c:S.c,chk:S.chk,sl:S.sl,cmp:S.cmp,msg:S.msg,done:S.done}));
+const start=d=>{if(d&&d.c){for(const x of["mes","cut","c","chk","cmp","msg","done"])if(d[x])Object.assign(S[x],d[x]);if(typeof d.sl==="number")S.sl=d.sl;if(Array.isArray(d.d))S.d=d.d}build()};
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
 </script>
