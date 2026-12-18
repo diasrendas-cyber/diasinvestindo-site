@@ -407,7 +407,7 @@ const P={
 function outs(){
  const r=perfil(S.c);
  const jm=S.chk.saldo*S.chk.juros/100,ab=S.chk.parcela-jm;
- set("chk",S.chk.saldo<=0?"Informe o saldo da dívida.":ab<=0?`<span class="bad">Parcela não cobre os juros: a dívida cresce ${brl(-ab)} por mês.</span> Candidata à negociação.`:`<span class="ok">Cobre os juros de ${brl(jm)}.</span> Sobram ${brl(ab)} por mês para abater o saldo.`);
+ set("chk",S.chk.saldo<=0?"Informe o saldo da dívida.":!(S.chk.juros>0)?"Informe os juros ao mês.":ab<=0?`<span class="bad">Parcela não cobre os juros: a dívida cresce ${brl(-ab)} por mês.</span> Candidata à negociação.`:`<span class="ok">Cobre os juros de ${brl(jm)}.</span> Sobram ${brl(ab)} por mês para abater o saldo.`);
  set("calc",[["Disponível para as dívidas",r.disp],["Folga",r.folga],["Renda depois do essencial",r.dep]].map(x=>`<div><span>${x[0]}</span><b class="${x[1]<0?"bad":""}">${brl(x[1])}</b></div>`).join(""));
  set("pf",PERF.map((p,i)=>`<li class="${r.p===i+1?"on":""}"><span class="n">${i+1}</span><b>${p[0]}</b><span>${r.p===i+1?"Agora: "+p[2]:p[1]}</span></li>`).join(""));
  set("slv",brl(S.sl));
