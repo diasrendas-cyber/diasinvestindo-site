@@ -1,14 +1,221 @@
 {
-  "atualizado": "18/12/2026",
+  "atualizado": "19/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "165.026",
-    "ibovVar": "+0,87%",
-    "dolar": "R$ 5,677",
-    "dolarVar": "-1,72%",
-    "data": "17/12/2026"
+    "ibov": "165.061",
+    "ibovVar": "+0,02%",
+    "dolar": "R$ 5,659",
+    "dolarVar": "-0,31%",
+    "data": "18/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "18/12/2026",
+      "publicado": "19/12/2026",
+      "titulo": "STF mantém por 7 a 3 o início da reforma tributária em 1º de janeiro, com CBS de 10,4%",
+      "resumo": "Tribunal negou o pedido de entidades empresariais para adiar a cobrança; PIS e Cofins dão lugar ao novo tributo federal na virada do ano.",
+      "texto": [
+        "O Supremo Tribunal Federal decidiu, por 7 votos a 3, manter para 1º de janeiro de 2027 o início da cobrança dos tributos criados pela reforma. O julgamento no plenário virtual terminou na sexta-feira, 18 de dezembro, e confirmou a decisão que o relator, ministro Dias Toffoli, havia tomado no dia 16. Com isso, a Contribuição sobre Bens e Serviços (CBS) substitui o PIS e a Cofins já na virada do ano. Em 2027, a alíquota-padrão cobrada será de 10,4%.",
+        "O adiamento foi pedido por confederações da agricultura, do comércio, dos transportes e dos serviços. Elas argumentaram que o Senado só definiu a alíquota de referência, de 10,5%, em 9 de dezembro, e que a lei exigiria 90 dias de intervalo antes da cobrança. A maioria entendeu que bastava a regra ter sido fixada no ano anterior e que separar os prazos deixaria um descompasso com o fim do PIS e da Cofins. O ministro Luiz Fux abriu a divergência, para que a CBS começasse em março, e foi acompanhado por André Mendonça e Nunes Marques.",
+        "A diferença entre os 10,5% de referência e os 10,4% cobrados corresponde ao IBS, o imposto de estados e municípios, que terá alíquota de teste de 0,1% em 2027 e 2028. Depois disso, ele passa a ocupar aos poucos o lugar do ICMS e do ISS, até a conclusão da mudança, em 2033. O IPI fica zerado, com exceção de produtos ligados à Zona Franca de Manaus. O Supremo julgou apenas o pedido de urgência: o mérito das ações ainda será analisado, sem data marcada."
+      ],
+      "analise": [
+        "Para o consumidor, a mudança não significa que tudo sobe ou desce 10,4%. O novo tributo entra no lugar de outros que já estavam embutidos nos preços. Uma empresa que hoje paga 9,25% de PIS e Cofins e desconta créditos tende a sentir pouco; já prestadores de serviço que pagam 3,65% e têm poucas compras para abater podem tentar repassar a diferença. Em contrapartida, os itens da cesta básica nacional têm alíquota zero. Na prática, vale olhar com mais atenção os contratos de serviços do começo do ano, como cursos e consultorias, e pedir que qualquer reajuste atribuído à reforma venha explicado.",
+        "Quem tem empresa pequena ou trabalha por conta própria deve conversar já com o contador sobre emissão de notas, cadastro de produtos e preços, porque o calendário não mudou. Para as famílias, a melhor proteção é uma folga no orçamento do primeiro trimestre, quando também chegam IPVA, IPTU e material escolar. Guarde os preços que você paga hoje pelos gastos fixos e compare em fevereiro e março: é um termômetro mais útil do que a manchete. Também convém acompanhar o IPCA desses meses, que mostrará se houve repasse disseminado, e evitar antecipar compras grandes a prazo só por medo de aumento."
+      ],
+      "arte": {
+        "tipo": "rosca",
+        "tema": "fiscal",
+        "titulo": "Votos no STF sobre o início em janeiro",
+        "partes": [
+          {
+            "rotulo": "Manter 1º de janeiro",
+            "valor": 7
+          },
+          {
+            "rotulo": "Adiar a CBS para março",
+            "valor": 3
+          }
+        ],
+        "centro": "7 a 3"
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-19-1.png",
+        "alt": "Linha do tempo da reforma tributária: em 1º de janeiro de 2027 a CBS de 10,4% substitui PIS e Cofins; a partir de 2029 o IBS substitui ICMS e ISS aos poucos; em 2033 a troca termina"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+        },
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+        },
+        {
+          "nome": "Contábeis",
+          "url": "https://contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027"
+        },
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/economia/senado-aprovacao-cbs/"
+        }
+      ],
+      "slug": "2026-12-18-stf-mantem-por-7-a-3-o-inicio-da-reforma-tributaria-em-1o-de-janeiro"
+    },
+    {
+      "editoria": "Economia",
+      "data": "17/12/2026",
+      "publicado": "19/12/2026",
+      "titulo": "Minha Casa, Minha Vida: juro da classe média cai de 10% para 9%, e teto de imóvel vai a R$ 290 mil",
+      "resumo": "Conselho do FGTS também reduziu a taxa para parte da Faixa 3; as novas condições ainda não têm data para começar.",
+      "texto": [
+        "O Conselho Curador do FGTS aprovou na quinta-feira, 17 de dezembro, juros menores e limites maiores de preço no Minha Casa, Minha Vida. Na linha da classe média, a taxa cai de 10% para 9% ao ano para as rendas mais baixas do grupo, que começa acima de R$ 9,6 mil por mês. Famílias com renda entre R$ 11,8 mil e R$ 13 mil continuam pagando 10%. Na Faixa 3, quem ganha de R$ 5 mil a R$ 7,6 mil terá redução de 0,66 ponto: de 7,66% para 7% para cotistas do FGTS e de 8,16% para 7,5% para os demais.",
+        "O teto dos imóveis das Faixas 1 e 2, que atendem renda de até R$ 5 mil, subiu em média 7%. Nas grandes metrópoles com mais de 750 mil habitantes, passou de R$ 275 mil para R$ 290 mil; nas menores cidades da tabela oficial, de R$ 220 mil para R$ 235 mil. As construtoras queriam dobrar o limite da linha da classe média, hoje em R$ 600 mil, para R$ 1,2 milhão. O conselho preferiu manter esse teto e baratear o crédito, num momento em que a construção perdeu ritmo.",
+        "As novas condições ainda dependem de regulamentação do Ministério das Cidades, e a data de início não foi informada. Há também um ponto a esclarecer: o limite de renda para a taxa de 9% foi divulgado como R$ 11 mil em algumas comunicações e R$ 11,6 mil em outras. Uma simulação divulgada com a medida mostra o efeito esperado: uma família com renda de R$ 10 mil, que hoje consegue financiar R$ 291 mil, passaria a R$ 319 mil."
+      ],
+      "analise": [
+        "Um ponto percentual parece pouco, mas pesa num contrato longo. Sobre um saldo devedor de R$ 300 mil, cada ponto equivale a cerca de R$ 3 mil de juros em um ano, ou R$ 250 por mês no começo do financiamento. O detalhe é como usar essa folga. A simulação oficial mostra que a mesma renda passa a financiar R$ 28 mil a mais, e a tentação é comprar um imóvel mais caro com a mesma parcela. Quem mantém o valor planejado e fica com a prestação menor ganha espaço para a reserva de emergência e para os custos que vêm junto, como cartório, imposto de transmissão, condomínio e mudança.",
+        "Se você está prestes a assinar, pergunte ao banco quando a nova taxa passa a valer e se a sua renda se enquadra, porque os limites ainda precisam ser confirmados na regulamentação. Uma espera curta pode compensar, mas só se o vendedor mantiver o preço e as condições. Compare sempre o custo efetivo total, que inclui seguros e tarifas, e não apenas o juro anunciado. E teste o orçamento com a parcela mais o condomínio durante alguns meses, guardando essa quantia: se couber sem aperto, você chega à assinatura com uma entrada maior; se não couber, descobriu antes de se comprometer por décadas."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "imoveis",
+        "titulo": "Juro da classe média no programa",
+        "a": {
+          "rotulo": "Antes",
+          "valor": "10% ao ano"
+        },
+        "b": {
+          "rotulo": "Aprovado",
+          "valor": "9% ao ano",
+          "nota": "rendas mais baixas do grupo"
+        },
+        "variacao": "-1 ponto"
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-19-2.png",
+        "alt": "Gráfico de inclinação dos juros do Minha Casa, Minha Vida: na classe média a taxa cai de 10% para 9% ao ano; na Faixa 3, com renda de R$ 5 mil a R$ 7,6 mil, cai de 7,66% para 7% para cotistas do FGTS"
+      },
+      "fontes": [
+        {
+          "nome": "Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida"
+        },
+        {
+          "nome": "Diário do Comércio/Folhapress",
+          "url": "https://diariodocomercio.com.br/economia/fgts-reduz-juros-minha-casa-minha-vida/"
+        },
+        {
+          "nome": "Agência Sertão",
+          "url": "https://agenciasertao.com/2026/12/18/fgts-reduz-juros-minha-casa-minha-vida/"
+        },
+        {
+          "nome": "Hora do Povo",
+          "url": "https://horadopovo.com.br/governo-reduz-juros-do-programa-minha-casa-minha-vida/"
+        }
+      ],
+      "slug": "2026-12-17-minha-casa-minha-vida-juro-da-classe-media-cai-de-10-para-9-e-teto-de"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "18/12/2026",
+      "publicado": "19/12/2026",
+      "titulo": "Dólar cai a R$ 5,659 e acumula baixa de 1,58% na semana; Ibovespa fica parado em 165.061 pontos",
+      "resumo": "Petrobras segurou a bolsa no zero a zero, enquanto Nova York voltou a subir e o Japão elevou os juros.",
+      "texto": [
+        "O dólar comercial caiu 0,31% na sexta-feira, 18 de dezembro, e terminou a R$ 5,659. Na semana, a moeda recuou 1,58%, mas ainda sobe 3,10% no ano. O Ibovespa fechou praticamente no mesmo lugar, com alta de 0,02%, aos 165.061 pontos. O índice perdeu 0,07% na semana e 7,45% em dezembro; no ano, tem ganho de 2,44%.",
+        "A Petrobras evitou uma queda da bolsa: as ações preferenciais subiram 1,50%, com o petróleo Brent perto de US$ 90 por barril. Do outro lado, a Vale cedeu 0,15% e parte dos investidores vendeu papéis para embolsar o ganho dos dois pregões anteriores. No exterior, o S&P 500 avançou 1,46%, e o Nasdaq, 1,92%, depois que a confiança do consumidor americano veio acima do previsto. No Japão, o banco central elevou a taxa básica para 1,5%, a maior em 31 anos.",
+        "No Brasil, o mercado também avaliou a aprovação do Orçamento de 2027 e o plano do Tesouro Nacional, que estima a dívida pública federal entre R$ 10,9 trilhões e R$ 11,5 trilhões no fim do próximo ano. Os próximos pregões tendem a ter menos negócios por causa das festas, o que costuma ampliar as oscilações. Investidores aguardam ainda os primeiros sinais da nova equipe econômica sobre as contas públicas, esperados para o começo de 2027."
+      ],
+      "analise": [
+        "A semana mostra como a data da compra de dólar pesa menos do que parece. Na cotação comercial, US$ 1.000 custavam R$ 5.750 na sexta-feira anterior e R$ 5.659 agora, uma diferença de R$ 91, e quase toda ela surgiu em um único pregão, na quinta. Quem tentasse acertar o momento teria de adivinhar esse dia. Para viagem ou estudo no exterior, dividir a compra em algumas parcelas até a data do gasto reduz o risco de pegar só a pior cotação. No cartão e em espécie, inclua imposto e margem da casa de câmbio; o Conversor de Moedas do site serve de ponto de partida.",
+        "Na bolsa, o índice parado esconde movimentos opostos: uma única empresa de peso compensou a fraqueza de outras. Quem tem um fundo que segue o Ibovespa carrega essa concentração e, por tabela, depende do preço do petróleo mais do que imagina. Fim de ano é boa hora para conferir quanto cada ativo representa no total e se a divisão ainda combina com o prazo dos seus objetivos. Com poucos negócios nas próximas semanas, oscilações fortes podem dizer pouco sobre o valor das empresas. Acompanhe os anúncios sobre as contas públicas em janeiro, que mexem ao mesmo tempo com dólar, juros e ações."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "cambio",
+        "rotulo": "Dólar comercial",
+        "valor": "R$ 5,659",
+        "variacao": "-0,31%",
+        "secundarios": [
+          {
+            "rotulo": "Ibovespa",
+            "valor": "165.061",
+            "variacao": "+0,02%"
+          },
+          {
+            "rotulo": "S&P 500",
+            "valor": "7.301",
+            "variacao": "+1,46%"
+          }
+        ]
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-19-3.png",
+        "alt": "Linha do dólar comercial de 11 a 18/12/2026: R$ 5,750 no dia 11, R$ 5,777 no dia 16, queda de 1,72% no dia 17 e fechamento a R$ 5,659 no dia 18, baixa de 1,58% na semana"
+      },
+      "fontes": [
+        {
+          "nome": "Forbes Brasil/Reuters",
+          "url": "https://forbes.com.br/forbes-money/2026/12/petrobras-sustenta-ibovespa-nos-165-mil-pontos-e-dolar-cai-a-r-566/"
+        },
+        {
+          "nome": "Jornal de Brasília/Estadão Conteúdo",
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/dolar-recua-a-r-566-e-termina-a-semana-com-desvalorizacao-de-157/"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/noticias/dolar-fecha-a-r-566-e-acumula-queda-de-158-na-semana-bolsa-fica-estavel/"
+        },
+        {
+          "nome": "AP/Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+        }
+      ],
+      "slug": "2026-12-18-dolar-cai-a-r-5-659-e-acumula-baixa-de-1-58-na-semana-ibovespa-fica"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "17/12/2026",
+      "publicado": "19/12/2026",
+      "titulo": "Câmara adia para segunda-feira a votação do marco legal da inteligência artificial, ainda sem acordo",
+      "resumo": "Projeto que cria regras conforme o risco de cada sistema tramita em urgência e, se for alterado, precisa voltar ao Senado.",
+      "texto": [
+        "A Câmara dos Deputados transferiu para segunda-feira, 21 de dezembro, a votação do projeto que regulamenta a inteligência artificial no Brasil. A análise estava prevista para quinta-feira, 17, mas a sessão do Congresso sobre vetos e Orçamento se estendeu. A nova data saiu de um acordo entre os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, que também reservou a segunda-feira para o tema entre os senadores. A urgência, aprovada no dia 16, permite levar o texto direto ao plenário.",
+        "O PL 2338/23 passou pelo Senado em dezembro de 2024 e tem como relator na Câmara o deputado Aguinaldo Ribeiro. A versão dos senadores separa os sistemas conforme o perigo que oferecem às pessoas e proíbe usos considerados excessivos, como armas autônomas e programas que tentam prever crimes pela personalidade de alguém. Também garante remuneração a autores quando obras protegidas forem usadas em sistemas comerciais. Deputados reclamam que tiveram pouco tempo para conhecer as mudanças propostas ao texto.",
+        "A votação não está garantida. Parlamentares da oposição criticaram a ideia de decidir um assunto complexo com o plenário esvaziado no fim do ano, e há dúvida sobre a presença mínima de deputados. Se a Câmara aprovar uma versão diferente, o projeto volta ao Senado antes de seguir para a sanção presidencial. Sem acordo, a discussão deve ficar para 2027."
+      ],
+      "analise": [
+        "Esse projeto interessa a quem nunca abriu um robô de conversa, porque sistemas automáticos já participam de decisões sobre dinheiro: análise de crédito, alerta de fraude, preço de seguro, atendimento do banco. O que está em jogo é quanto o cliente poderá saber e questionar quando uma máquina influencia o resultado. Enquanto a regra nova não vem, a Lei Geral de Proteção de Dados já permite pedir a revisão de decisões tomadas só por tratamento automatizado. Se um pedido de crédito for negado sem explicação, registre a solicitação por escrito no canal do banco e guarde o protocolo.",
+        "Na segunda-feira, mais importante que o placar será o texto final: vale ver o que ele diz sobre explicação de decisões, responsabilidade em caso de erro e prazo de adaptação. Para quem investe em empresas de tecnologia, bancos ou varejo, regras claras podem trazer custo no começo e reduzir incerteza depois; não há como medir o efeito antes da versão definitiva. No dia a dia, a proteção ainda depende de hábitos simples: não informar senhas nem dados bancários a assistentes de IA, desconfiar de áudio ou vídeo que peça transferência e tratar sugestão de investimento feita por robô como ponto de partida para pesquisa, nunca como ordem."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Regras para a IA na Câmara"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+        },
+        {
+          "nome": "Agência Câmara (conteúdo do projeto)",
+          "url": "https://www.camara.leg.br/noticias/1159193-projeto-que-regulamenta-uso-da-inteligencia-artificial-no-brasil"
+        },
+        {
+          "nome": "Convergência Digital",
+          "url": "https://convergenciadigital.com.br/governo/sem-consenso-congresso-tenta-votar-pl-de-inteligencia-artificial-na-segunda-21-de-dezembro/"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/camara-adia-votacao-do-marco-legal-da-ia-para-segunda-feira/"
+        }
+      ],
+      "slug": "2026-12-17-camara-adia-para-segunda-feira-a-votacao-do-marco-legal-da"
+    },
     {
       "editoria": "Economia",
       "data": "17/12/2026",
