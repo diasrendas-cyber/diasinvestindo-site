@@ -1,0 +1,18 @@
+{
+  "data": "2026-12-20",
+  "itens": [
+    {
+      "slug": "2026-12-18-nvidia-sobe-14-6-em-dois-pregoes-apos-depoimento-de-howard-lutnick-no",
+      "n": 4,
+      "modo": "misto",
+      "pessoa": "Howard Lutnick",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Howard Lutnick, United States Secretary of Commerce, a man in his sixties with a receding hairline, short dark grey hair, strong jaw, thick eyebrows and a composed, attentive expression while answering questions, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a dark navy suit, white shirt and plain tie, holding a large square computer chip with a blank surface. Left side: a domed capitol building and a hearing table with a microphone in stark white and black. Right side: minimalist white and yellow vector icons representing computer chips, a globe, a rising line and a magnifying glass. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-20-4.png",
+      "alt": "Caricatura de Howard Lutnick com um chip, ao lado do gráfico da Nvidia: de US$ 123,28 em 16/12 para US$ 141,22 em 18/12, alta de 14,6%, ainda 42% abaixo do pico (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Nvidia sobe 14,6% em dois pregões, mas segue 42% abaixo do pico. https://diasinvestindo.com.br/noticias/2026-12-18-nvidia-sobe-14-6-em-dois-pregoes-apos-depoimento-de-howard-lutnick-no/",
+      "resultado": "falhou: ElevenLabs sem créditos; a imagem não começou e nada foi cobrado"
+    }
+  ]
+}

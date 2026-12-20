@@ -1,5 +1,5 @@
 {
-  "atualizado": "19/12/2026",
+  "atualizado": "20/12/2026",
   "ticker": {
     "selic": "13,75%",
     "ibov": "165.061",
@@ -9,6 +9,222 @@
     "data": "18/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "18/12/2026",
+      "publicado": "20/12/2026",
+      "titulo": "BC limita a R$ 7 mil o uso de dinheiro recebido à noite, em fins de semana e feriados a partir de março",
+      "resumo": "Regra contra golpes vale para o que entrar na conta nesses períodos; o saldo que já estava lá continua livre.",
+      "texto": [
+        "O Banco Central aprovou na sexta-feira, 18 de dezembro, a Resolução BCB nº 639, que restringe o uso imediato de dinheiro recebido fora do horário comercial. Pessoas físicas e empresários individuais poderão movimentar até R$ 7 mil do que entrar na conta entre 20h e 6h, em fins de semana e em feriados. Para as demais empresas, o teto é de R$ 30 mil. O que passar disso fica disponível a partir das 6h do primeiro dia útil seguinte.",
+        "O objetivo é dificultar a ação de golpistas, que costumam espalhar rapidamente por várias contas o dinheiro desviado, em horários de menor vigilância. A conta considera a soma das transações do período, inclusive as agendadas, para evitar que o valor seja dividido em partes. O saldo que o cliente já tinha antes não entra no cálculo, e o recebimento em si não é bloqueado. Os bancos também terão de reforçar o monitoramento nas duas horas antes e nas duas horas depois de cada período.",
+        "A regra passa a ser obrigatória em 1º de março de 2027. Entre 1º de janeiro e 28 de fevereiro, as instituições devem avisar os clientes e já podem adotar os limites por conta própria. Quem precisar de um valor maior poderá pedir a ampliação, que dependerá de análise de risco e será revista ao menos uma vez por ano. O limite noturno de R$ 1 mil para transferências entre pessoas físicas, que já existe, continua valendo."
+      ],
+      "analise": [
+        "Para a maioria das famílias, a rotina muda pouco: o limite atinge só o dinheiro que acabou de entrar, não o que já estava guardado. O aperto aparece em situações específicas. Quem vende um carro no sábado e recebe R$ 10 mil, por exemplo, poderá usar R$ 7 mil no fim de semana e terá de esperar até as 6h de segunda-feira, se for dia útil, pelos outros R$ 3 mil. Autônomos e pequenos comerciantes que faturam mais no fim de semana e pagam fornecedores no domingo são os que mais precisam se planejar.",
+        "O raciocínio prático é não depender, em um domingo ou feriado, de dinheiro que ainda vai cair na conta. Manter parte da reserva de emergência em aplicação com resgate imediato resolve isso, e o artigo do site sobre a reserva ajuda a comparar as opções. Em janeiro e fevereiro, leia os avisos do seu banco, porque ele pode antecipar a regra, e peça a ampliação com antecedência se o seu trabalho exigir. Um ponto a acompanhar: a trava dá mais tempo para contestar um golpe, mas não substitui a atenção de quem paga. Se cair em um, avise o banco imediatamente."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "tecnologia",
+        "titulo": "Exemplo: R$ 10 mil recebidos no sábado",
+        "valor": 10,
+        "min": 0,
+        "max": 12,
+        "faixa_min": 0,
+        "faixa_max": 7,
+        "rotulo_faixa": "Uso liberado na hora: até R$ 7 mil",
+        "rotulo": "Valor recebido (R$ mil)",
+        "decimais": 0
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-20-1.png",
+        "alt": "Barra de exemplo: de R$ 10 mil recebidos no sábado, R$ 7 mil podem ser usados na hora e R$ 3 mil só a partir das 6h de segunda-feira, se for dia útil"
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/bc-vai-limitar-uso-de-dinheiro-recebido-a-noite-e-fins-de-semana-para-conter-golpes/"
+        },
+        {
+          "nome": "Finsiders Brasil",
+          "url": "https://finsidersbrasil.com.br/regulamentacao/bc-limita-transferencias-de-dinheiro-recebido-a-noite-e-em-feriados/"
+        },
+        {
+          "nome": "Campo Grande News",
+          "url": "https://www.campograndenews.com.br/economia/banco-central-limita-a-r-7-mil-uso-de-dinheiro-recebido-a-noite-e-em-feriados"
+        },
+        {
+          "nome": "Let's Money",
+          "url": "https://www.letsmoney.com.br/banco-central/bc-limite-7-mil-recursos-noite-fim-de-semana/"
+        }
+      ],
+      "slug": "2026-12-18-bc-limita-a-r-7-mil-o-uso-de-dinheiro-recebido-a-noite-em-fins-de"
+    },
+    {
+      "editoria": "Economia",
+      "data": "19/12/2026",
+      "publicado": "20/12/2026",
+      "titulo": "Governo aceita adiar a reforma tributária para 1º de março, mas o STF ainda precisa aprovar o acordo",
+      "resumo": "Proposta veio um dia depois de o tribunal manter o início em janeiro; até a homologação, o calendário original continua valendo.",
+      "texto": [
+        "O Ministério da Fazenda, a Advocacia-Geral da União e o Comitê Gestor do IBS anunciaram no sábado, 19 de dezembro, que vão propor ao Supremo Tribunal Federal um acordo para adiar o começo da reforma tributária. Pela proposta, a cobrança plena da CBS, do IBS e do Imposto Seletivo passaria de 1º de janeiro para 1º de março de 2027. O anúncio veio um dia depois de o tribunal encerrar, por 7 votos a 3, o julgamento que manteve o início em janeiro.",
+        "O adiamento atende a um pedido das confederações nacionais que representam os setores da economia. Elas alegavam falta de tempo para se adaptar, já que o Senado só definiu em dezembro a alíquota de referência da CBS, de 10,5%. Se o acordo for aceito, janeiro e fevereiro continuam como período de testes, e PIS, Cofins, IPI e o IOF sobre seguros seguem sendo cobrados até 28 de fevereiro. Segundo a Fazenda, não há suspensão de tributos: os atuais permanecem até a troca.",
+        "O acordo só passa a valer se for homologado pelo Supremo, e não há data anunciada para essa decisão. Até lá, vale o calendário original, e a própria Fazenda orienta as empresas a continuar se preparando para 1º de janeiro. O governo também informou que, em 2027, vai priorizar a orientação e a regularização de erros. O fim da transição, com a substituição completa do ICMS e do ISS pelo IBS, continua previsto para 2033."
+      ],
+      "analise": [
+        "Na edição de ontem, a notícia era que a cobrança começaria em janeiro, e juridicamente isso ainda é verdade. O que mudou é que governo e empresas agora pedem a mesma coisa, mas sem a homologação nada está garantido. Para o consumidor, o efeito imediato é pequeno, porque os tributos antigos continuam embutidos nos preços enquanto os novos não entram. Desconfie, portanto, de reajuste em janeiro justificado só pela reforma: se o adiamento for aceito, a troca de impostos ainda não terá acontecido.",
+        "Quem tem empresa ou presta serviços deve trabalhar com dois cenários: sistema pronto para 1º de janeiro e, se vier a homologação, dois meses a mais para testar notas e revisar preços. Contratos assinados agora podem prever as duas datas, o que evita discussão depois; vale consultar o contador. No orçamento da família, a folga para o primeiro trimestre continua sendo uma boa ideia, por causa de IPVA, IPTU e material escolar. O sinal a acompanhar é a decisão do Supremo, e não as declarações sobre ela."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "fiscal",
+        "titulo": "Início da cobrança da CBS",
+        "a": {
+          "rotulo": "Em vigor hoje",
+          "valor": "1º/jan",
+          "nota": "calendário mantido pelo STF"
+        },
+        "b": {
+          "rotulo": "Proposta",
+          "valor": "1º/mar",
+          "nota": "depende de homologação"
+        }
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-20-2.png",
+        "alt": "Linha do tempo com dois cenários: no calendário em vigor, os novos tributos começam em 1º de janeiro de 2027; na proposta, janeiro e fevereiro ficam como teste e a cobrança começa em 1º de março, se o STF homologar"
+      },
+      "fontes": [
+        {
+          "nome": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/governo-propoe-adiar-reforma-tributaria-marco-2027/"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/19/governo-pede-ao-stf-para-adiar-reforma-tributaria.html"
+        }
+      ],
+      "slug": "2026-12-19-governo-aceita-adiar-a-reforma-tributaria-para-1o-de-marco-mas-o-stf"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "19/12/2026",
+      "publicado": "20/12/2026",
+      "titulo": "Medida provisória autoriza Caixa a emprestar R$ 3 bilhões ao BRB, que repassa R$ 24 bilhões em obrigações",
+      "resumo": "Acordo homologado pelo STF cria uma empresa pública do Distrito Federal para assumir depósitos judiciais e outros compromissos do banco.",
+      "texto": [
+        "O governo federal publicou no sábado, 19 de dezembro, uma medida provisória que viabiliza o socorro ao Banco de Brasília (BRB). O texto permite que a Caixa Econômica Federal empreste R$ 3 bilhões ao banco, com prazo de 10 anos e juros de até 100% do CDI. O acordo entre a União e o Distrito Federal havia sido homologado na véspera pelo ministro Luiz Fux, do Supremo Tribunal Federal. O BRB segue público e sob controle do governo distrital.",
+        "A crise tem origem em operações do BRB com o Banco Master, liquidado pelo Banco Central e alvo de investigação por suspeita de fraude. Para aliviar o balanço, cerca de R$ 24 bilhões em depósitos judiciais e outras obrigações passarão para uma nova empresa pública do Distrito Federal. Ela receberá bens públicos, ativos ligados ao Master e metade dos dividendos que o banco pagar ao governo local. A União não assume dívidas nem oferece garantias.",
+        "O dinheiro ainda não foi liberado. O plano depende da adesão de cinco tribunais de Justiça, do Distrito Federal, de Alagoas, da Bahia, do Maranhão e da Paraíba, que terão de assinar contratos de pelo menos 15 anos com a Caixa, responsável por administrar os pagamentos. A medida provisória já está em vigor, mas precisa ser aprovada pelo Congresso para se tornar definitiva. Um comitê com a Caixa, o governo distrital e o Conselho Nacional de Justiça vai acompanhar a execução."
+      ],
+      "analise": [
+        "Para quem tem conta no BRB, o acordo reduz o risco de uma interrupção, mas não encerra o assunto, porque ainda faltam a adesão dos tribunais e o voto do Congresso. A lição vale para qualquer banco, público ou privado: a garantia do FGC cobre conta corrente, poupança, CDB, LCI e LCA até um limite por CPF e por instituição, e não cobre ações do próprio banco. Some tudo o que você tem em cada instituição, incluindo os juros acumulados, e confira se o total cabe nesse limite.",
+        "Taxa muito acima da média costuma ser o preço de um risco maior, e o caso Master mostrou como o problema de um banco chega a outro. Antes de aplicar, compare o rendimento extra com o transtorno de ficar sem acesso ao dinheiro enquanto a garantia é paga, o que pesa ainda mais na reserva de emergência. Para ela, liquidez e segurança valem mais do que alguns pontos do CDI, como explica o artigo do site sobre a reserva. Nos próximos meses, acompanhe a adesão dos tribunais e a publicação dos balanços do BRB."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "fiscal",
+        "titulo": "Socorro ao BRB, em R$ bilhões",
+        "barras": [
+          {
+            "rotulo": "Obrigações que saem do banco",
+            "valor": 24,
+            "destaque": true
+          },
+          {
+            "rotulo": "Empréstimo da Caixa",
+            "valor": 3
+          }
+        ],
+        "prefixo": "R$ ",
+        "sufixo": " bi"
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-20-3.png",
+        "alt": "Grade de quadrados em que cada um vale R$ 1 bilhão: 3 quadrados entram no BRB como empréstimo da Caixa e cerca de 24 saem do balanço como obrigações repassadas a uma nova empresa pública"
+      },
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/"
+        },
+        {
+          "nome": "Midiamax/Agência Estado",
+          "url": "https://midiamax.com.br/brasil/2026/fux-homologa-acordo-salvar-brb-manter-banco-publico/"
+        },
+        {
+          "nome": "Tribuna do Sertão/O Globo",
+          "url": "https://www.tribunadosertao.com.br/financas/2026/12/19/1049404-lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/governo-publica-mp-para-viabilizar-acordo-e-socorrer-o-brb/"
+        }
+      ],
+      "slug": "2026-12-19-medida-provisoria-autoriza-caixa-a-emprestar-r-3-bilhoes-ao-brb-que"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "18/12/2026",
+      "publicado": "20/12/2026",
+      "titulo": "Nvidia sobe 14,6% em dois pregões após depoimento de Howard Lutnick no Senado dos EUA",
+      "resumo": "Ação da maior fabricante de chips de IA fechou a US$ 141,22, mas segue 42% abaixo do pico de outubro.",
+      "texto": [
+        "As ações da Nvidia subiram 11,75% na quinta-feira, 17 de dezembro, e mais 2,50% na sexta, quando fecharam a US$ 141,22. Em dois pregões, a alta somou 14,6%. O movimento puxou o setor de tecnologia: na quinta, o índice S&P 500 avançou 3,2% e o Nasdaq, 4,1%. Mesmo assim, o papel continua cerca de 42% abaixo do pico de US$ 243,37, alcançado em outubro.",
+        "A arrancada coincidiu com o depoimento do secretário de Comércio dos Estados Unidos, Howard Lutnick, no Senado, sobre o possível desvio de chips da empresa para a China. Ele disse considerar improvável que os produtos tenham ido diretamente da Nvidia para o país, o que foi lido por investidores como alívio. No mesmo dia, a imprensa americana noticiou que a Anthropic negocia cerca de US$ 17 bilhões em financiamento para comprar chips da fabricante. As conversas são iniciais e não foram confirmadas pelas empresas.",
+        "As dúvidas não acabaram. Lutnick afirmou que qualquer suspeita deve ser investigada, e senadores dos dois partidos querem ouvir integrantes do conselho da Nvidia. O Departamento de Comércio também prepara uma regra para controlar o destino de chips avançados, ainda sem detalhes sobre quais produtos seriam atingidos. A semana será mais curta nas bolsas americanas, que não abrem na sexta-feira, dia 25, por causa do Natal, o que costuma reduzir o volume de negócios."
+      ],
+      "analise": [
+        "Uma conta simples ajuda a ler essa notícia: um papel que cai 42% precisa subir cerca de 72% para voltar ao ponto de partida. Por isso, uma alta de 14,6% em dois dias impressiona, mas recupera só uma parte da perda de quem comprou no pico. Muitos brasileiros têm Nvidia sem perceber, por meio de fundos e ETFs que seguem o S&P 500 ou o Nasdaq. Vale abrir a composição do seu fundo e somar a fatia das empresas de chips, para saber quanto do seu dinheiro depende do mesmo assunto.",
+        "Oscilações desse tamanho, movidas por um depoimento e por notícias ainda não confirmadas, mostram por que dinheiro com data marcada não combina com ação de uma única empresa. Quem investe para a aposentadoria pode testar no Simulador de Aposentadoria do site cenários com retornos mais baixos, em vez de projetar os melhores anos da IA. Quem tem ativos no exterior precisa olhar também o câmbio, que pode somar ou tirar parte do ganho em reais. Daqui para a frente, o que pesa são a regra de exportação e os pedidos de chips, mais do que o sobe e desce de cada dia."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "ia",
+        "rotulo": "Nvidia em 18/12 (US$)",
+        "valor": "141,22",
+        "variacao": "+2,50%",
+        "secundarios": [
+          {
+            "rotulo": "Em 17/12",
+            "valor": "137,77",
+            "variacao": "+11,75%"
+          }
+        ]
+      },
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-20-4.png",
+        "alt": "Linha da ação da Nvidia: pico de US$ 243,37 em outubro, US$ 123,28 em 16/12 e US$ 141,22 em 18/12, alta de 14,6% em dois pregões, ainda 42% abaixo do pico"
+      },
+      "fontes": [
+        {
+          "nome": "Yahoo Finance/NBC News",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges"
+        },
+        {
+          "nome": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/78643"
+        },
+        {
+          "nome": "FinanceFeeds",
+          "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-after-19-percent-rebound-from-low-bull-150-bear-123/"
+        }
+      ],
+      "slug": "2026-12-18-nvidia-sobe-14-6-em-dois-pregoes-apos-depoimento-de-howard-lutnick-no"
+    },
     {
       "editoria": "Economia",
       "data": "18/12/2026",
