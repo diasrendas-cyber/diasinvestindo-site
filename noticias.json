@@ -1,14 +1,219 @@
 {
-  "atualizado": "20/12/2026",
+  "atualizado": "22/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "165.061",
-    "ibovVar": "+0,02%",
-    "dolar": "R$ 5,659",
-    "dolarVar": "-0,31%",
-    "data": "18/12/2026"
+    "ibov": "167.388",
+    "ibovVar": "+1,41%",
+    "dolar": "R$ 5,655",
+    "dolarVar": "-0,07%",
+    "data": "21/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Juros",
+      "data": "21/12/2026",
+      "publicado": "22/12/2026",
+      "titulo": "Focus eleva a 5,38% a inflação esperada para 2027 e reduz a 12,75% a Selic prevista para o fim do ano",
+      "resumo": "Economistas consultados pelo Banco Central veem preços mais altos e crescimento menor em 2027, mas ainda apostam em cortes de juros ao longo do ano.",
+      "texto": [
+        "O Boletim Focus divulgado pelo Banco Central na segunda-feira, 21 de dezembro, elevou de 5,32% para 5,38% a projeção do mercado para o IPCA de 2027. Para 2026, a estimativa ficou parada em 5,20%, e a de 2028 subiu de 4,02% para 4,07%. Na mesma pesquisa, a Selic esperada para o fim de 2027 caiu de 13% para 12,75%, enquanto a de 2028 seguiu em 11%.",
+        "A combinação de inflação maior com juro menor reflete a piora das expectativas de crescimento. A previsão para o PIB de 2027 recuou de 0,70% para 0,60%, a décima semana seguida de corte, e o mercado passou a esperar o dólar a R$ 5,68 no fim de 2026, ante R$ 5,60 uma semana antes. Todas as projeções de inflação continuam acima do teto de 4,5% da meta, cujo centro é de 3%, o que pressiona o Banco Central a manter os juros altos por mais tempo.",
+        "A Selic está em 13,75% desde a última reunião do Copom, em 9 de dezembro, e a próxima decisão só sai em 2027. Antes disso, o IBGE divulga nesta quarta-feira, 23, o IPCA-15 de dezembro, prévia da inflação oficial. Se os números vierem acima do esperado, a aposta de cortes em 2027 pode perder força; se vierem abaixo, a projeção de juros menores ganha espaço."
+      ],
+      "analise": [
+        "Para quem investe em renda fixa, a pesquisa desenha um 2027 ainda generoso: mesmo com a Selic caindo para 12,75% no fim do ano, o juro real continua alto, porque a inflação esperada está perto de 5,4%. Isso significa que aplicações atreladas ao CDI e títulos indexados à inflação seguem protegendo o poder de compra da reserva de emergência. O outro lado é o crédito: com juro alto por mais tempo e crescimento fraco, quem tem dívida no cartão ou no cheque especial deve tratar a quitação como prioridade antes de qualquer investimento.",
+        "O ponto a acompanhar é a distância entre inflação e juros. Se a inflação esperada continuar subindo enquanto o mercado projeta cortes, as taxas dos títulos de longo prazo tendem a oscilar mais, o que afeta quem precisa vender antes do vencimento. Uma forma de organizar a decisão é separar o dinheiro por prazo: a reserva fica em aplicações de liquidez diária, e os objetivos longos, como a aposentadoria, podem ser simulados no Simulador de Aposentadoria do site com diferentes taxas de retorno, para ver o efeito de um ponto percentual a mais ou a menos no resultado."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "juros",
+        "titulo": "IPCA esperado para 2027",
+        "a": {
+          "rotulo": "Semana anterior",
+          "valor": "5,32%"
+        },
+        "b": {
+          "rotulo": "Focus de 21/12",
+          "valor": "5,38%"
+        },
+        "nota": "Selic prevista para o fim de 2027: de 13% para 12,75%"
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-21122026/"
+        },
+        {
+          "nome": "Agência Brasil (via Tribuna do Sertão)",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/21/1050174-mercado-eleva-projecao-de-inflacao-para-2027-e-reduz-previsao-da-selic"
+        },
+        {
+          "nome": "Portal Terra da Luz",
+          "url": "https://portalterradaluz.com.br/economia-negocios/economia-focus-eleva-previsao-de-inflacao-e-reduz-selic-para-2027/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-22-1.png",
+        "alt": "Inclinação: IPCA esperado para 2027 sobe de 5,32% para 5,38%, acima do teto de 4,5%, enquanto a Selic prevista para o fim de 2027 cai de 13% para 12,75% no Focus de 21/12/2026."
+      },
+      "slug": "2026-12-21-focus-eleva-a-5-38-a-inflacao-esperada-para-2027-e-reduz-a-12-75-a"
+    },
+    {
+      "editoria": "Economia",
+      "data": "21/12/2026",
+      "publicado": "22/12/2026",
+      "titulo": "Toffoli homologa acordo, e cobrança da CBS e do IBS passa de 1º de janeiro para 1º de março de 2027",
+      "resumo": "Decisão do ministro do STF vale de imediato e foi levada ao plenário virtual; até 28 de fevereiro continuam as regras tributárias de 2026.",
+      "texto": [
+        "O ministro Dias Toffoli, do Supremo Tribunal Federal, homologou na segunda-feira, 21 de dezembro, o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. O entendimento foi fechado entre a União, o Comitê Gestor do IBS e confederações empresariais. A decisão tem efeito imediato e foi submetida a referendo do plenário em sessão virtual extraordinária, aberta às 18h de segunda e prevista para terminar às 18h desta terça-feira, 22.",
+        "O acordo veio depois que o STF negou, por 7 votos a 3, em 18 de dezembro, os pedidos das confederações para suspender o início da reforma. As empresas alegavam que os sistemas de emissão de notas fiscais não estavam prontos para os novos tributos. Toffoli fixou 1º de março como marco único e sem nova prorrogação, e retirou do texto a cláusula que permitia novos pedidos de adiamento. Segundo estimativa do governo citada na imprensa, o adiamento pode custar até R$ 11,3 bilhões à União em 2027.",
+        "Até 28 de fevereiro, seguem valendo PIS, Cofins, IPI e IOF sobre seguros, além de ICMS e ISS, nas regras de 2026. A Receita Federal e o Comitê Gestor do IBS devem divulgar orientações aos contribuintes, e o ministro determinou que o Orçamento de 2027 seja ajustado ao novo calendário. A transição completa para o novo sistema, com a extinção gradual dos tributos antigos, vai até 2033."
+      ],
+      "analise": [
+        "Para o consumidor, os dois meses extras não mudam o preço de nada de imediato: a CBS e o IBS começam em fase de teste, e os tributos que já estão embutidos nos produtos e serviços continuam iguais até o fim de fevereiro. O efeito prático é mais visível para quem tem empresa ou atua como MEI, profissional liberal ou prestador de serviço que emite nota fiscal: há mais tempo para atualizar o sistema emissor e conversar com o contador sobre os novos campos obrigatórios, sem risco de multa por erro de preenchimento já em janeiro.",
+        "O que acompanhar daqui para a frente é o resultado do plenário virtual e as orientações da Receita, que vão dizer como fica a nota fiscal a partir de março. Para o planejamento pessoal, a reforma tende a mudar a tributação de serviços e de bens ao longo dos próximos anos, então vale revisar o orçamento doméstico com folga para reajustes de preços em setores como serviços. Quem quiser rever as contas do ano pode usar a planilha de receitas e despesas dos artigos de finanças pessoais do site e manter a reserva de emergência separada desse ajuste."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "fiscal",
+        "titulo": "Reforma tributária: cobrança em março"
+      },
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/republica/toffoli-homologa-acordo-que-adia-reforma-tributaria-para-marco-de-2027/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
+        },
+        {
+          "nome": "Portal Alerta",
+          "url": "https://www.portalalerta.com.br/index.php/2026/12/21/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-placar-e-2-a-0/"
+        },
+        {
+          "nome": "Diário do Sudoeste",
+          "url": "https://diariodosudoeste.com.br/ibovespa-sobe-141-e-fecha-aos-167-mil-pontos-dolar-cai/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-22-2.png",
+        "alt": "Linha do tempo da reforma tributária: STF nega suspensão por 7 a 3 em 18/12, Toffoli homologa o acordo em 21/12, plenário virtual vai até 22/12 e a cobrança de CBS e IBS começa em 1º de março de 2027."
+      },
+      "slug": "2026-12-21-toffoli-homologa-acordo-e-cobranca-da-cbs-e-do-ibs-passa-de-1o-de"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "21/12/2026",
+      "publicado": "22/12/2026",
+      "titulo": "Ibovespa sobe 1,41%, a 167.388 pontos, na quarta alta seguida; dólar recua 0,07%, a R$ 5,655",
+      "resumo": "A bolsa brasileira acompanhou o otimismo de Nova York em pregão de baixo volume antes do Natal, mas ainda acumula queda de 6,15% em dezembro.",
+      "texto": [
+        "O Ibovespa fechou a segunda-feira, 21 de dezembro, em alta de 1,41%, aos 167.388 pontos, na quarta valorização seguida. O dólar comercial recuou 0,07% e terminou cotado a R$ 5,655. Entre as ações do índice, a CSN liderou os ganhos, com alta de 10,47%, enquanto o Assaí teve a maior queda, de 5,73%. A Petrobras também subiu, no dia em que começou a pagar proventos aos acionistas.",
+        "O movimento acompanhou o apetite por risco nas bolsas americanas, puxadas mais uma vez por ações de tecnologia, num dia de poucos negócios por causa das festas de fim de ano. No mercado interno, os investidores digeriram a homologação, pelo STF, do adiamento da reforma tributária para março e o Boletim Focus, que trouxe inflação maior e Selic menor nas projeções para 2027. Analistas lembraram que, com a liquidez reduzida, os preços podem oscilar mais do que o normal.",
+        "Mesmo com as quatro altas, o índice ainda acumula queda de 6,15% em dezembro, depois de ter fechado novembro aos 178.348 pontos. A semana é encurtada pelo Natal, e o principal indicador doméstico é o IPCA-15 de dezembro, que o IBGE divulga na quarta-feira, 23. A trajetória dos juros e das contas públicas segue no centro das atenções para o fechamento do ano."
+      ],
+      "analise": [
+        "Quatro altas seguidas animam, mas o quadro do mês mostra que a bolsa recuperou só parte do terreno perdido: o índice caiu de 178.348 para 162.466 pontos até 15 de dezembro e agora devolveu cerca de 31% dessa queda. Para quem investe em ações ou fundos de índice de forma regular, esse vaivém é a regra, não a exceção, e reforça por que o dinheiro com data marcada para os próximos meses não deve ficar na renda variável. Em pregões com pouco volume, como os desta semana, os movimentos tendem a ser exagerados nos dois sentidos.",
+        "Para o dólar, a leve queda mantém a moeda perto de R$ 5,65, e quem tem viagem ou compra no exterior marcada pode acompanhar a cotação no Conversor de Moedas do site, que usa a Ptax do Banco Central. Uma forma de reduzir o risco de pegar o pior momento é comprar a moeda aos poucos ao longo de algumas semanas, em vez de tudo de uma vez. Para o longo prazo, a Calculadora do Milhão do site ajuda a ver como aportes constantes pesam mais no resultado do que acertar o dia de entrar ou sair."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "bolsa",
+        "rotulo": "Ibovespa · 21/12/2026",
+        "valor": "167.388",
+        "variacao": "+1,41%",
+        "secundarios": [
+          {
+            "rotulo": "Dólar",
+            "valor": "R$ 5,655",
+            "variacao": "-0,07%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/"
+        },
+        {
+          "nome": "Diário do Sudoeste",
+          "url": "https://diariodosudoeste.com.br/ibovespa-sobe-141-e-fecha-aos-167-mil-pontos-dolar-cai/"
+        },
+        {
+          "nome": "Agrolink",
+          "url": "https://www.agrolink.com.br/noticias/dolar-fecha-em-leve-queda-e-ibovespa-sobe-1-50-_522686.html"
+        },
+        {
+          "nome": "Setor Produtivo",
+          "url": "https://www.setorprodutivo.com.br/2026/12/preco-do-dolar-cai-007-e-fecha-r-565.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-22-3.png",
+        "alt": "Linha do Ibovespa em dezembro de 2026: cai de 178.348 pontos em 30/11 para 162.466 em 15/12 e sobe em quatro pregões seguidos até 167.388 em 21/12, recuperando cerca de 31% da perda."
+      },
+      "slug": "2026-12-21-ibovespa-sobe-1-41-a-167-388-pontos-na-quarta-alta-seguida-dolar"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "21/12/2026",
+      "publicado": "22/12/2026",
+      "titulo": "Hugo Motta adia para fevereiro a votação do marco legal da inteligência artificial na Câmara",
+      "resumo": "Sem acordo entre governo e oposição e sob pressão de entidades empresariais, o projeto que regula a IA no Brasil só volta à pauta depois do recesso.",
+      "texto": [
+        "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), decidiu na segunda-feira, 21 de dezembro, adiar para fevereiro de 2027 a votação do marco legal da inteligência artificial, o projeto de lei 2.338/2023. A decisão foi tomada depois de reunião com líderes partidários e é o segundo adiamento do texto em menos de duas semanas. O regime de urgência do projeto tinha sido aprovado em 16 de dezembro, por 298 votos a 154.",
+        "Governo e oposição não chegaram a um acordo sobre o substitutivo do relator, Aguinaldo Ribeiro (PP-PB), e partidos de oposição pediram mais tempo para analisar o relatório. Entidades empresariais e do setor de tecnologia também pressionaram pelo adiamento, sobretudo por causa das multas. O texto do relator prevê punição de até 2% do faturamento bruto global do grupo econômico e retira o teto de R$ 50 milhões por infração que constava da versão aprovada pelo Senado em dezembro de 2024.",
+        "O relator se comprometeu a apresentar uma nova versão do texto antes da votação, que deve ocorrer na volta dos trabalhos legislativos, em fevereiro. Entre os pontos em discussão estão a remuneração de autores cujas obras são usadas no treinamento de modelos de IA, as regras para usos considerados de alto risco, como seleção de emprego e diagnóstico de saúde, e quem vai fiscalizar a lei. Se a Câmara aprovar mudanças, o projeto volta ao Senado antes da sanção presidencial."
+      ],
+      "analise": [
+        "Para o cidadão comum, o adiamento mantém por mais alguns meses a ausência de regras específicas para decisões automatizadas que afetam o bolso, como análise de crédito, seleção para vagas de emprego e definição de preço de seguros. O projeto prevê, entre outros pontos, direito a explicação e a revisão humana em usos de alto risco. Enquanto ele não vira lei, quem tiver um pedido de crédito negado ou uma cobrança contestada continua dependendo das regras atuais de proteção ao consumidor e de dados pessoais para pedir esclarecimentos à empresa.",
+        "Para quem investe ou empreende, o ponto central é a insegurança sobre as multas e a fiscalização, que pesa nos planos de empresas de tecnologia que atuam no país. Vale acompanhar a nova versão do relatório prometida para antes da votação, porque é ela que vai mostrar o tamanho das obrigações e dos custos de adaptação. Para o uso pessoal, ferramentas de IA continuam úteis para organizar o orçamento, mas decisões de investimento e de crédito pedem conferência dos números em fontes oficiais antes de qualquer passo."
+      ],
+      "arte": {
+        "tipo": "rosca",
+        "tema": "ia",
+        "titulo": "Urgência aprovada em 16/12",
+        "partes": [
+          {
+            "rotulo": "A favor",
+            "valor": 298
+          },
+          {
+            "rotulo": "Contra",
+            "valor": 154
+          },
+          {
+            "rotulo": "Abstenções",
+            "valor": 2
+          }
+        ],
+        "centro": "454 votos"
+      },
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/22/camara-adia-2a-vez-votacao-marco-legal-ia"
+        },
+        {
+          "nome": "GCMais",
+          "url": "https://gcmais.com.br/noticias/2026/12/21/camara-pode-votar-nesta-segunda-21-marco-legal-da-inteligencia-artificial-entenda-o-que-muda"
+        },
+        {
+          "nome": "Central do Varejo",
+          "url": "https://centraldovarejo.com.br/marco-legal-da-inteligencia-artificial-substitutivo-preve-multa-de-ate-2-do-faturamento-global-e-elimina-teto-de-r-50-milhoes/"
+        }
+      ],
+      "slug": "2026-12-21-hugo-motta-adia-para-fevereiro-a-votacao-do-marco-legal-da",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-22-4-car.png",
+        "alt": "Caricatura de Hugo Motta, presidente da Câmara, de terno escuro, virando a página de um calendário em branco, com ícones de robô, balança da justiça e ampulheta sobre a regulação da inteligência artificial (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "18/12/2026",
