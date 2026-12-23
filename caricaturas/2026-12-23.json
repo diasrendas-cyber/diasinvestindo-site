@@ -1,0 +1,17 @@
+{
+  "data": "2026-12-23",
+  "itens": [
+    {
+      "slug": "2026-12-21-congresso-dos-eua-aprova-por-unanimidade-lei-que-endurece-a",
+      "n": 3,
+      "modo": "objeto",
+      "pessoa": "chip de inteligência artificial",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of an anthropomorphic AI computer chip with wide nervous eyes, raised eyebrows and an uneasy tight-lipped smile, glowing circuit lines on its square body and many small metal pins along its edges like tiny feet, a small location pin tracking tag clipped to its side, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing no clothing and holding a large blank export permit document with a big empty stamp box, glancing back at a closed gate. Left side: a government building with classical columns and a dome next to a cargo port with stacked shipping containers, in stark black and white. Right side: minimalist white and yellow vector icons representing stricter export controls on advanced AI chips, a globe, a padlock, a GPS location marker, a gavel and a semiconductor factory, with a small crisp graphic badge reading \"NVIDIA\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um chip de inteligência artificial com olhar apreensivo, preso a uma etiqueta de rastreamento e segurando uma licença de exportação em branco, diante de um prédio do governo e de um porto, sobre fundo roxo, representando a lei dos EUA que endurece a exportação de chips (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Congresso dos EUA aprova por 331 a 0 lei mais dura para exportar chips de IA; texto vai à sanção de Trump. https://diasinvestindo.com.br/noticias/2026-12-21-congresso-dos-eua-aprova-por-unanimidade-lei-que-endurece-a/",
+      "resultado": "falhou: ElevenLabs recusou a geração (geração gratuita ocupada; nada foi cobrado)"
+    }
+  ]
+}
