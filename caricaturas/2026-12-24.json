@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-24",
+  "itens": [
+    {
+      "slug": "2026-12-23-trabuco-anuncia-equipe-da-fazenda-com-felipe-salto-no-tesouro-e",
+      "n": 2,
+      "modo": "caricatura",
+      "pessoa": "Luiz Carlos Trabuco",
+      "cor_fundo": "#1F5FA8",
+      "prompt": "Stylized editorial caricature of Luiz Carlos Trabuco, an older Brazilian banker with short neatly combed white hair, rimless glasses, a long face with a calm, confident and slightly smiling expression, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid deep blue background (#1F5FA8), one single flat background color. Wearing a dark navy suit with a white shirt and a discreet blue tie, holding a blank clipboard with an empty organization chart of connected boxes, as if presenting his new team. Left side: a modernist government palace with slender curved white columns and a reflecting pool in stark white and black. Right side: minimalist white and yellow vector icons representing a new economic team and public finances: a group of people, a balance scale, a coin stack, a downward arrow and a government building. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "alt": "Caricatura de Luiz Carlos Trabuco, futuro ministro da Fazenda, de terno escuro e óculos, segurando uma prancheta com um organograma em branco diante de um palácio de colunas curvas, em fundo azul, ao anunciar a equipe econômica para 2027 (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Trabuco anuncia a equipe da Fazenda para 2027: Felipe Salto no Tesouro e Samuel Pessôa na Política Econômica. https://diasinvestindo.com.br/noticias/2026-12-23-trabuco-anuncia-equipe-da-fazenda-com-felipe-salto-no-tesouro-e/",
+      "resultado": "falhou: ElevenLabs recusou a geração (geração gratuita ocupada; nada cobrado)"
+    },
+    {
+      "slug": "2026-12-22-openai-amplia-chatgpt-para-bancos-e-gestoras-com-busca-financeira-e",
+      "n": 4,
+      "modo": "objeto",
+      "pessoa": "assistente de IA (chatbot) para o mercado financeiro",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of an anthropomorphic AI chatbot speech bubble with big attentive eyes behind round reading glasses, a focused, eager smile and small glowing circuit lines on its rounded body, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing no clothing and holding a large magnifying glass over a blank spreadsheet sheet with an empty rising line chart. Left side: a classic bank building with tall columns next to a row of office desks with blank computer screens, in stark black and white. Right side: minimalist white and yellow vector icons representing AI tools for banks and asset managers: a search lens, a filter funnel, a bar chart, a briefcase and a shield, with a small crisp graphic badge reading \"ChatGPT\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um balão de conversa de inteligência artificial com óculos e lupa, analisando uma planilha diante de um banco de colunas, com o selo ChatGPT, em fundo roxo, sobre a versão do assistente para bancos e gestoras (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "OpenAI amplia o ChatGPT para bancos e gestoras, com busca financeira e estimativas de consenso de analistas. https://diasinvestindo.com.br/noticias/2026-12-22-openai-amplia-chatgpt-para-bancos-e-gestoras-com-busca-financeira-e/",
+      "resultado": "falhou: ElevenLabs recusou a geração (geração gratuita ocupada; nada cobrado)"
+    }
+  ]
+}
