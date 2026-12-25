@@ -1,5 +1,5 @@
 {
-  "atualizado": "24/12/2026",
+  "atualizado": "25/12/2026",
   "ticker": {
     "selic": "13,75%",
     "ibov": "166.987",
@@ -9,6 +9,200 @@
     "data": "23/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "23/12/2026",
+      "publicado": "25/12/2026",
+      "titulo": "Salário mínimo de 2027 será de R$ 1.743, alta de 7,53%, e passa a valer em 1º de janeiro",
+      "resumo": "Decreto publicado em 23 de dezembro eleva o piso nacional em R$ 122, com a correção pela inflação do INPC mais um ganho real de 2,5%.",
+      "texto": [
+        "O presidente Luiz Inácio Lula da Silva assinou o Decreto nº 13.219, publicado em edição extra do Diário Oficial da União em 23 de dezembro, que fixa o salário mínimo de 2027 em R$ 1.743 por mês. O valor atual é de R$ 1.621, o que representa um aumento de R$ 122, ou 7,53%. O novo piso passa a valer em 1º de janeiro, com valor diário de R$ 58,10 e valor por hora de R$ 8,30.",
+        "O reajuste segue a política de valorização do salário mínimo: o valor é corrigido pela inflação medida pelo INPC, que ficou em 4,89%, e recebe um ganho real de 2,5%, ligado ao crescimento da economia. A conta aplica os dois fatores sobre o piso atual e chega a R$ 1.742,77, arredondados para R$ 1.743. A regra aprovada no fim de 2024, dentro do arcabouço fiscal, limita esse ganho real a 2,5% ao ano. O projeto de Orçamento previa R$ 1.741.",
+        "Como o salário de janeiro é pago no início de fevereiro, o trabalhador com carteira assinada só verá o novo valor no pagamento feito até o quinto dia útil de fevereiro. O piso também corrige as aposentadorias e pensões do INSS de um salário mínimo e o Benefício de Prestação Continuada (BPC), e serve de referência para o seguro-desemprego. A contribuição mensal do microempreendedor individual (MEI), de 5% do mínimo, sobe de R$ 81,05 para R$ 87,15. Para as contas públicas, cada real a mais no piso eleva os gastos com os benefícios atrelados a ele."
+      ],
+      "analise": [
+        "Para quem ganha o piso ou recebe benefício atrelado a ele, o reajuste de 7,53% supera a inflação de 4,89% do INPC, o que significa ganho de poder de compra de fato, e não só reposição. Na prática, são R$ 122 a mais por mês, ou R$ 1.586 ao longo de 13 pagamentos para quem também recebe o 13º salário. Esse dinheiro extra rende mais se tiver destino definido antes de chegar: quitar uma dívida cara, como cartão ou cheque especial, ou reforçar a reserva de emergência costuma valer mais do que deixá-lo se diluir nos gastos do mês.",
+        "Para o MEI, a contribuição sobe R$ 6,10 por mês, e vale ajustar o caixa desde o primeiro boleto de 2027. Quem tem contratos, pensões ou aluguéis corrigidos pelo salário mínimo deve conferir os novos valores. Para quem planeja a aposentadoria, lembrar que o INSS garante o piso, mas que os benefícios acima dele são corrigidos só pela inflação, ajuda a dimensionar quanto será preciso acumular por conta própria; o Simulador de Aposentadoria do site permite testar esse cálculo com diferentes prazos e aportes."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "emprego",
+        "rotulo": "Salário mínimo de 2027",
+        "valor": "R$ 1.743",
+        "variacao": "+7,53%",
+        "secundarios": [
+          {
+            "rotulo": "Valor em 2026",
+            "valor": "R$ 1.621"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Presidência da República — Decreto nº 13.219/2026",
+          "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+        },
+        {
+          "nome": "Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/negocios/governo-lula-publica-decreto-com-novo-salario-minimo-para-2027-veja-valor-1.3814099"
+        },
+        {
+          "nome": "Portal N10",
+          "url": "https://portaln10.com.br/economia/lula-assina-decreto-que-fixa-salario-minimo-em-r-1-743-para-2027-361530/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-25-1.png",
+        "alt": "Gráfico de antes e depois: o salário mínimo passa de R$ 1.621 em 2026 para R$ 1.743 em 2027, alta de R$ 122 (+7,53%), pela soma do INPC de 4,89% com ganho real de 2,5%."
+      },
+      "slug": "2026-12-23-salario-minimo-de-2027-sera-de-r-1-743-alta-de-7-53-e-passa-a-valer"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "23/12/2026",
+      "publicado": "25/12/2026",
+      "titulo": "EUA e China prorrogam trégua comercial por seis meses, até 10 de julho de 2027",
+      "resumo": "O acordo que mantém tarifas mais baixas e alivia restrições a terras raras venceria em 10 de janeiro e foi estendido, apesar da tensão sobre a lei americana de chips.",
+      "texto": [
+        "Os Estados Unidos e a China decidiram prorrogar por seis meses a trégua comercial entre as duas maiores economias do mundo. O anúncio foi feito na quarta-feira (23) pelo secretário do Tesouro americano, Scott Bessent, e pelo representante comercial dos EUA, Jamieson Greer, em nota conjunta. O prazo, que terminaria em 10 de janeiro de 2027, passa para 10 de julho de 2027. O Ministério do Comércio da China confirmou a extensão no dia seguinte, pelo horário de Pequim.",
+        "A trégua nasceu do acordo fechado em Busan, na Coreia do Sul, em outubro de 2025, e já havia sido estendida uma vez. Ela mantém as tarifas em níveis mais baixos do que os do auge da guerra comercial e suspende parte dos controles chineses sobre a exportação de terras raras, matérias-primas importantes para a indústria de tecnologia. Segundo Bessent e Greer, a prorrogação evita turbulências desnecessárias na economia. O anúncio saiu cerca de uma semana depois do encontro entre Donald Trump e Xi Jinping na cúpula do G20 em Miami, em 15 de dezembro.",
+        "A relação ainda tem pontos de atrito. O Congresso americano aprovou nesta semana uma lei que restringe o acesso da China a chips avançados de inteligência artificial, que aguarda a decisão de Trump, e Pequim avisou que pode reagir com contramedidas. Além disso, as medidas que formalizam a trégua, como a suspensão de taxas portuárias e de controles de exportação, ainda precisam ser renovadas por cada governo. Para o comércio mundial, a extensão reduz o risco de uma nova escalada tarifária no primeiro semestre de 2027."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, a trégua entre EUA e China pesa mais do que parece. A China é o principal destino das exportações do Brasil, e tensões entre os dois países costumam mexer com o preço de commodities como minério e soja, com as ações de empresas exportadoras e com o dólar. Um período mais longo sem escalada tarifária tende a reduzir esses solavancos, mas não os elimina: a disputa sobre chips mostra que o atrito pode voltar a qualquer momento, e quem tem ações ou fundos com exposição ao exterior precisa contar com essa volatilidade.",
+        "O que acompanhar: a decisão de Trump sobre a lei de chips e a reação chinesa, que podem testar a trégua antes de julho, e a renovação formal das medidas suspensas. Para quem tem viagem, compra importada ou dívida em moeda estrangeira no horizonte, a lição é não depender de um câmbio favorável: dividir as compras de moeda em várias datas reduz o risco de pegar um pico, e o Conversor de Moedas do site ajuda a acompanhar a cotação. Na carteira, a diversificação entre classes de ativos segue sendo a forma mais simples de atravessar choques externos sem decisões apressadas."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "cambio",
+        "titulo": "Trégua comercial EUA–China",
+        "a": {
+          "rotulo": "Prazo anterior",
+          "valor": "10/01/2027"
+        },
+        "b": {
+          "rotulo": "Novo prazo",
+          "valor": "10/07/2027"
+        },
+        "variacao": "+6 meses"
+      },
+      "fontes": [
+        {
+          "nome": "Associated Press (ABC News)",
+          "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+        },
+        {
+          "nome": "Arab News (AP)",
+          "url": "https://arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591"
+        },
+        {
+          "nome": "EconoTimes",
+          "url": "https://econotimes.com/U-S-and-China-Extend-Trade-Truce-by-Six-Months-to-July-10-2027-1789411"
+        },
+        {
+          "nome": "Stock Titan",
+          "url": "https://stocktitan.net/articles/us-china-trade-truce-extended-july-10-2027"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-25-2.png",
+        "alt": "Linha do tempo da trégua comercial entre EUA e China: acordo de Busan em outubro de 2025, encontro de Trump e Xi no G20 em 15/12/2026, prorrogação anunciada em 23/12/2026 e prazo levado de 10/01/2027 para 10/07/2027, seis meses a mais."
+      },
+      "slug": "2026-12-23-eua-e-china-prorrogam-tregua-comercial-por-seis-meses-ate-10-de-julho"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "23/12/2026",
+      "publicado": "25/12/2026",
+      "titulo": "Sam Altman propõe agência federal nos EUA que poderia limitar quão inteligente a IA pode ficar",
+      "resumo": "O presidente-executivo da OpenAI defendeu, em publicação no X, um órgão que fiscalizaria só os laboratórios mais avançados e os sistemas capazes de causar danos catastróficos.",
+      "texto": [
+        "Sam Altman, cofundador e presidente-executivo da OpenAI, dona do ChatGPT, propôs na quarta-feira (23) a criação de uma nova agência federal nos Estados Unidos dedicada à inteligência artificial. Em publicação na rede social X, ele afirmou que os modelos atuais já são mais inteligentes do que as pessoas em alguns aspectos importantes, o que, na avaliação dele, exige a atenção do governo federal. Altman escreveu que este é um \"momento urgente\" para a IA. A proposta é da empresa e não tem, por enquanto, um projeto de lei associado.",
+        "Pela proposta, a agência atuaria apenas sobre os poucos laboratórios que desenvolvem os sistemas mais avançados, e só sobre modelos com capacidade razoável de causar danos catastróficos. Esses sistemas teriam de respeitar limites comuns de capacidade e apresentar comprovações de segurança antes de avançar além deles. No longo prazo, segundo Altman, o órgão teria de fixar limites para o quanto a IA pode ser inteligente em relação às pessoas, com tetos que subiriam à medida que a capacidade humana também aumentasse. O objetivo declarado é proteger o público dos riscos e garantir que as pessoas se beneficiem da tecnologia.",
+        "A ideia ecoa um debate que ganhou força em 2026 entre líderes do setor, como Dario Amodei, da Anthropic, sobre a necessidade de coordenar com governos o ritmo de avanço dos modelos mais potentes. Até a publicação das reportagens, outros executivos não tinham comentado a proposta. Uma agência desse tipo dependeria de aprovação do Congresso americano, e não há prazo definido para que isso aconteça. Para as empresas que usam IA, a discussão indica que regras mais rígidas para os modelos mais potentes podem entrar no radar nos próximos anos."
+      ],
+      "analise": [
+        "Para quem cuida do próprio dinheiro, a proposta importa por dois caminhos. O primeiro é o investimento: as empresas ligadas à inteligência artificial respondem por uma parte grande da valorização recente das bolsas americanas, e qualquer sinal de regulação mais dura sobre os modelos mais potentes pode mexer com as expectativas de lucro do setor. Quem tem fundos globais, BDRs ou ETFs de tecnologia está mais exposto a esse tipo de notícia do que imagina, já que essas carteiras costumam concentrar poucas empresas grandes.",
+        "O segundo caminho é o uso no dia a dia. Regras que exijam comprovação de segurança tendem a atingir primeiro os sistemas mais avançados, e não as ferramentas que o usuário comum já usa para organizar planilhas, estudar ou trabalhar. O que acompanhar é se a ideia vira projeto de lei e como os concorrentes reagem. Enquanto isso, vale a regra de sempre: não concentrar a carteira num único tema da moda e rever com calma o peso de tecnologia nos investimentos, pensando no prazo de cada objetivo."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Agência federal para a IA"
+      },
+      "fontes": [
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "nome": "Finance in Time",
+          "url": "https://financeintime.com/news/2026/12/24/openai-s-chief-wants-a-federal-agency-that-could-cap-how-smart-ai-gets"
+        }
+      ],
+      "slug": "2026-12-23-sam-altman-propoe-agencia-federal-nos-eua-que-poderia-limitar-quao"
+    },
+    {
+      "editoria": "Economia",
+      "data": "18/12/2026",
+      "publicado": "25/12/2026",
+      "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro, mas alta cai a 2,81% sem receitas extras",
+      "resumo": "A receita de impostos cresceu 6,84% acima da inflação, puxada por pagamentos atípicos de empresas, pelo imposto sobre exportação de petróleo e pela tributação de aplicações financeiras.",
+      "texto": [
+        "A arrecadação federal somou R$ 253,9 bilhões em novembro, segundo dados divulgados pela Receita Federal na sexta-feira (18). O valor representa alta real, já descontada a inflação, de 6,84% sobre novembro de 2025 e é o maior para o mês desde o início da série histórica, em 1995. De janeiro a novembro, o total chegou a R$ 2,899 trilhões, com crescimento real de 6,99%, também recorde para o período. Só as receitas administradas pela Receita somaram R$ 242,6 bilhões no mês, alta real de 7,97%.",
+        "Parte do resultado veio de fatores que não se repetem. Empresas fizeram pagamentos atípicos de cerca de R$ 8 bilhões em IRPJ e CSLL, e o imposto temporário sobre a exportação de petróleo bruto rendeu R$ 3,605 bilhões. Sem esses itens e as mudanças na legislação, o crescimento real das receitas administradas teria sido de apenas 2,81%. O IRPJ e a CSLL somaram R$ 44,1 bilhões, alta real de 31,37%, e o imposto de importação com o IPI vinculado subiu 26,99%, acompanhando o aumento das importações.",
+        "O imposto de renda retido sobre rendimentos de capital arrecadou R$ 13,6 bilhões, alta de 18,53%, puxado pelos ganhos da renda fixa com juros altos e pela tributação de dividendos, que começou em 2026. Já a Cofins e o PIS/Pasep, ligados ao faturamento das empresas, tiveram queda real de 1,22%. O resultado de dezembro sai em janeiro e vai fechar o balanço de 2026. Para as contas públicas, a dúvida é quanto da arrecadação recorde se sustenta quando as receitas extraordinárias deixarem de entrar."
+      ],
+      "analise": [
+        "A arrecadação recorde tem um recado direto para quem investe: uma parte relevante do aumento veio do próprio investidor. O imposto retido sobre aplicações financeiras cresceu 18,53%, reflexo dos juros altos, que fazem a renda fixa render mais e, portanto, pagar mais imposto, e da nova tributação de dividendos. Por isso, comparar aplicações pela rentabilidade bruta engana: o que importa é o ganho líquido, depois do imposto de renda e da inflação, e aplicações com tratamento tributário diferente só podem ser comparadas com essa conta feita.",
+        "Para o orçamento das famílias, o número que mais importa é o de 2,81%: sem as receitas extraordinárias, a arrecadação cresce bem menos, e isso mantém o governo pressionado a buscar novas fontes de receita ou a cortar gastos para cumprir as metas fiscais. Esse equilíbrio influencia a confiança do mercado, o dólar e, por tabela, o espaço do Banco Central para reduzir os juros. Vale acompanhar o resultado fiscal de 2026 e as primeiras medidas da nova equipe econômica. Para quem investe no Tesouro Direto, o artigo do site sobre títulos públicos explica como esse cenário aparece nos preços dos prefixados e dos atrelados à inflação."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "fiscal",
+        "titulo": "Alta real em novembro, por tributo",
+        "barras": [
+          {
+            "rotulo": "IRPJ e CSLL",
+            "valor": 31.37
+          },
+          {
+            "rotulo": "Importação e IPI",
+            "valor": 26.99
+          },
+          {
+            "rotulo": "IR sobre aplicações",
+            "valor": 18.53,
+            "destaque": true
+          }
+        ],
+        "sufixo": "%",
+        "decimais": 2
+      },
+      "fontes": [
+        {
+          "nome": "Agência Brasil (Midiamax)",
+          "url": "https://midiamax.com.br/brasil/2026/arrecadacao-federal-bate-recorde-r-2539-bilhoes-novembro/"
+        },
+        {
+          "nome": "A Crítica",
+          "url": "https://acritica.net/noticias/arrecadacao-federal-registra-recorde-de-r-2539-bilhoes-em-novembro-e-cresce-684/"
+        },
+        {
+          "nome": "Jornal GGN",
+          "url": "https://jornalggn.com.br/economia/arrecadacao-federal-novembro-2026/"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/arrecadacao-federal-sobe-68-novembro-recorde/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-25-4.png",
+        "alt": "Duas barras: as receitas administradas pela Receita cresceram 7,97% acima da inflação em novembro de 2026, mas, sem os R$ 11,6 bilhões em receitas extraordinárias, a alta real cai para 2,81%."
+      },
+      "slug": "2026-12-18-arrecadacao-federal-bate-recorde-de-r-253-9-bilhoes-em-novembro-mas"
+    },
     {
       "editoria": "Juros",
       "data": "23/12/2026",

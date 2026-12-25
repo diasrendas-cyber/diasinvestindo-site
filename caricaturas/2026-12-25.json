@@ -1,0 +1,30 @@
+{
+  "data": "2026-12-25",
+  "itens": [
+    {
+      "slug": "2026-12-23-eua-e-china-prorrogam-tregua-comercial-por-seis-meses-ate-10-de-julho",
+      "n": 2,
+      "modo": "misto",
+      "pessoa": "Scott Bessent",
+      "cor_fundo": "#1F5FA8",
+      "prompt": "Stylized editorial caricature of Scott Bessent, the US Treasury Secretary, with short neatly combed silver-gray hair, a high forehead, a lean face and a calm, composed, slightly relieved expression, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid deep blue background (#1F5FA8), one single flat background color. Wearing a dark navy suit with a white shirt and a plain light blue tie, holding a large blank wall calendar with one page being turned forward, beside a handshake symbol. Left side: a cargo port with stacked shipping containers and a harbor crane in stark white and black. Right side: minimalist white and yellow vector icons representing an extended trade truce between two large economies: a handshake, a globe, a cargo ship, a calendar, an hourglass and a pause symbol. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-25-2.png",
+      "alt": "Caricatura de Scott Bessent, secretário do Tesouro dos EUA, de terno escuro virando a página de um calendário diante de um porto de contêineres, ao lado da linha do tempo da trégua EUA–China: acordo de Busan em outubro de 2025, prorrogação em 23/12/2026 e prazo levado de 10/01/2027 para 10/07/2027, seis meses a mais (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "EUA e China prorrogam a trégua comercial por seis meses, até 10/7/2027. https://diasinvestindo.com.br/noticias/2026-12-23-eua-e-china-prorrogam-tregua-comercial-por-seis-meses-ate-10-de-julho/",
+      "resultado": "falhou: ElevenLabs recusou a geração (geração gratuita ocupada; nada cobrado)"
+    },
+    {
+      "slug": "2026-12-23-sam-altman-propoe-agencia-federal-nos-eua-que-poderia-limitar-quao",
+      "n": 3,
+      "modo": "caricatura",
+      "pessoa": "Sam Altman",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Sam Altman, the OpenAI chief executive, with short tousled brown hair, large expressive green eyes, a youthful slim face and a serious, earnest, thoughtful expression, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a plain dark gray crewneck sweater, holding a glowing brain-shaped chip in one hand and a large adjustable ceiling gauge with a raised limit bar in the other. Left side: a classical government building with columns and a dome in stark white and black. Right side: minimalist white and yellow vector icons representing artificial intelligence safety and federal oversight: a shield with a checkmark, a neural network, a speedometer with a limit line, a balance scale and a padlock. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "alt": "Caricatura de Sam Altman, presidente-executivo da OpenAI, de suéter cinza, segurando um chip em forma de cérebro e um medidor com barra de limite, diante de um prédio de governo com cúpula e ícones de segurança da inteligência artificial (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Sam Altman, da OpenAI, propõe agência federal nos EUA para fiscalizar os modelos de IA mais potentes. https://diasinvestindo.com.br/noticias/2026-12-23-sam-altman-propoe-agencia-federal-nos-eua-que-poderia-limitar-quao/",
+      "resultado": "falhou: ElevenLabs recusou a geração (geração gratuita ocupada; nada cobrado)"
+    }
+  ]
+}
