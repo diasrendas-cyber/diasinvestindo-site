@@ -1,5 +1,5 @@
 {
-  "atualizado": "25/12/2026",
+  "atualizado": "26/12/2026",
   "ticker": {
     "selic": "13,75%",
     "ibov": "166.987",
@@ -9,6 +9,197 @@
     "data": "23/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "24/12/2026",
+      "publicado": "26/12/2026",
+      "titulo": "Bolsa Família passa a ser pago em quatro dias úteis por mês a partir de 2027, em vez de dez",
+      "resumo": "Portaria do Ministério do Desenvolvimento Social concentra o calendário do programa, com transição em janeiro e fevereiro e modelo definitivo a partir de março.",
+      "texto": [
+        "O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) publicou no Diário Oficial da União, nesta semana, a Portaria nº 1.243, que muda o calendário do Bolsa Família em 2027. Os pagamentos, hoje espalhados pelos últimos dez dias úteis de cada mês, passam a ser feitos em apenas quatro dias úteis seguidos. O programa atende cerca de 19 milhões de famílias, e a ordem de pagamento continua definida pelo último número do NIS de cada beneficiário.",
+        "Segundo o ministério, a mudança encurta o tempo de espera e dá às famílias acesso ao dinheiro num intervalo menor para atender às suas necessidades. Em janeiro e fevereiro haverá uma fase de transição, para adaptar os sistemas: no primeiro dia recebem os NIS terminados em 1, no segundo os terminados em 2, no terceiro os terminados em 3 e, no quarto dia, todos os demais finais, de 4 a 0. Pelo calendário divulgado, os pagamentos de janeiro vão de 18 a 21 de janeiro.",
+        "O modelo definitivo começa em março de 2027, com os finais agrupados de outra forma: 1 e 2 no primeiro dia, 3, 4 e 5 no segundo, 6, 7 e 8 no terceiro e 9 e 0 no quarto. A portaria entrou em vigor na data da publicação e permite que a secretaria responsável pelo programa ajuste as datas com o banco que faz os pagamentos. As famílias devem acompanhar o calendário pelo aplicativo do Bolsa Família e pelos canais oficiais do governo, já que a data de cada mês passa a depender do grupo do NIS."
+      ],
+      "analise": [
+        "Para quem recebe o benefício, a mudança mexe com o planejamento do mês mais do que com o valor: o dinheiro deixa de cair numa janela de dez dias e passa a chegar num bloco de quatro, o que pode antecipar o recebimento para parte das famílias e atrasá-lo para outras. Quem organiza contas fixas, como aluguel, luz e prestações, em torno da data atual deve conferir em qual dia cairá o seu final de NIS e, se for preciso, pedir a mudança do vencimento dessas contas, evitando multa e juros por alguns dias de diferença.",
+        "Os meses de janeiro e fevereiro são de transição, e as regras mudam de novo em março; por isso, vale anotar as datas de cada fase em vez de confiar no costume. Uma reserva pequena, mesmo de poucos reais por mês, ajuda a atravessar o intervalo entre um pagamento e outro sem recorrer ao cheque especial ou ao cartão. O artigo do site sobre para onde vai o seu dinheiro traz uma forma simples de montar esse orçamento mensal, e o texto sobre reserva de emergência mostra onde guardar a sobra com liquidez diária."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "planilha",
+        "titulo": "Dias de pagamento do Bolsa Família por mês",
+        "a": {
+          "rotulo": "Até 2026",
+          "valor": "10 dias úteis"
+        },
+        "b": {
+          "rotulo": "A partir de 2027",
+          "valor": "4 dias úteis",
+          "nota": "modelo definitivo em março"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/bolsa-familia-governo-divulga-calendario-de-pagamentos-em-2027-veja-datas"
+        },
+        {
+          "nome": "IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/calendario-bolsa-familia-2027-nis-valores"
+        },
+        {
+          "nome": "NSC Total",
+          "url": "https://www.nsctotal.com.br/economia/novo-calendario-do-bolsa-familia-muda-pagamentos-e-reduz-prazo-de-repasses-em-2027"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/pagamento-do-bolsa-familia-muda-em-2027-entenda-as-regras.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-26-1.png",
+        "alt": "Grade de dias mostra que o Bolsa Família, pago em 10 dias úteis por mês até 2026, passa a ser pago em 4 dias úteis em 2027, com transição em janeiro e fevereiro e modelo definitivo em março."
+      },
+      "slug": "2026-12-24-bolsa-familia-passa-a-ser-pago-em-quatro-dias-uteis-por-mes-a-partir"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "24/12/2026",
+      "publicado": "26/12/2026",
+      "titulo": "Trump diz que vai sancionar lei que restringe exportação de chips de IA para a China, apesar das críticas",
+      "resumo": "Em entrevista à NBC na véspera do Natal, o presidente dos EUA afirmou que não vai vetar o projeto aprovado por unanimidade no Congresso, embora tema efeitos sobre o comércio com Pequim.",
+      "texto": [
+        "O presidente dos Estados Unidos, Donald Trump, disse em entrevista por telefone à rede NBC, nesta quinta-feira, 24 de dezembro, que vai sancionar o projeto de lei que endurece as regras de exportação dos chips mais avançados de inteligência artificial para a China e outros países considerados adversários. O texto foi aprovado por unanimidade nas duas casas do Congresso. Trump afirmou que a lei pode causar muitos problemas, mas disse que não vai vetá-la e que a assinará assim que recebê-la.",
+        "Nos dias anteriores, o presidente havia sinalizado que poderia vetar a medida. Ao jornal Wall Street Journal, ele disse temer uma guerra comercial em larga escala e queda forte das ações do setor de chips. A preocupação central é a reação de Pequim, que pode responder com limites à venda de terras raras e de outros minerais críticos usados pela indústria americana, além de reduzir compras de produtos agrícolas dos Estados Unidos. O projeto também prevê mecanismos de localização para detectar o contrabando de chips.",
+        "A decisão chega um dia depois de Washington e Pequim anunciarem a prorrogação da trégua comercial por seis meses, até 10 de julho de 2027, o que indica que a relação econômica entre os dois países não corre risco imediato. Parlamentares democratas, que assumem o controle do Congresso no início de janeiro, já haviam dito que retomariam a proposta caso ela fosse vetada. O mercado acompanha agora a data da sanção, a resposta oficial da China e o efeito das novas regras sobre os resultados das fabricantes de chips."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, a notícia importa sobretudo por dois caminhos. O primeiro é a bolsa americana: as fabricantes de chips têm peso grande nos índices dos Estados Unidos e em fundos e ETFs de tecnologia vendidos aqui, e restrições a um mercado do tamanho da China costumam aumentar a oscilação dessas ações. O segundo é o comércio: se Pequim retaliar com limites a minerais críticos ou mudar suas compras agrícolas, preços de commodities exportadas pelo Brasil podem se mover, com efeito sobre empresas da bolsa brasileira e sobre o câmbio.",
+        "Para quem tem dinheiro em ativos no exterior, vale checar quanto da carteira está concentrado em poucas empresas de tecnologia, e não tomar decisões no calor da manchete: a sanção era esperada desde a aprovação unânime no Congresso. Os próximos sinais são a data da assinatura e a resposta oficial chinesa. Quem pensa em diversificar em dólar pode usar o Conversor de Moedas do site para acompanhar a cotação, lembrando que investir fora traz, além do risco da empresa, o risco do câmbio."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "tecnologia",
+        "titulo": "Chips de IA e a China"
+      },
+      "fontes": [
+        {
+          "nome": "CNN (via KRDO)",
+          "url": "https://krdo.com/news/2026/12/24/trump-says-hell-sign-bill-restricting-export-of-advanced-chips/"
+        },
+        {
+          "nome": "Just The News",
+          "url": "https://justthenews.com/politics-policy/all-things-trump/trump-says-hell-sign-chip-export-control-bill-despite-his-concerns/"
+        },
+        {
+          "nome": "Stock Titan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+        }
+      ],
+      "slug": "2026-12-24-trump-diz-que-vai-sancionar-lei-que-restringe-exportacao-de-chips-de",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-26-2-car.png",
+        "alt": "Caricatura de Donald Trump ao telefone, sério, com uma caneta sobre um documento em branco, diante de um prédio de governo e de ícones de microchip, cadeado e contêiner, sobre fundo vermelho (ilustração gerada com IA)"
+      }
+    },
+    {
+      "editoria": "Negócios",
+      "data": "23/12/2026",
+      "publicado": "26/12/2026",
+      "titulo": "Plataforma P-79 da Petrobras atinge 180 mil barris por dia em Búzios, dois meses antes do previsto",
+      "resumo": "Oitava plataforma em operação no maior campo do pré-sal chegou à capacidade máxima com a entrada do quarto poço produtor, pouco mais de sete meses após o início da produção.",
+      "texto": [
+        "A Petrobras informou que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, alcançou nesta quarta-feira, 23 de dezembro, a produção de 180 mil barris de petróleo por dia, sua capacidade máxima. A marca veio com a entrada em operação do quarto poço produtor ligado à unidade, pouco mais de sete meses depois do início da produção e cerca de dois meses antes do prazo previsto no plano de negócios da estatal. O campo fica a cerca de 180 quilômetros da costa do Rio de Janeiro.",
+        "A P-79 é a oitava plataforma em operação em Búzios, o maior campo do país em reservas e produção, descoberto em 2010 e operado pela Petrobras em parceria com as chinesas CNOOC e CNODC. Antes dela já produziam ali a P-74, a P-75, a P-76, a P-77, a P-78 e os navios Almirante Barroso e Almirante Tamandaré. O avanço rápido do pré-sal tem sustentado o crescimento da produção brasileira de petróleo e das receitas de exportação nos últimos anos.",
+        "O projeto prevê que Búzios chegue a 12 plataformas do tipo FPSO quando todas as fases estiverem prontas. A P-80, que chegou ao campo em dezembro, e a P-82, a caminho, devem começar a produzir em 2027; a P-83 está em construção, e a unidade da 12ª fase ainda está em licitação. Para a Petrobras, cada nova plataforma amplia a produção e o caixa, num momento em que o preço internacional do petróleo pesa sobre o resultado das petroleiras e sobre os royalties pagos a estados e municípios."
+      ],
+      "analise": [
+        "A produção maior do pré-sal afeta o bolso do leitor de forma indireta, mas concreta. Mais petróleo extraído significa mais exportações, que ajudam a trazer dólares ao país e podem contribuir para segurar o câmbio, e mais royalties e participações para a União, estados e municípios. Para quem tem ações da Petrobras ou fundos com peso na empresa, entregar uma plataforma antes do prazo reduz o risco de execução do plano de negócios, embora o lucro continue dependendo sobretudo do preço do barril e da política de dividendos.",
+        "É bom separar produção de preço: a gasolina e o diesel na bomba não caem porque uma plataforma nova começou a produzir, já que os preços seguem referências internacionais e a política comercial da estatal. Para acompanhar a história, vale olhar a entrada das próximas unidades previstas para 2027 e os relatórios trimestrais de produção. Quem investe em ações de uma única empresa deve lembrar que concentração aumenta o risco; o artigo do site sobre quanto juntar para viver de renda mostra por que a diversificação pesa no longo prazo."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "energia",
+        "titulo": "Plataformas em operação em Búzios",
+        "valor": 8,
+        "min": 0,
+        "max": 12,
+        "alvo": 12,
+        "rotulo_alvo": "12 previstas",
+        "rotulo": "P-79 é a 8ª",
+        "decimais": 0
+      },
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://cnnbrasil.com.br/infra/plataforma-p-79-alcanca-topo-de-producao-com-180-mil-barris-por-dia"
+        },
+        {
+          "nome": "Agência Brasil (via Acessa)",
+          "url": "https://www.acessa.com/economia/2026/12/346816-plataforma-p-79-atinge-topo-de-producao-diaria-de-180-mil-barris.html"
+        },
+        {
+          "nome": "Offshore Technology (via Yahoo Finanças)",
+          "url": "https://finance.yahoo.com/sectors/energy/articles/petrobras-starts-oil-output-b-092811938.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-26-3.png",
+        "alt": "Grade de 12 quadrados mostra as plataformas de Búzios: 7 já em operação, a P-79 em destaque como a 8ª, que chegou a 180 mil barris por dia em 23/12, e 4 previstas, com P-80 e P-82 em 2027."
+      },
+      "slug": "2026-12-23-plataforma-p-79-da-petrobras-atinge-180-mil-barris-por-dia-em-buzios"
+    },
+    {
+      "editoria": "Economia",
+      "data": "23/12/2026",
+      "publicado": "26/12/2026",
+      "titulo": "Governo conclui controle da doença de Newcastle em Santa Catarina e prepara retomada das exportações de aves",
+      "resumo": "Ministério da Agricultura encerrou as ações nos cinco focos em granjas de perus, sem sinal de disseminação em 3.811 inspeções, e vai comunicar o fim do evento à Organização Mundial de Saúde Animal.",
+      "texto": [
+        "O Ministério da Agricultura e Pecuária concluiu nesta quarta-feira, 23 de dezembro, as ações de controle e erradicação da doença de Newcastle em Santa Catarina. Foram cinco focos, todos em granjas comerciais de perus de corte, registrados entre outubro e novembro; o primeiro foi confirmado em 18 de outubro, em Nova Itaberaba. Na vigilância feita ao redor das granjas, os técnicos realizaram 3.811 inspeções clínicas, sendo 469 em estabelecimentos comerciais e 3.342 em criações de subsistência, sem encontrar sinais da doença.",
+        "Além das inspeções, mais de 270 amostras foram analisadas em laboratório, e o resultado indicou que a infecção ficou restrita às granjas atingidas, sem espalhamento para outras propriedades. A doença de Newcastle é uma enfermidade viral das aves que leva países compradores a impor restrições sanitárias ao produto brasileiro. Por isso, a resposta rápida das autoridades federais e do estado foi acompanhada de perto pelo setor, que tem em Santa Catarina um dos principais polos de produção e exportação de carne de aves do país.",
+        "O próximo passo é a comunicação oficial do fim do evento à Organização Mundial de Saúde Animal e aos parceiros comerciais, etapa necessária para a retirada das restrições que ainda restam às vendas externas. O ministério não informou um prazo para essa normalização. A vigilância nas criações continua, em conjunto com os órgãos estaduais de defesa agropecuária, para evitar novos casos e detectar cedo qualquer suspeita e para proteger a imagem sanitária do produto brasileiro no exterior."
+      ],
+      "analise": [
+        "Episódios sanitários como esse costumam afetar o bolso por dois lados. Quando países suspendem compras, parte da produção que iria para fora fica no mercado interno e pode baratear temporariamente carnes de aves; com a reabertura, esse efeito tende a se desfazer. Para quem acompanha a inflação de alimentos, que pesa bastante no orçamento das famílias, o encerramento dos focos reduz a incerteza, mas o preço final no mercado depende também de ração, clima e demanda externa.",
+        "Para quem investe, o fim do evento diminui o risco de novas suspensões para as empresas exportadoras de proteína animal, mas o que define a retomada é a resposta dos países compradores após a notificação à organização internacional. Vale acompanhar essas comunicações em vez de reagir a manchetes isoladas. Em casa, a lição é de orçamento: alimentos oscilam ao longo do ano, e uma margem no planejamento mensal, como mostra o artigo do site sobre para onde vai o seu dinheiro, evita que uma alta temporária vire dívida no cartão."
+      ],
+      "arte": {
+        "tipo": "rosca",
+        "tema": "emprego",
+        "titulo": "Inspeções clínicas sem sinal da doença",
+        "partes": [
+          {
+            "rotulo": "Criações de subsistência",
+            "valor": 3342
+          },
+          {
+            "rotulo": "Granjas comerciais",
+            "valor": 469
+          }
+        ],
+        "centro": "3.811"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Gov",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/mapa-conclui-acoes-de-controle-e-erradicacao-da-doenca-de-newcastle-em-santa-catarina"
+        },
+        {
+          "nome": "InfoMoney (Estadão Conteúdo)",
+          "url": "https://infomoney.com.br/economia/newcastle-governo-conclui-controle-da-doenca-em-sc-e-prepara-retomada-de-exportacoes"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/ministeria-da-agricultura-conclui-erradicacao-da-doenca-de-newcastle-em-santa-catarina/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-26-4.png",
+        "alt": "Linha do tempo de 66 dias, do primeiro foco de Newcastle confirmado em 18/10 à conclusão das ações em 23/12; 5 focos em granjas de perus e 3.811 inspeções sem sinal da doença."
+      },
+      "slug": "2026-12-23-governo-conclui-controle-da-doenca-de-newcastle-em-santa-catarina-e"
+    },
     {
       "editoria": "Economia",
       "data": "23/12/2026",
