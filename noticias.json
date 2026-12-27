@@ -1,5 +1,5 @@
 {
-  "atualizado": "26/12/2026",
+  "atualizado": "27/12/2026",
   "ticker": {
     "selic": "13,75%",
     "ibov": "166.987",
@@ -9,6 +9,218 @@
     "data": "23/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "25/12/2026",
+      "publicado": "27/12/2026",
+      "titulo": "Brasil fica em 10º entre as maiores economias do mundo, a cerca de US$ 12 bilhões da Itália",
+      "resumo": "Levantamento com o PIB em dólares de janeiro a setembro de 2026 põe o Brasil logo atrás da Itália, apesar da queda de 0,4% da economia no terceiro trimestre.",
+      "texto": [
+        "O Brasil terminou setembro como a décima maior economia do mundo, segundo levantamento do Valor Econômico divulgado na semana do Natal com o Produto Interno Bruto (PIB) nominal convertido em dólares, somado de janeiro a setembro de 2026. A economia brasileira chegou a US$ 1,977 trilhão no período, contra US$ 1,989 trilhão da Itália, nona colocada, uma diferença de cerca de US$ 12 bilhões. A Rússia aparece em oitavo, com US$ 2,130 trilhões, e o Canadá vem logo atrás do Brasil, em 11º, com US$ 1,842 trilhão. No topo seguem Estados Unidos, com US$ 24,297 trilhões, e China, com US$ 15,708 trilhões.",
+        "A posição foi mantida mesmo com a perda de ritmo da atividade. O IBGE informou que o PIB caiu 0,4% no terceiro trimestre em relação ao segundo, embora ainda tenha crescido 1,1% na comparação com o mesmo período de 2025. Rankings em dólar dependem muito do câmbio: quando o real se valoriza, o PIB brasileiro medido na moeda americana cresce mesmo sem aumento da produção, e o contrário também vale. Por isso a disputa com a Itália, que tem economia de tamanho parecido, pode mudar de um trimestre para o outro só pela variação da taxa de câmbio.",
+        "Nas projeções de outubro do Fundo Monetário Internacional (FMI), a Itália termina 2026 à frente do Brasil por cerca de US$ 47 bilhões, mas o país volta a subir no ano que vem e aparece em oitavo lugar em 2027, à frente de Itália e Rússia. O próximo dado oficial do PIB brasileiro, referente ao quarto trimestre, sai no primeiro trimestre de 2027 e vai mostrar se a queda foi pontual. Economistas acompanham o risco de recessão técnica, definida por dois trimestres seguidos de retração, que pesaria sobre emprego e renda no começo do ano."
+      ],
+      "analise": [
+        "Para o orçamento de casa, a posição no ranking diz pouco: ela mede o tamanho total da economia em dólares, não a renda de cada família, e pode subir só porque o real ficou mais forte. O dado que importa mais para o bolso é a queda de 0,4% no terceiro trimestre, porque atividade fraca costuma chegar depois ao mercado de trabalho, com menos contratações e reajustes menores. Quem depende de renda variável, comissões ou de um único emprego tem motivo para reforçar a reserva de emergência antes de assumir parcelas novas.",
+        "Daqui para a frente, vale acompanhar o PIB do quarto trimestre, o desemprego e o câmbio, que move tanto o ranking quanto o preço de importados e viagens. Com a Selic em 13,75%, a renda fixa pós-fixada continua remunerando bem a reserva enquanto o cenário se define, e o artigo do site sobre reserva de emergência ajuda a calcular quantos meses de gastos guardar. Para quem planeja despesas em dólar, o Conversor de Moedas do site mostra a cotação do dia e ajuda a medir o impacto de cada oscilação no orçamento."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "fiscal",
+        "titulo": "PIB nominal de jan. a set. de 2026 (US$ trilhões)",
+        "barras": [
+          {
+            "rotulo": "Rússia",
+            "valor": 2.13
+          },
+          {
+            "rotulo": "Itália",
+            "valor": 1.989
+          },
+          {
+            "rotulo": "Brasil",
+            "valor": 1.977,
+            "destaque": true
+          },
+          {
+            "rotulo": "Canadá",
+            "valor": 1.842
+          }
+        ],
+        "decimais": 3,
+        "prefixo": "US$ ",
+        "sufixo": " tri"
+      },
+      "fontes": [
+        {
+          "nome": "Portal N10 (levantamento do Valor Econômico)",
+          "url": "https://portaln10.com.br/economia/brasil-ranking-maiores-economias-mundo-pib-terceiro-trimestre-2026-361739/"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4376367/brasil-fica-perto-da-nona-posicao-entre-maiores-economias-do-mundo-no-3-trimestre"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/25/brasil-maiores-economias-mundo-terceiro/"
+        },
+        {
+          "nome": "TV Sim Brasil (dados do IBGE)",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/26/por-que-2026-recordes-opostos-economia-brasileira"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-27-1.png",
+        "alt": "Barras do PIB nominal em dólares de janeiro a setembro de 2026 mostram o Brasil em 10º lugar, com US$ 1,977 trilhão, cerca de US$ 12 bilhões atrás da Itália (US$ 1,989 trilhão), com Rússia em 8º e Canadá em 11º."
+      },
+      "slug": "2026-12-25-brasil-fica-em-10o-entre-as-maiores-economias-do-mundo-a-cerca-de-us"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "27/12/2026",
+      "publicado": "27/12/2026",
+      "titulo": "Lucro da indústria chinesa sobe 14,8% até novembro, mas alta perde força no mês",
+      "resumo": "Dado oficial da China mostra lucro das grandes indústrias 14,8% maior de janeiro a novembro, abaixo dos 16% acumulados até outubro, com alta de só 4,9% em novembro.",
+      "texto": [
+        "O lucro das grandes empresas industriais da China cresceu 14,8% de janeiro a novembro de 2026 em relação ao mesmo período do ano passado, informou neste domingo, 27 de dezembro, o Escritório Nacional de Estatísticas (NBS) do país. O ritmo ficou abaixo da alta de 16% acumulada até outubro. Só em novembro, o lucro subiu 4,9% na comparação anual. A pesquisa cobre as indústrias com receita anual de pelo menos 20 milhões de yuans.",
+        "O resultado do ano foi puxado por tecnologia e mineração. O lucro da indústria de alta tecnologia avançou 51,3% no acumulado, e o do setor de eletrônicos dobrou, segundo o órgão, com a demanda por chips de computação para inteligência artificial e por aparelhos inteligentes. A mineração teve alta de 38,3% e a indústria de transformação, de 16,4%, enquanto as empresas de eletricidade, gás e água registraram queda de 17,6%. A margem de lucro sobre a receita ficou em 5,68%.",
+        "A desaceleração de novembro reforça a leitura de que a demanda interna chinesa segue fraca, o que mantém a expectativa de novos estímulos do governo em 2027. O comportamento da indústria da China importa para o mundo todo, porque o país é o maior comprador de matérias-primas como minério de ferro e soja. Os próximos sinais virão, nas próximas semanas, das pesquisas de atividade industrial de dezembro e do PIB chinês do quarto trimestre, que vão indicar se a perda de ritmo continua."
+      ],
+      "analise": [
+        "A China é o principal destino das exportações brasileiras de minério de ferro, petróleo e soja, por isso a saúde da indústria chinesa chega ao bolso do brasileiro por caminhos indiretos: o resultado de empresas exportadoras, a entrada de dólares no país e, por tabela, o câmbio. Uma indústria chinesa que lucra menos tende a comprar com mais cautela, o que pode pesar sobre preços de commodities. Para quem tem ações ou fundos com peso em mineração e siderurgia, o dado ajuda a entender por que esses papéis oscilam com notícias de Pequim.",
+        "O ponto a observar é se a perda de fôlego de novembro vira tendência nos próximos meses ou se é compensada por estímulos do governo chinês. Para o investidor pessoa física, a lição prática é olhar a concentração da carteira: depender de poucos setores ligados a commodities aumenta a exposição a um único país comprador. Diversificar entre renda fixa, ações de setores diferentes e reserva em dólar, quando fizer sentido para o objetivo, reduz esse risco, e a Calculadora do Milhão do site ajuda a ver o efeito do tempo e dos aportes regulares no patrimônio."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "bolsa",
+        "titulo": "Lucro da indústria chinesa, alta anual acumulada",
+        "a": {
+          "rotulo": "Jan. a out.",
+          "valor": "+16,0%"
+        },
+        "b": {
+          "rotulo": "Jan. a nov.",
+          "valor": "+14,8%",
+          "nota": "só novembro: +4,9%"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "China Daily (Xinhua)",
+          "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b307088e4b03ebf851a494b.html"
+        },
+        {
+          "nome": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+        },
+        {
+          "nome": "Reuters (via WHBL)",
+          "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+        },
+        {
+          "nome": "NBS (Escritório Nacional de Estatísticas da China), jan.–out.",
+          "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261130_1965970.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-27-2.png",
+        "alt": "Gráfico de inclinação mostra o lucro acumulado da indústria chinesa desacelerando de alta de 16,0% até outubro para 14,8% até novembro de 2026, com crescimento de apenas 4,9% só em novembro."
+      },
+      "slug": "2026-12-27-lucro-da-industria-chinesa-sobe-14-8-ate-novembro-mas-alta-perde"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "24/12/2026",
+      "publicado": "27/12/2026",
+      "titulo": "Petróleo Brent fecha semana do Natal com alta de 0,9%, a US$ 90,80, entre ataques a navios e sinal de trégua",
+      "resumo": "Barril de referência internacional oscilou com a fala de Trump sobre o Irã e novos ataques a petroleiros no Golfo de Omã e terminou a semana pouco acima do nível anterior.",
+      "texto": [
+        "O petróleo Brent, referência para os preços no Brasil, encerrou a semana do Natal cotado a US$ 90,80 o barril, com alta acumulada de 0,9%. O último pregão foi na quinta-feira, 24 de dezembro, em sessão mais curta, e não houve negociação na sexta-feira de Natal. O petróleo americano WTI fechou a US$ 80,93, com queda de 0,44% no dia e de 0,4% na semana. Na quarta-feira, 23, as duas referências tinham recuado mais de 3% em um único dia.",
+        "A queda de quarta veio depois de o presidente dos Estados Unidos, Donald Trump, dizer que não havia plano imediato de novas ações militares contra o Irã, o que o mercado leu como sinal de menor tensão. Na quinta, porém, novos ataques a navios no Golfo de Omã e relatos de investidas dos houthis contra instalações de energia na Arábia Saudita voltaram a sustentar os preços. Os estoques comerciais de petróleo dos Estados Unidos subiram cerca de 800 mil barris, para 423,3 milhões, na semana encerrada em 18 de dezembro, contrariando a expectativa de queda e limitando a alta.",
+        "A região do Estreito de Ormuz, por onde passa grande parte do petróleo exportado pelo Golfo Pérsico, segue como o principal fator de risco para os preços em 2027. Com o mercado mais vazio no fim de ano, movimentos bruscos podem ocorrer com qualquer notícia sobre ataques ou negociações. No Brasil, a cotação internacional e o câmbio entram na conta da Petrobras para definir os preços da gasolina e do diesel nas refinarias, que chegam às bombas e ao frete."
+      ],
+      "analise": [
+        "O preço do petróleo chega ao orçamento das famílias por três caminhos: o combustível do carro, o frete embutido nos alimentos e as passagens aéreas. Com o Brent ao redor de US$ 90 e muito sensível a notícias de guerra, o mais prudente é não contar com gasolina mais barata no planejamento do começo de ano e reservar uma margem no item transporte. Para quem vai viajar nas férias, comprar passagens com antecedência e comparar preços ajuda a reduzir o efeito de uma alta repentina.",
+        "Daqui para a frente, os sinais a acompanhar são os ataques a navios perto de Ormuz, as conversas entre Estados Unidos e Irã e eventuais reajustes da Petrobras. Petróleo caro também pressiona a inflação, um dos fatores que o Banco Central pesa ao decidir a Selic, hoje em 13,75%; por isso a renda fixa atrelada à inflação, como os títulos do Tesouro IPCA+, é uma forma de proteger o poder de compra no longo prazo. O artigo do site sobre Tesouro Direto explica como esses títulos funcionam antes de qualquer decisão."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "energia",
+        "rotulo": "Petróleo Brent em 24/12 (US$ por barril)",
+        "valor": "US$ 90,80",
+        "variacao": "+0,9%",
+        "secundarios": [
+          {
+            "rotulo": "WTI",
+            "valor": "US$ 80,93",
+            "variacao": "-0,4%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "The National (com Reuters)",
+          "url": "https://thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks"
+        },
+        {
+          "nome": "The Nation (Tailândia)",
+          "url": "https://www.nationthailand.com/news/world/40075037"
+        },
+        {
+          "nome": "Bloomberg (via Energy Connects)",
+          "url": "https://energyconnects.com/news/oil/2026/december/oil-steady-with-vessel-attacks-and-pace-of-hormuz-flows-in-focus"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-27-3.png",
+        "alt": "Linha do tempo da semana do Natal mostra o Brent fechando a US$ 90,80 em 24/12, alta de 0,9% na semana, depois de Trump descartar ação imediata contra o Irã em 22/12, de queda de mais de 3% em 23/12 e de novos ataques a navios em 24/12."
+      },
+      "slug": "2026-12-24-petroleo-brent-fecha-semana-do-natal-com-alta-de-0-9-a-us-90-80-entre"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "21/12/2026",
+      "publicado": "27/12/2026",
+      "titulo": "BBVA proíbe clientes de passar senhas a agentes de IA e não responderá por erros dessas ferramentas",
+      "resumo": "Banco espanhol muda o contrato digital a partir de 24 de fevereiro de 2027, e bancos como HSBC e Wells Fargo também fixam regras para assistentes de inteligência artificial.",
+      "texto": [
+        "O banco espanhol BBVA vai mudar o contrato dos canais digitais e do aplicativo a partir de 24 de fevereiro de 2027 para tratar do uso de agentes de inteligência artificial de outras empresas, segundo comunicado enviado aos clientes e noticiado pela agência Europa Press. Pelo texto, senhas e chaves de acesso são pessoais e intransferíveis, inclusive para ferramentas, robôs e agentes de IA. Se o cliente compartilhar a senha com um desses sistemas, as operações feitas por ele passam a valer como se fossem do próprio cliente. O banco afirma que não será responsável por decisões, ações ou erros dos agentes de terceiros.",
+        "O BBVA não proíbe o uso dessas ferramentas, mas avisa que elas podem errar e que o cliente responde pelas consequências. O banco também poderá limitar, suspender ou interromper operações por segurança, prevenção de fraudes ou proteção de dados e senhas. Quem não concordar tem dois meses, a partir do aviso, para cancelar o contrato; sem manifestação, a mudança é considerada aceita. O movimento acompanha outros grandes bancos: o HSBC informou em 16 de dezembro que não permite que agentes de IA externos acessem contas ou façam transações, e o Wells Fargo passou a tratar, desde 24 de novembro, as operações feitas por agentes autorizados pelo cliente como iniciadas por ele.",
+        "A discussão ganhou força porque assistentes de IA já conseguem entrar em sites, preencher formulários e concluir compras em nome do usuário. Os bancos querem deixar claro quem paga a conta em caso de erro ou fraude, enquanto ainda não existem regras específicas para esse tipo de acesso. O BBVA indicou que pode, mais adiante, liberar o acesso de alguns modelos ou agentes de IA por canais próprios, sem dizer quais nem quando. A tendência é que outros bancos revisem seus contratos à medida que esses assistentes se popularizam."
+      ],
+      "analise": [
+        "A regra é espanhola, mas o recado vale para qualquer correntista: entregar a senha do banco a um assistente de inteligência artificial pode transferir para você toda a responsabilidade por uma transferência errada, um pagamento duplicado ou uma fraude. No Brasil, os bancos também tratam senha como pessoal e intransferível, e golpes que usam o acesso do próprio cliente costumam ser os mais difíceis de contestar. Na prática, o mais seguro hoje é usar a IA para organizar gastos e simular cenários, sem dar a ela o poder de movimentar a conta.",
+        "Vale acompanhar como os bancos brasileiros e o Banco Central vão tratar esses agentes, porque soluções oficiais de acesso, com permissões limitadas e registro de cada operação, devem surgir antes de qualquer liberação ampla. Até lá, alguns cuidados ajudam: não salvar senhas bancárias em ferramentas de terceiros, ativar alertas de movimentação no aplicativo e manter a reserva de emergência numa conta separada da que você usa no dia a dia. Assim, um eventual erro ou golpe atinge só uma parte do dinheiro, e o artigo do site sobre reserva de emergência mostra como organizar essa separação."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Senha do banco não é para robô"
+      },
+      "fontes": [
+        {
+          "nome": "Demócrata (Europa Press)",
+          "url": "https://www.democrata.es/en/economy/bbva-limits-in-its-contracts-liability-for-the-use-of-third-party-ai-agents/"
+        },
+        {
+          "nome": "Demócrata",
+          "url": "https://www.democrata.es/en/economy/bbva-client-responsibility-clause-artificial-intelligence-agents/"
+        },
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+        },
+        {
+          "nome": "The Paypers",
+          "url": "https://thepaypers.com/fintech/news/bbva-wells-fargo-and-hsbc-set-terms-for-third-party-ai-agent-access"
+        }
+      ],
+      "slug": "2026-12-21-bbva-proibe-clientes-de-passar-senhas-a-agentes-de-ia-e-nao",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-27-4-car.png",
+        "alt": "Caricatura de um robô assistente de inteligência artificial, com expressão de surpresa, sendo impedido de pegar uma grande chave dourada diante de um banco, sobre fundo roxo, ilustrando a regra do BBVA que proíbe clientes de passar senhas a agentes de IA (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "24/12/2026",

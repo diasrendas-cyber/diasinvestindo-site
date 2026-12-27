@@ -1,0 +1,17 @@
+{
+  "data": "2026-12-27",
+  "itens": [
+    {
+      "slug": "2026-12-21-bbva-proibe-clientes-de-passar-senhas-a-agentes-de-ia-e-nao",
+      "n": 4,
+      "modo": "objeto",
+      "pessoa": "agente de IA (robô assistente)",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of an anthropomorphic friendly AI assistant robot with big round expressive eyes, raised eyebrows and a sheepish, caught-off-guard grin, a glowing antenna and a small screen face, exaggerated oversized hands reaching out, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing no clothing and holding a large golden key with a padlock symbol that it is being stopped from taking, a big raised stop hand sign in front of it. Left side: a classical bank building facade with columns and a vault door in stark black and white. Right side: minimalist white and yellow vector icons representing bank account security and rules for AI agents, a shield, a padlock, a contract with a signature line, a smartphone banking app and a warning triangle, with a small crisp graphic badge reading \"BBVA\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um robô assistente de inteligência artificial, com expressão de surpresa, sendo impedido de pegar uma grande chave dourada diante de um banco, sobre fundo roxo, ilustrando a regra do BBVA que proíbe clientes de passar senhas a agentes de IA (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "BBVA vai proibir clientes de passar senhas a agentes de IA a partir de 24/2/2027 e não responderá por erros dessas ferramentas. https://diasinvestindo.com.br/noticias/2026-12-21-bbva-proibe-clientes-de-passar-senhas-a-agentes-de-ia-e-nao/",
+      "resultado": "ok: /assets/img/noticias/2026-12-27-4-car.png"
+    }
+  ]
+}
