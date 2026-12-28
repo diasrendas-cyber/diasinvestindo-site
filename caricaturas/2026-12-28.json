@@ -1,0 +1,30 @@
+{
+  "data": "2026-12-28",
+  "itens": [
+    {
+      "slug": "2026-12-28-eua-atacam-alvos-militares-em-cuba-e-futuros-das-bolsas-americanas",
+      "n": 1,
+      "modo": "objeto",
+      "pessoa": "monitor de cotações da bolsa",
+      "cor_fundo": "#D92323",
+      "prompt": "Stylized editorial caricature of an anthropomorphic stock market trading monitor with a worried face on its screen, wide anxious eyes, raised eyebrows and a nervous grimace, a jagged downward arrow line across its glass and small sweat drops flying off its frame, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid bright red background (#D92323), one single flat background color. Wearing no clothing and holding a small open umbrella over its head with one hand and a round protective shield with the other. Left side: a seaport harbor with a lighthouse and tall shipyard cranes in stark black and white. Right side: minimalist white and yellow vector icons representing nervous global markets, a falling arrow, an oil drop, a gold bar, a globe and a warning triangle. No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um monitor de cotações da bolsa com rosto preocupado, seta de queda na tela, guarda-chuva e escudo nas mãos, ao lado de um porto com guindastes e ícones de petróleo, ouro e globo, sobre fundo vermelho (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "EUA atacam alvos militares em Cuba, e os futuros das bolsas americanas recuam na madrugada. https://diasinvestindo.com.br/noticias/2026-12-28-eua-atacam-alvos-militares-em-cuba-e-futuros-das-bolsas-americanas/",
+      "resultado": "falhou: ElevenLabs recusou a geração (gerações gratuitas ocupadas; nada foi cobrado)"
+    },
+    {
+      "slug": "2026-12-27-trump-diz-que-nao-vai-assinar-a-lei-que-limita-chips-de-ia-para-a",
+      "n": 3,
+      "modo": "misto",
+      "pessoa": "Donald Trump",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Donald Trump, recognizable swept blond hair, squinting eyes and a firm pursed-lip expression of reluctant resolve, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a dark navy suit with a white shirt and a long red tie, holding a capped fountain pen held away from a blank unsigned document with an empty signature line. Left side: a classical domed government building with columns in stark white and black. Right side: minimalist white and yellow vector icons representing AI computer chips, a padlock, a shipping box and a globe. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2026-12-28-3.png",
+      "alt": "Caricatura de Donald Trump segurando uma caneta longe de um documento sem assinatura, ao lado de uma linha do tempo: Senado aprova a lei de chips por unanimidade em 20/12, Câmara por 331 a 0 em 21/12, Trump diz em 27/12 que não assina nem veta, e o texto vira lei em janeiro (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Trump diz que não vai assinar a lei que limita chips de IA para a China, mas deixa o texto virar lei. https://diasinvestindo.com.br/noticias/2026-12-27-trump-diz-que-nao-vai-assinar-a-lei-que-limita-chips-de-ia-para-a/",
+      "resultado": "falhou: ElevenLabs recusou a geração (gerações gratuitas ocupadas; nada foi cobrado)"
+    }
+  ]
+}
