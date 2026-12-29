@@ -1,14 +1,236 @@
 {
-  "atualizado": "28/12/2026",
+  "atualizado": "29/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "166.987",
-    "ibovVar": "+0,63%",
-    "dolar": "R$ 5,648",
-    "dolarVar": "-0,10%",
-    "data": "23/12/2026"
+    "ibov": "166.997",
+    "ibovVar": "+0,01%",
+    "dolar": "R$ 5,680",
+    "dolarVar": "+0,57%",
+    "data": "28/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Juros",
+      "data": "28/12/2026",
+      "publicado": "29/12/2026",
+      "titulo": "Último Focus de 2026 eleva a inflação esperada do ano a 5,21%, acima do teto da meta",
+      "resumo": "O mercado voltou a elevar a projeção do IPCA de 2026 e manteve em 12,75% a Selic esperada para o fim de 2027.",
+      "texto": [
+        "O Boletim Focus divulgado pelo Banco Central nesta segunda-feira, 28 de dezembro, o último de 2026, elevou a mediana da projeção do IPCA deste ano de 5,20% para 5,21%. Há quatro semanas, a estimativa estava em 5,17%. Para 2027, a inflação esperada ficou estável em 5,38%, e para 2028 subiu de 4,07% para 4,10%. No crescimento, a projeção do PIB de 2026 caiu de 1,69% para 1,67%, enquanto a de 2027 seguiu em 0,60%.",
+        "O número de 2026 fica 0,71 ponto percentual acima do teto da meta de inflação, que tem centro de 3% e tolerância de 1,5 ponto para cima ou para baixo, ou seja, limite de 4,5%. Na semana passada, a prévia da inflação de dezembro, o IPCA-15, já havia fechado o ano em 5,08%, também acima do teto. Com a Selic em 13,75% ao ano, nível mantido pelo Copom em 9 de dezembro, os economistas consultados esperam que os juros caiam devagar: a mediana para o fim de 2027 ficou em 12,75%, e a de 2028, em 11%.",
+        "Para o câmbio, o boletim manteve o dólar em R$ 5,68 no fim de 2026 e em R$ 5,55 no fim de 2027. O próximo dado relevante é o IPCA fechado de dezembro, que o IBGE divulga em janeiro e vai mostrar a inflação oficial do ano. Até lá, o mercado também acompanha os sinais do Banco Central sobre o ritmo de corte dos juros no primeiro Copom de 2027."
+      ],
+      "analise": [
+        "Inflação acima de 5% ao ano corrói o poder de compra de quem deixa dinheiro parado na conta ou na poupança com rendimento abaixo disso. Ao mesmo tempo, ela é o motivo de a Selic seguir em 13,75%: com juros altos por mais tempo, a renda fixa pós-fixada continua pagando bem, mas o crédito também segue caro. Para o orçamento de 2027, vale considerar que preços de serviços, aluguel e mensalidades tendem a ser reajustados por índices que rodam acima da meta, e planejar esses aumentos com antecedência em vez de descobrir no boleto.",
+        "Daqui para a frente, o ponto a acompanhar é a distância entre a inflação esperada e o teto, porque ela define o ritmo de corte dos juros ao longo de 2027. Quem monta a reserva de emergência pode comparar o rendimento líquido da aplicação com uma inflação na casa de 5%: o objetivo é que o dinheiro guardado não perca valor real. Para metas de longo prazo, a Calculadora do Milhão e o Simulador de Aposentadoria do site ajudam a testar cenários com juros reais diferentes, e o artigo sobre o Tesouro Direto explica como funcionam os títulos atrelados ao IPCA."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "inflacao",
+        "titulo": "IPCA esperado para 2026 (Focus)",
+        "valor": 5.21,
+        "min": 0,
+        "max": 6,
+        "faixa_min": 1.5,
+        "faixa_max": 4.5,
+        "alvo": 3,
+        "rotulo_alvo": "Meta 3%",
+        "rotulo_faixa": "faixa da meta",
+        "rotulo": "5,21%",
+        "sufixo": "%",
+        "decimais": 2
+      },
+      "fontes": [
+        {
+          "nome": "ISTOÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/boletim-focus-ipca-pib-selic-dolar-28-12-2026"
+        },
+        {
+          "nome": "WSCOM",
+          "url": "https://wscom.com.br/economia/2026/12/28/boletim-focus-mercado-eleva-projecao-do-ipca-de-2026-para-521-e-mantem-selic-em-1275-para-2027/"
+        },
+        {
+          "nome": "Sago Investimentos",
+          "url": "https://www.sagoinvestimentos.com.br/post/ultimo-focus-2026-ipca-521-projecao-2028-410"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-29-1.png",
+        "alt": "Faixa da meta de inflação com o IPCA esperado para 2026 no Boletim Focus de 28/12: 5,21%, 0,71 ponto acima do teto de 4,5%; há quatro semanas a projeção era 5,17% e na semana anterior, 5,20%."
+      },
+      "slug": "2026-12-28-ultimo-focus-de-2026-eleva-a-inflacao-esperada-do-ano-a-5-21-acima-do"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "28/12/2026",
+      "publicado": "29/12/2026",
+      "titulo": "Ibovespa fica estável em 166.997 pontos e dólar sobe 0,57%, a R$ 5,680, após ataque dos EUA a Cuba",
+      "resumo": "No primeiro pregão depois do Natal, a bolsa resistiu à tensão geopolítica, mas o dólar avançou e o índice acumula queda de 6,36% em dezembro.",
+      "texto": [
+        "O Ibovespa fechou a segunda-feira, 28 de dezembro, com alta de 0,01%, aos 166.997 pontos, praticamente no mesmo nível do pregão de 23 de dezembro. Ao longo do dia, o índice chegou a cair até a mínima de 165.166 pontos. O dólar comercial terminou em alta de 0,57%, cotado a R$ 5,680 na venda. Entre as ações, o destaque foi o Magazine Luiza, que disparou 12,39%, enquanto Natura, Hapvida, MRV e Localiza ficaram entre as maiores quedas.",
+        "O dia começou sob o impacto do ataque militar dos Estados Unidos a instalações em Havana, anunciado pelo presidente Donald Trump na madrugada. Investidores reagiram buscando proteção no dólar, movimento comum em momentos de tensão geopolítica. O petróleo chegou a subir logo depois do ataque, mas devolveu a alta ao longo do dia, já que Cuba tem peso pequeno no mercado mundial de petróleo. Pesou ainda a lei americana que restringe a venda de chips de inteligência artificial para a China, que Trump disse que vai deixar entrar em vigor sem a sua assinatura.",
+        "Com o resultado, o Ibovespa acumula queda de 6,36% em dezembro em relação ao fechamento de novembro, de 178.348 pontos. A B3 tem pregões só até quarta-feira, 30 de dezembro, e fica fechada em 31 de dezembro e 1º de janeiro, voltando a operar em 4 de janeiro. Nesta terça, o mercado acompanha a taxa de desemprego do IBGE e os dados das contas públicas, além dos desdobramentos da crise entre Estados Unidos e Cuba."
+      ],
+      "analise": [
+        "Dias como este mostram por que o susto de uma manchete nem sempre vira perda no fim do pregão: a bolsa caiu de manhã e fechou estável. Para quem investe em ações por anos, a oscilação de um dia pesa pouco; o que importa é se o investimento cabe no prazo e no perfil de risco. Já a alta do dólar afeta mais diretamente quem tem compras ou viagens em moeda estrangeira programadas, e quem paga contas atreladas ao câmbio, como produtos importados e algumas assinaturas.",
+        "Para acompanhar, vale observar se a tensão entre Estados Unidos e Cuba se espalha para o petróleo e para outras regiões, o que afetaria o câmbio e a inflação no Brasil. Quem precisa de dólar em 2027 pode dividir a compra em várias datas, em vez de concentrar tudo num dia de nervosismo, e usar o Conversor de Moedas do site para conferir o valor de referência do Banco Central. Na renda variável, a queda acumulada no mês não é, por si só, sinal de compra nem de venda: o ponto de partida é ter a reserva de emergência montada fora da bolsa."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "bolsa",
+        "titulo": "Ibovespa em dezembro",
+        "decimais": 0,
+        "rotular": false,
+        "destaque": "28/12: +0,01%",
+        "pontos": [
+          [
+            "30/11",
+            178348
+          ],
+          [
+            "04/12",
+            170284
+          ],
+          [
+            "11/12",
+            165174
+          ],
+          [
+            "15/12",
+            162466
+          ],
+          [
+            "21/12",
+            167388
+          ],
+          [
+            "23/12",
+            166987
+          ],
+          [
+            "28/12",
+            166997
+          ]
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-28-12-2026"
+        },
+        {
+          "nome": "Dourados News (G1)",
+          "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/28/dolar-fecha-em-alta-a-r-567-apos-ataque-dos-eua-a-cuba-ibovespa-sobe.html"
+        },
+        {
+          "nome": "Floresta Notícias (Estadão Conteúdo)",
+          "url": "https://www.florestanoticias.com/2026/12/29/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/ibovespa-hoje-29-12-2026/"
+        },
+        {
+          "nome": "Reuters (GV Wire)",
+          "url": "https://gvwire.com/2026/12/28/oil-prices-edge-lower-shaking-off-us-strike-on-cuba/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-29-2.png",
+        "alt": "Linha do Ibovespa no fechamento de 30/11 a 28/12/2026: no dia do ataque dos EUA a Cuba o índice fica estável, +0,01%, a 166.997 pontos, mas acumula queda de 6,36% ante os 178.348 do fim de novembro; o dólar subiu 0,57%."
+      },
+      "slug": "2026-12-28-ibovespa-fica-estavel-em-166-997-pontos-e-dolar-sobe-0-57-a-r-5-680"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "28/12/2026",
+      "publicado": "29/12/2026",
+      "titulo": "Ação do Magazine Luiza dispara 12,39% com notícia de que a chinesa JD.com negocia fatia na empresa",
+      "resumo": "Segundo o Valor Econômico, a gigante chinesa do comércio eletrônico conversa sobre uma participação minoritária na varejista, que não comentou o assunto.",
+      "texto": [
+        "As ações do Magazine Luiza (MGLU3) subiram 12,39% na segunda-feira, 28 de dezembro, e fecharam cotadas a R$ 10,07, a maior alta do Ibovespa no dia. O salto veio depois de o jornal Valor Econômico informar que a chinesa JD.com, uma das maiores empresas de comércio eletrônico da China, está em negociação para comprar uma participação minoritária na varejista brasileira. Não foram divulgados o tamanho da fatia, o preço nem se haveria entrada de dinheiro novo na empresa.",
+        "Procurado, o Magazine Luiza disse que não vai se pronunciar sobre a possibilidade de acordo, e até o fechamento desta edição não havia comunicado oficial ao mercado sobre o tema. No início de dezembro, os acionistas da varejista aprovaram a retirada do estatuto da chamada pílula de veneno, cláusula que obrigava quem comprasse uma fatia relevante a fazer oferta por todas as ações. Analistas viram na mudança um passo que facilita a entrada de um sócio estratégico. A JD.com vem ampliando a presença fora da China, inclusive com aquisições no varejo europeu.",
+        "A negociação, se confirmada, pode dar ao Magazine Luiza acesso a capital, tecnologia e logística de um grande grupo internacional, numa fase de juros altos que encarece o crédito e pesa sobre o varejo. Nada garante, porém, que as conversas resultem em acordo. Investidores agora aguardam um eventual fato relevante da companhia, que, pelas regras da CVM, precisa informar o mercado quando uma negociação desse porte avança ou vaza e mexe com o preço das ações."
+      ],
+      "analise": [
+        "Uma alta de dois dígitos em um único dia, puxada por uma notícia ainda não confirmada, é exemplo clássico de como o preço de uma ação reage a expectativas. Se a negociação não avançar, parte do ganho pode sumir tão rápido quanto apareceu. Para o pequeno investidor, a lição é separar o fato confirmado (a alta de 12,39%) da hipótese (o acordo com a JD.com) e lembrar que comprar uma ação depois de um salto desses é apostar que a notícia vai se confirmar nas melhores condições.",
+        "O que acompanhar daqui para a frente é um comunicado oficial da companhia à CVM, com os termos de uma eventual operação: tamanho da fatia, preço e se haverá dinheiro novo no caixa. Para quem já tem a ação, vale revisar se o peso dela na carteira continua adequado depois da oscilação; para quem não tem, o ponto de partida é a diversificação, sem concentrar o patrimônio numa única empresa. Nenhuma notícia isolada deve substituir o plano de investimento, e a reserva de emergência fica sempre fora da renda variável."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "bolsa",
+        "titulo": "Ação MGLU3 no fechamento",
+        "a": {
+          "rotulo": "23/12",
+          "valor": "R$ 8,96"
+        },
+        "b": {
+          "rotulo": "28/12",
+          "valor": "R$ 10,07",
+          "nota": "após notícia sobre a JD.com"
+        },
+        "variacao": "+12,39%"
+      },
+      "fontes": [
+        {
+          "nome": "Investing.com",
+          "url": "https://br.investing.com/news/stock-market-news/acoes-da-magazine-luiza-sobem-com-rumores-de-participacao-da-jdcom-2161843"
+        },
+        {
+          "nome": "Agenda do Poder",
+          "url": "https://agendadopoder.com.br/magazine-luiza-sobe-1239-na-bolsa-com-noticia-de-possivel-acordo-com-chinesa-jd-com/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-28-12-2026"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-29-3.png",
+        "alt": "Gráfico de inclinação da ação MGLU3: de R$ 8,96 no fechamento de 23/12 para R$ 10,07 em 28/12/2026, alta de 12,39%, a maior do Ibovespa no dia, após notícia de negociação com a JD.com."
+      },
+      "slug": "2026-12-28-acao-do-magazine-luiza-dispara-12-39-com-noticia-de-que-a-chinesa-jd"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "28/12/2026",
+      "publicado": "29/12/2026",
+      "titulo": "China envia ao Legislativo seu primeiro projeto de lei nacional de inteligência artificial, com 81 artigos",
+      "resumo": "O texto prevê regras por níveis de risco, normas especiais para a chamada IA-chave e responsabilidade legal por falhas de segurança.",
+      "texto": [
+        "A China apresentou em 28 de dezembro ao Comitê Permanente da Assembleia Popular Nacional, o principal órgão legislativo do país, o primeiro projeto de uma lei nacional de inteligência artificial. O texto tem 81 artigos divididos em seis capítulos e começou a ser analisado na sessão do comitê que vai de 28 a 31 de dezembro, em Pequim. A íntegra ainda não foi publicada: o que se conhece é a síntese divulgada pela agência estatal Xinhua.",
+        "Segundo esse resumo, a proposta cria uma governança da IA por níveis e categorias, com regras específicas para sistemas considerados de IA-chave, e prevê punição para quem descumprir obrigações de segurança ou causar riscos graves com a tecnologia. O texto também fala em estimular a inovação em toda a cadeia produtiva, em avaliar o impacto social da IA e em defender regras globais de governança que chama de justas e inclusivas. O movimento acontece em meio à disputa tecnológica com os Estados Unidos, que acabam de aprovar uma lei para restringir a venda de chips avançados de IA para empresas chinesas.",
+        "Por ser uma primeira leitura, o projeto ainda não tem efeito jurídico. Na China, as propostas costumam passar por três leituras antes da votação final, e o texto pode mudar no caminho. O próximo ponto a observar é se o governo vai abrir a íntegra para consulta pública depois do fim da sessão. Se aprovada, a lei se somará às regras da União Europeia e criará mais um conjunto de exigências para as empresas que desenvolvem e usam inteligência artificial no mundo."
+      ],
+      "analise": [
+        "Para quem investe, a notícia ajuda a entender que a inteligência artificial deixou de ser só um tema de tecnologia e virou assunto de Estado nas duas maiores economias do mundo. Leis mais rígidas e a disputa por chips podem afetar custos, prazos e mercados de empresas do setor, e isso chega ao investidor brasileiro por fundos de ações globais, BDRs e ETFs de tecnologia. Quanto mais concentrada em poucas empresas de IA estiver a carteira, maior a exposição a mudanças regulatórias como essa.",
+        "Daqui para a frente, vale acompanhar a publicação do texto completo e as próximas leituras do projeto, além da reação de Pequim à lei americana de chips. Para o dia a dia, a tendência de regras mais claras sobre responsabilidade por erros de IA também importa para quem usa assistentes e agentes em bancos e aplicativos: nenhuma lei substitui o cuidado de não entregar senhas a ferramentas automáticas. Quem quer ter tecnologia na carteira pode fazê-lo de forma diversificada, sem trocar um plano de longo prazo por uma aposta num único tema."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "China entra na corrida das leis de IA"
+      },
+      "fontes": [
+        {
+          "nome": "N Globe (síntese da Xinhua)",
+          "url": "https://nglobenews.com/en/article/china-draft-ai-law-first-reading-npc-81-articles-2026-12-28"
+        },
+        {
+          "nome": "Resultsense (Reuters e Xinhua)",
+          "url": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+        },
+        {
+          "nome": "The Bay Area Brief",
+          "url": "https://thebayareabrief.com/articles/china-submits-draft-artificial-intelligence-law-top-legislature-first-review-dec-28-2026"
+        }
+      ],
+      "slug": "2026-12-28-china-envia-ao-legislativo-seu-primeiro-projeto-de-lei-nacional-de",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-29-4-car.png",
+        "alt": "Caricatura de um robô de inteligência artificial com rosto de tela e expressão atenta, segurando um grosso livro de leis aberto diante de um plenário legislativo, com ícones de martelo, balança e chip, sobre fundo roxo (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Mercados",
       "data": "28/12/2026",
