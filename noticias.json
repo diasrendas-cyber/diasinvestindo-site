@@ -1,14 +1,215 @@
 {
-  "atualizado": "29/12/2026",
+  "atualizado": "30/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "166.997",
-    "ibovVar": "+0,01%",
-    "dolar": "R$ 5,680",
-    "dolarVar": "+0,57%",
-    "data": "28/12/2026"
+    "ibov": "168.225",
+    "ibovVar": "+0,74%",
+    "dolar": "R$ 5,678",
+    "dolarVar": "-0,03%",
+    "data": "29/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "29/12/2026",
+      "publicado": "30/12/2026",
+      "titulo": "Desemprego cai a 5,0% no trimestre até novembro, o menor nível da série do IBGE",
+      "resumo": "A taxa de desocupação recuou de 5,3% para 5,0% em três meses, com recorde de pessoas ocupadas e de renda média do trabalho.",
+      "texto": [
+        "O IBGE informou nesta terça-feira (29) que a taxa de desemprego ficou em 5,0% no trimestre de setembro a novembro de 2026, o menor patamar da Pnad Contínua, iniciada em 2012. No trimestre encerrado em agosto, a taxa estava em 5,3%, e no mesmo período de 2025 havia ficado em 5,2%, diferença que o instituto classifica como estabilidade. O país tinha 5,5 milhões de pessoas procurando trabalho, 279 mil a menos do que no trimestre anterior. Já o número de ocupados chegou a 103,8 milhões, também recorde.",
+        "A queda veio acompanhada de renda maior. O rendimento médio real habitual chegou a R$ 3.843, o mais alto da série, com alta de 2,8% em um ano, e a massa de rendimentos somou R$ 394,0 bilhões, outro recorde. A informalidade ficou em 37,4% dos ocupados, pouco abaixo dos 37,5% do trimestre anterior. Nem todos os setores contrataram: a agropecuária perdeu 202 mil vagas e a indústria, 245 mil, no trimestre, enquanto transporte, armazenagem e correio foi o destaque de alta no ano.",
+        "O resultado veio em linha com o esperado pelo mercado e reforça a leitura de um mercado de trabalho apertado, mesmo com a Selic em 13,75% ao ano. Para o Banco Central, emprego firme e renda em alta sustentam o consumo e podem manter pressionados os preços de serviços, o que pesa nas decisões do Copom de 2027. O próximo termômetro é o Caged de novembro, com os dados de emprego com carteira assinada, que o Ministério do Trabalho divulga nos próximos dias."
+      ],
+      "analise": [
+        "Desemprego na mínima e renda em alta são boa notícia para quem depende do salário: a chance de perder o emprego diminui e fica mais fácil negociar reajuste ou trocar de vaga. Mas a mesma força do mercado de trabalho ajuda a explicar por que os juros seguem altos. Para o orçamento, isso significa crédito ainda caro, cartão rotativo e cheque especial pesando muito, e, do outro lado, renda fixa pagando bem para quem consegue guardar uma parte do que ganha.",
+        "O momento é bom para reforçar a reserva de emergência enquanto a renda está firme, já que o emprego costuma piorar quando os juros finalmente fazem efeito sobre a economia. Quem tem dívidas caras pode usar a folga para quitá-las antes de pensar em investir. Para dar destino ao dinheiro guardado, vale rever o artigo sobre reserva de emergência e testar diferentes valores de aporte mensal na Calculadora do Milhão, sempre sem comprometer as contas do mês."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "emprego",
+        "rotulo": "Desemprego no trimestre até novembro",
+        "valor": "5,0%",
+        "variacao": "-0,3 p.p.",
+        "secundarios": [
+          {
+            "rotulo": "Renda média real",
+            "valor": "R$ 3.843",
+            "variacao": "+2,8%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "WSCOM",
+          "url": "https://wscom.com.br/economia/2026/12/29/desemprego-cai-para-5-no-trimestre-ate-novembro-e-atinge-menor-nivel-da-historia-diz-ibge/"
+        },
+        {
+          "nome": "O Povo (Agência Estado)",
+          "url": "https://mais.opovo.com.br/jornal/economia/2026/12/30/taxa-de-desemprego-no-trimestre-ate-novembro-e-a-menor-da-serie-historica-mostra-ibge.html"
+        },
+        {
+          "nome": "Melhor Investimento",
+          "url": "https://melhorinvestimento.net/noticias/taxa-de-desemprego-novembro-2026"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-30-1.png",
+        "alt": "Gráfico de inclinação: a taxa de desemprego caiu de 5,3% no trimestre até agosto para 5,0% no trimestre até novembro de 2026, menos 0,3 ponto percentual, a menor desde 2012; 103,8 milhões de ocupados e renda média de R$ 3.843."
+      },
+      "slug": "2026-12-29-desemprego-cai-a-5-0-no-trimestre-ate-novembro-o-menor-nivel-da-serie"
+    },
+    {
+      "editoria": "Economia",
+      "data": "29/12/2026",
+      "publicado": "30/12/2026",
+      "titulo": "IGP-M sobe 0,43% em dezembro e fecha 2026 com alta de 6,73%, referência para aluguéis",
+      "resumo": "Depois da deflação de 1,05% em 2025, o índice usado em muitos contratos de aluguel encerra o ano com alta de 6,73%.",
+      "texto": [
+        "O Índice Geral de Preços do Mercado (IGP-M), calculado pela Fundação Getulio Vargas, subiu 0,43% em dezembro, depois de alta de 1,24% em novembro e de 1,47% em outubro, informou a FGV nesta terça-feira (29). Com o resultado, o índice fechou 2026 com alta acumulada de 6,73%. Em 2025, o IGP-M havia registrado deflação de 1,05%. O resultado de dezembro ficou um pouco acima das projeções de analistas consultados por agências de notícias.",
+        "A desaceleração em dezembro veio dos preços no atacado. O Índice de Preços ao Produtor Amplo (IPA) subiu 0,37%, ante 1,62% em novembro, puxado pela queda das matérias-primas brutas, como suínos, leite in natura e laranja. Em sentido contrário, o Índice de Preços ao Consumidor (IPC) acelerou de 0,39% para 0,74%, com energia elétrica, passagens aéreas e alguns alimentos. O Índice Nacional de Custo da Construção (INCC) subiu 0,22%. No ano, foram os preços ao produtor que mais pressionaram o indicador.",
+        "O IGP-M é o índice mais usado para corrigir contratos de aluguel residencial e comercial, além de algumas tarifas. Contratos com aniversário em janeiro que usam o indicador devem ter reajuste próximo de 6,73%, que corresponde à variação de 12 meses até dezembro. A alta contrasta com 2025, quando muitos inquilinos tiveram o valor mantido ou reduzido. Inquilino e proprietário podem negociar outro índice, como o IPCA, se ambos concordarem."
+      ],
+      "analise": [
+        "Para quem paga aluguel corrigido pelo IGP-M, a conta muda já no próximo aniversário do contrato. Num aluguel de R$ 2.000, a correção de 6,73% leva a parcela para R$ 2.134,60, R$ 134,60 a mais por mês, ou cerca de R$ 1.615 em um ano. É uma despesa fixa que cresce acima do que muita gente recebe de reajuste salarial, por isso vale refazer o orçamento antes de a nova cobrança chegar, e não depois.",
+        "Antes do reajuste, compensa verificar no contrato qual índice e qual mês servem de base e conversar com o proprietário: negociar um percentual menor ou a troca pelo IPCA é comum quando o inquilino é bom pagador. Para o proprietário, a correção maior recompõe a renda do imóvel depois de um ano de deflação. Em qualquer dos lados, o artigo sobre reserva de emergência ajuda a dimensionar quantos meses de aluguel deixar guardados para absorver aumentos como este."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "inflacao",
+        "titulo": "IGP-M mensal (%)",
+        "barras": [
+          {
+            "rotulo": "Out",
+            "valor": 1.47
+          },
+          {
+            "rotulo": "Nov",
+            "valor": 1.24
+          },
+          {
+            "rotulo": "Dez",
+            "valor": 0.43,
+            "destaque": true
+          }
+        ],
+        "sufixo": "%",
+        "decimais": 2,
+        "nota": "No ano de 2026: +6,73%"
+      },
+      "fontes": [
+        {
+          "nome": "O Povo (Agência Estado)",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/igp-m-sobe-043-em-dezembro-e-encerra-2026-com-alta-acumulada-de-673.html"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/igp-m-dezembro-alta-043-acumula-673-no-ano-fgv/"
+        },
+        {
+          "nome": "FGV Ibre",
+          "url": "https://portalibre.fgv.br/noticias/igp-m-sobe-043-em-dezembro"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-30-2.png",
+        "alt": "Gráfico de duas barras: o IGP-M passou de deflação de 1,05% em 2025 para alta de 6,73% em 2026; um aluguel de R$ 2.000 corrigido pelo índice vai a R$ 2.134,60, R$ 134,60 a mais por mês."
+      },
+      "slug": "2026-12-29-igp-m-sobe-0-43-em-dezembro-e-fecha-2026-com-alta-de-6-73-referencia"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "29/12/2026",
+      "publicado": "30/12/2026",
+      "titulo": "Magazine Luiza nega negociação com a JD.com, e ação apaga a alta de 12,39% da véspera",
+      "resumo": "Um dia depois de disparar com a notícia de que a chinesa JD.com negociava uma fatia, a ação do Magalu teve a maior queda do Ibovespa.",
+      "texto": [
+        "O Magazine Luiza divulgou na manhã desta terça-feira (29) um comunicado ao mercado afirmando que não há acordo nem documento vinculante com a chinesa JD.com e que, neste momento, não há tratativas em andamento. Os acionistas controladores disseram que não têm intenção de vender o controle da empresa. Na véspera, a ação MGLU3 havia subido 12,39%, a R$ 10,07, depois de o jornal Valor Econômico publicar que a JD.com negociava a compra de uma participação minoritária. Por volta das 11h30 de terça, os papéis caíam 10,23%, a R$ 9,04, e terminaram o pregão como a maior queda do Ibovespa, abaixo do preço anterior à notícia.",
+        "A especulação ganhou força porque, em assembleia no início de dezembro, os acionistas aprovaram a retirada da chamada pílula de veneno do estatuto, regra que obrigava quem comprasse uma fatia relevante a fazer oferta pelas demais ações. A reportagem original citava bancos de investimento assessorando as duas partes. No comunicado, o Magalu também afirmou que avalia de forma recorrente oportunidades com potenciais investidores, o que deixa aberta a possibilidade de outros movimentos no futuro, sem nenhum negócio concreto em curso.",
+        "O vaivém de dois dias mostra como ações de varejo com histórico de forte desvalorização reagem de forma intensa a rumores de compra. Para os próximos pregões, o mercado deve acompanhar se surgem novos comunicados da empresa ou dos citados na reportagem e como o papel se comporta sem o prêmio da possível venda. A B3 tem pregão até esta quarta-feira (30) e volta a abrir só em 4 de janeiro."
+      ],
+      "analise": [
+        "O episódio é uma lição prática sobre investir com base em notícia de bastidor. Quem comprou a ação no embalo da alta de segunda pagou um preço que já embutia um negócio que a própria empresa disse não existir, e perdeu o ganho em poucas horas. Rumores de compra mexem com os preços mais rápido do que o pequeno investidor consegue reagir, e o comunicado oficial da companhia, que é o documento com valor legal, pode virar o jogo no dia seguinte.",
+        "Para quem tem ou pensa em ter ações, a pergunta útil não é se haverá um sócio estrangeiro, e sim se o negócio faz sentido mesmo sem ele. Vale olhar o peso de uma única ação na carteira, já que oscilações de dois dígitos em dois dias são comuns nesse tipo de papel, e manter a reserva de emergência fora da bolsa. A Calculadora do Milhão ajuda a ver que patrimônio se constrói com aportes regulares ao longo dos anos, não com acertos de um dia."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "bolsa",
+        "titulo": "Ação MGLU3 em dois pregões",
+        "a": {
+          "rotulo": "28/12, fechamento",
+          "valor": "+12,39%",
+          "nota": "após notícia da JD.com"
+        },
+        "b": {
+          "rotulo": "29/12, por volta das 11h30",
+          "valor": "-10,23%",
+          "nota": "após a empresa negar tratativas"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/magazine-luiza-devolve-disparada-de-12-apos-negar-venda-de-fatia-a-gigante-chinesa-jd/"
+        },
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/magazine-luiza-mglu3-despenca-mais-de-10-apos-negar-negociacoes-com-a-jd-com/"
+        },
+        {
+          "nome": "Portal do Holanda (Reuters)",
+          "url": "https://www.portaldoholanda.com.br/mundo/acao-do-magazine-luiza-despenca-mais-de-10-apos-negar-negociacoes-com-jd"
+        },
+        {
+          "nome": "Revista Oeste",
+          "url": "https://revistaoeste.com/economia/magazine-luiza-despenca-20-depois-de-negar-negociacoes-com-gigante-chinesa/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-alta-dolar-estavel-29-12-2026"
+        }
+      ],
+      "slug": "2026-12-29-magazine-luiza-nega-negociacao-com-a-jd-com-e-acao-apaga-a-alta-de-12",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-30-3-car.png",
+        "alt": "Caricatura de uma sacola de compras com rosto surpreso e constrangido, soltando um balão murcho e segurando um papel com um X, ao lado de um painel de bolsa em queda, sobre fundo vermelho: o Magazine Luiza negou negociação com a JD.com e a ação devolveu a alta da véspera (ilustração gerada com IA)"
+      }
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "29/12/2026",
+      "publicado": "30/12/2026",
+      "titulo": "Câmara dos EUA marca para 9 de fevereiro audiência com os CEOs de Anthropic, OpenAI, Google, Meta e SpaceX",
+      "resumo": "O democrata Frank Pallone, que vai presidir a Comissão de Energia e Comércio, quer discutir regras obrigatórias para a inteligência artificial.",
+      "texto": [
+        "O deputado democrata Frank Pallone, de Nova Jersey, que vai assumir a presidência da Comissão de Energia e Comércio da Câmara dos Estados Unidos, anunciou nesta terça-feira (29) uma audiência sobre inteligência artificial em 9 de fevereiro de 2027. O comunicado lista como depoentes Dario Amodei, da Anthropic, Sam Altman, da OpenAI, Sundar Pichai, do Google e da Alphabet, Mark Zuckerberg, da Meta, e Elon Musk, da SpaceX. O texto oficial não informa se todos já confirmaram presença.",
+        "A audiência é um dos primeiros movimentos dos democratas, que passam a controlar a Câmara e o Senado em janeiro, depois das eleições de meio de mandato de novembro. Segundo a Associated Press, a maioria republicana atual não mostrou disposição para aprovar uma lei federal sobre o tema, e o setor segue sob um acordo voluntário de segurança firmado em setembro com o governo de Donald Trump. Pallone disse que os americanos querem que o Congresso estabeleça \"regras do jogo\" para a IA, com limites que possam ser cobrados.",
+        "A sessão deve servir de ponto de partida para propostas de lei com exigências obrigatórias de segurança e transparência para os grandes laboratórios. Na semana anterior, Sam Altman já havia defendido uma supervisão federal mais ampla, o que indica que parte das empresas pode apoiar algum tipo de regulação. Qualquer projeto, porém, ainda precisa passar pelas duas Casas e pela sanção presidencial, o que torna improvável uma mudança rápida nas regras."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, a notícia importa mais do que parece. As empresas chamadas a depor estão entre as maiores da bolsa americana e pesam muito em fundos globais, BDRs e ETFs de tecnologia que muita gente tem na previdência ou na carteira sem perceber. Regras mais duras podem elevar custos e atrasar lançamentos, e audiências desse tipo costumam trazer volatilidade às ações do setor nos dias em que acontecem.",
+        "O caminho até uma lei é longo, então o mais sensato é acompanhar sem pressa: o que importa é se surgem propostas concretas depois de fevereiro. Vale conferir quanto da sua carteira está concentrado em poucas empresas de tecnologia, inclusive dentro de fundos, e lembrar que parte desse risco também vem do câmbio. O Conversor de Moedas do site ajuda a entender quanto o dólar pesa no valor desses investimentos em reais."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Congresso dos EUA chama os chefes da IA"
+      },
+      "fontes": [
+        {
+          "nome": "Democratas da Comissão de Energia e Comércio",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+        },
+        {
+          "nome": "ABC News (Associated Press)",
+          "url": "https://abcnews.com/Technology/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240533"
+        },
+        {
+          "nome": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4846646/ai-amodei-altman-musk-testimony-congress-february/"
+        }
+      ],
+      "slug": "2026-12-29-camara-dos-eua-marca-para-9-de-fevereiro-audiencia-com-os-ceos-de"
+    },
     {
       "editoria": "Juros",
       "data": "28/12/2026",

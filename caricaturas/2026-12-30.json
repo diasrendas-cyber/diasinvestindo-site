@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-30",
+  "itens": [
+    {
+      "slug": "2026-12-29-magazine-luiza-nega-negociacao-com-a-jd-com-e-acao-apaga-a-alta-de-12",
+      "n": 3,
+      "modo": "objeto",
+      "pessoa": "sacola de compras (Magazine Luiza)",
+      "cor_fundo": "#D92323",
+      "prompt": "Stylized editorial caricature of an anthropomorphic retail shopping bag with wide startled eyes, raised eyebrows and a deflated, embarrassed half-smile, its handles drooping like tired ears and a crumpled blank price tag hanging from its side, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid bright red background (#D92323), one single flat background color. Wearing no clothing and holding a blank sheet of paper marked with a large cross symbol in one hand while letting go of a deflating balloon with the other. Left side: a stock exchange board with abstract bars and a steep downward arrow in stark black and white. Right side: minimalist white and yellow vector icons representing a denied foreign investment rumor, a globe, a crossed-out handshake, a falling stock chart and a shopping cart, with a small crisp graphic badge reading \"Magalu\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de uma sacola de compras com rosto surpreso e constrangido, soltando um balão murcho e segurando um papel com um X, ao lado de um painel de bolsa em queda, sobre fundo vermelho: o Magazine Luiza negou negociação com a JD.com e a ação devolveu a alta da véspera (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Magazine Luiza nega negociação com a JD.com, e a ação devolve a alta de 12,39% da véspera. https://diasinvestindo.com.br/noticias/2026-12-29-magazine-luiza-nega-negociacao-com-a-jd-com-e-acao-apaga-a-alta-de-12/",
+      "resultado": "ok: /assets/img/noticias/2026-12-30-3-car.png"
+    },
+    {
+      "slug": "2026-12-29-camara-dos-eua-marca-para-9-de-fevereiro-audiencia-com-os-ceos-de",
+      "n": 4,
+      "modo": "caricatura",
+      "pessoa": "Frank Pallone",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Frank Pallone, short neatly combed gray hair, rounded face, serious and attentive expression with a slightly furrowed brow, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a dark navy suit, white shirt and blue tie, holding a wooden gavel in one hand and a blank folder of hearing papers in the other. Left side: the columns and dome of a classical capitol building in stark white and black. Right side: minimalist white and yellow vector icons representing artificial intelligence regulation: a microchip, a neural network, a shield, a balance scale and a row of five empty witness chairs. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "alt": "Caricatura do deputado americano Frank Pallone, de terno, com um martelo e uma pasta de audiência, diante do Capitólio e de ícones de IA e cinco cadeiras de depoentes, sobre fundo roxo: ele marcou para 9 de fevereiro uma audiência com os CEOs de IA (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Câmara dos EUA marca audiência com os CEOs de Anthropic, OpenAI, Google, Meta e SpaceX para 9/2. https://diasinvestindo.com.br/noticias/2026-12-29-camara-dos-eua-marca-para-9-de-fevereiro-audiencia-com-os-ceos-de/",
+      "resultado": "falhou: ElevenLabs ocupado (geração gratuita indisponível no momento; nada cobrado, sem nova tentativa)"
+    }
+  ]
+}
