@@ -1,0 +1,17 @@
+{
+  "data": "2026-12-31",
+  "itens": [
+    {
+      "slug": "2026-12-29-google-informa-a-sec-que-invasor-copiou-codigo-dos-modelos-gemini-4",
+      "n": 4,
+      "modo": "objeto",
+      "pessoa": "servidor de nuvem (Google Gemini)",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of an anthropomorphic cloud computing server with wide alarmed eyes, raised eyebrows and an open-mouthed startled expression, a small cracked padlock on its chest panel and glowing code lines leaking from an open side drawer like scattered pages, stubby arms and legs, subtle bobblehead proportions. Crisp black outlines, flat vector colors, no complex realistic shading, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing no clothing and holding a large broken key in one hand while clutching a blank folder of code sheets to its body with the other. Left side: a shadowy hooded figure slipping away through a door in a server room corridor in stark black and white. Right side: minimalist white and yellow vector icons representing a stolen AI model code, a user badge with a key, a cloud, a shield with an alert sign and a magnifying glass for the investigation, with a small crisp graphic badge reading \"GEMINI\". No other text, letters or numbers anywhere. High contrast, clean composition, no watermark.",
+      "alt": "Caricatura de um servidor de nuvem com rosto assustado, cadeado rachado no peito e código escapando de uma gaveta, segurando uma chave quebrada, com um vulto saindo de uma sala de servidores ao fundo (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Google diz que invasor copiou código dos modelos Gemini 4 Hydrogen e Carbon no Natal. https://diasinvestindo.com.br/noticias/2026-12-29-google-informa-a-sec-que-invasor-copiou-codigo-dos-modelos-gemini-4/",
+      "resultado": "ok: /assets/img/noticias/2026-12-31-4-car.png"
+    }
+  ]
+}

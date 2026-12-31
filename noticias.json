@@ -1,14 +1,249 @@
 {
-  "atualizado": "30/12/2026",
+  "atualizado": "31/12/2026",
   "ticker": {
     "selic": "13,75%",
-    "ibov": "168.225",
-    "ibovVar": "+0,74%",
-    "dolar": "R$ 5,678",
-    "dolarVar": "-0,03%",
-    "data": "29/12/2026"
+    "ibov": "168.104",
+    "ibovVar": "-0,07%",
+    "dolar": "R$ 5,73",
+    "dolarVar": "+0,9%",
+    "data": "30/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Mercados",
+      "data": "30/12/2026",
+      "publicado": "31/12/2026",
+      "titulo": "Ibovespa fecha 2026 com alta de 4,33%, aos 168.104 pontos, depois de chegar perto de 30% em outubro",
+      "resumo": "No último pregão do ano, a bolsa recuou 0,07% e o dólar subiu perto de 0,9%, a cerca de R$ 5,73, encerrando um ano de forte vaivém.",
+      "texto": [
+        "O Ibovespa encerrou o último pregão de 2026, nesta quarta-feira (30/12), com leve queda de 0,07%, aos 168.104 pontos. Com isso, o principal índice da bolsa brasileira terminou o ano com alta acumulada de 4,33%, ante 161.125 pontos no fechamento de 2025. O dólar comercial subiu perto de 0,9% no dia e fechou a cerca de R$ 5,73, com alta acima de 4% no ano. A B3 não abre nos dias 31 de dezembro e 1º de janeiro, e os negócios voltam na segunda-feira, 4 de janeiro.",
+        "O resultado anual esconde um ano de grande oscilação. A bolsa bateu recorde de fechamento em 9 de outubro, aos 209.067 pontos, quase 30% acima do nível do fim de 2025. Logo depois do segundo turno da eleição presidencial, em 26 de outubro, o índice despencou 13,88% em um único pregão. Em dezembro, o índice voltou a recuar e terminou o ano bem abaixo dos 178.348 pontos registrados em 30 de novembro.",
+        "O desempenho de 2026 ficou muito distante do de 2025, quando o Ibovespa avançou 33,95%, o melhor ano desde 2016. Para 2027, o mercado deve acompanhar de perto a política fiscal do novo mandato, o ritmo dos cortes da Selic, hoje em 13,75% ao ano, e o comportamento do dólar. O primeiro pregão do ano, na segunda-feira, também deve refletir o resultado dos mercados externos durante o feriado."
+      ],
+      "analise": [
+        "Para quem investe em ações por meio de fundos, ETFs ou papéis diretos, 2026 é um lembrete prático de que o ponto de chegada importa menos do que o caminho para o seu planejamento. Quem precisou vender depois do tombo de outubro realizou perda; quem manteve a posição terminou o ano no azul, ainda que com ganho modesto. Por isso, dinheiro com prazo curto, como a reserva de emergência ou a entrada de um imóvel, não deve depender da bolsa: em poucos dias, uma alta de quase 30% virou um ganho de pouco mais de 4%.",
+        "Daqui para a frente, vale acompanhar três sinais: o rumo das contas públicas, as próximas decisões do Copom e o câmbio. Para quem investe todo mês, um ano fraco na bolsa não muda o raciocínio de longo prazo, mas é uma boa hora para revisar a fatia de renda variável na carteira e conferir se ela combina com o seu prazo e o seu estômago. A Calculadora do Milhão do site ajuda a simular aportes e prazos com retornos diferentes, sem depender de acertar o melhor momento de entrar."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "bolsa",
+        "titulo": "Ibovespa em 2026 (pontos)",
+        "pontos": [
+          [
+            "Fim/25",
+            161125
+          ],
+          [
+            "9/out",
+            209067
+          ],
+          [
+            "30/nov",
+            178348
+          ],
+          [
+            "30/dez",
+            168104
+          ]
+        ],
+        "rotular": true,
+        "decimais": 0,
+        "destaque": "+4,33% no ano"
+      },
+      "fontes": [
+        {
+          "nome": "GPS Brasília",
+          "url": "https://gpsbrasilia.com.br/ibovespa-pregao-queda-dolar-encerra-ano-573/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/ibovespa-fecha-ultimo-pregao-do-ano-estavel-dolar-fica-cotado-a-r-573"
+        },
+        {
+          "nome": "Diário do Comércio",
+          "url": "https://diariodocomercio.com.br/financas/bolsa-fecha-2026-alta-dolar-sobe/"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
+        },
+        {
+          "nome": "Brasil 61",
+          "url": "https://brasil61.com/n/ibovespa-bate-novo-recorde-e-fecha-em-alta-de-1-38-aos-209-mil-pontos-bras2617276.amp"
+        },
+        {
+          "nome": "InfoMoney (fechamento de 2025)",
+          "url": "https://www.infomoney.com.br/?p=3156582"
+        },
+        {
+          "nome": "Bloomberg Línea (fechamento de 2025)",
+          "url": "https://www.bloomberglinea.com.br/mercados/ibovespa-hoje-indice-sobe-040-na-ultima-sessao-e-encerra-2025-com-ganho-de-34/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-31-1.png",
+        "alt": "Gráfico de linha do Ibovespa em 2026: de 161.125 pontos no fim de 2025 ao recorde de 209.067 em 9 de outubro (quase +30%), queda de 13,88% em 26 de outubro e fechamento do ano em 168.104 pontos, alta de 4,33%."
+      },
+      "slug": "2026-12-30-ibovespa-fecha-2026-com-alta-de-4-33-aos-168-104-pontos-depois-de"
+    },
+    {
+      "editoria": "Economia",
+      "data": "30/12/2026",
+      "publicado": "31/12/2026",
+      "titulo": "Ranking de 2026: CDI rende perto de 14%, poupança 8,29% e Ibovespa só 4,33%; Bitcoin cai 42,17%",
+      "resumo": "Levantamento da Elos Ayta mostra a renda fixa no topo entre os investimentos em reais e a bolsa abaixo da poupança no ano.",
+      "texto": [
+        "A renda fixa atrelada aos juros foi a grande vencedora entre as aplicações em reais em 2026, segundo levantamento da consultoria Elos Ayta com dados até 30 de dezembro. O CDI, referência para CDBs e fundos conservadores, rendeu perto de 14% no ano, e a poupança, 8,29%. O Ibovespa avançou só 4,33%, abaixo da caderneta, e o índice de ações de dividendos (IDIV) subiu 3,08%. Os retornos são brutos, sem desconto de impostos e taxas.",
+        "Na outra ponta, o Bitcoin teve o pior resultado da lista, com queda de 42,17%, e as ações de empresas menores (índice Small Caps) recuaram 12,52%. Os fundos imobiliários, medidos pelo IFIX, caíram 3,97%, e o ouro perdeu 19,46% em dólar. O dólar Ptax subiu 3,17% no ano, enquanto o petróleo Brent liderou o ranking geral, com alta de 40,54% em dólar.",
+        "A vantagem do CDI reflete a Selic alta durante todo o ano: a taxa começou 2026 em 15% e terminou em 13,75%, depois de uma sequência de cortes do Copom cuja última redução ocorreu em setembro. Com juros ainda elevados em 2027, a renda fixa segue competitiva, mas o retorno tende a diminuir se os cortes forem retomados. Para a bolsa e os fundos imobiliários, o rumo dos juros e da política fiscal deve continuar decisivo no próximo ano."
+      ],
+      "analise": [
+        "O ranking mostra por que a Selic alta pesa tanto nas decisões do dia a dia. Com o CDI perto de 14% bruto, um CDB que pague 100% do CDI ou o Tesouro Selic renderam bem mais do que a poupança, mesmo depois do desconto do Imposto de Renda, de que a poupança é isenta. Quem deixou a reserva de emergência parada na caderneta, por exemplo, abriu mão de parte relevante do rendimento sem ganhar segurança extra, já que títulos públicos e CDBs de bancos grandes também têm liquidez diária.",
+        "O cuidado é não escolher investimentos pelo retrovisor. O Bitcoin, que teve um ano ruim em 2026, e o ouro, campeão em 2025, mostram como as posições do ranking mudam de um ano para o outro. Em vez de correr atrás do vencedor da vez, vale definir o objetivo e o prazo de cada dinheiro: o curto prazo em renda fixa com liquidez e o longo prazo dividido entre classes diferentes. Os artigos do site sobre Tesouro Direto e reserva de emergência e o Simulador de Aposentadoria ajudam a montar esse plano."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "bolsa",
+        "titulo": "Retorno em 2026 (%)",
+        "barras": [
+          {
+            "rotulo": "Poupança",
+            "valor": 8.29
+          },
+          {
+            "rotulo": "Ibovespa",
+            "valor": 4.33,
+            "destaque": true
+          },
+          {
+            "rotulo": "Dólar Ptax",
+            "valor": 3.17
+          },
+          {
+            "rotulo": "IDIV",
+            "valor": 3.08
+          }
+        ],
+        "sufixo": "%",
+        "decimais": 2,
+        "nota": "Retornos brutos até 30/12"
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney (Elos Ayta)",
+          "url": "https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/"
+        },
+        {
+          "nome": "CNN Brasil (Elos Ayta)",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/renda-fixa-lidera-ranking-de-investimentos-em-2026-enquanto-bitcoin-registra-pior-desempenho-com-queda-de-42-17-veja-lista/"
+        },
+        {
+          "nome": "Infopebas (Elos Ayta)",
+          "url": "https://www.infopebas.com/economia/ranking-investimentos-2026-ouro-petroleo/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-31-2.png",
+        "alt": "Gráfico de barras com o retorno de 2026: CDI perto de 14%, poupança 8,29%, Ibovespa 4,33%, IFIX -3,97%, Small Caps -12,52% e Bitcoin -42,17%; a bolsa rendeu menos que a poupança."
+      },
+      "slug": "2026-12-30-ranking-de-2026-cdi-rende-perto-de-14-poupanca-8-29-e-ibovespa-so-4"
+    },
+    {
+      "editoria": "Economia",
+      "data": "30/12/2026",
+      "publicado": "31/12/2026",
+      "titulo": "Dívida bruta chega a 83,6% do PIB em novembro, a maior desde 2021, e setor público tem déficit de R$ 12,4 bilhões",
+      "resumo": "Segundo o Banco Central, o rombo do mês foi menor que o de novembro de 2025, mas os juros fizeram a dívida subir pelo segundo mês seguido.",
+      "texto": [
+        "O setor público consolidado, que reúne governo federal, estados, municípios e estatais, registrou déficit primário de R$ 12,4 bilhões em novembro de 2026, informou o Banco Central nesta quarta-feira (30/12). O resultado é melhor que o de novembro de 2025, quando o rombo foi de R$ 14,4 bilhões. A dívida bruta do governo geral, porém, subiu de 83,3% para 83,6% do PIB no mês, cerca de R$ 11,4 trilhões, o nível mais alto desde março de 2021. Um ano antes, em novembro de 2025, ela estava em 79,0% do PIB.",
+        "O déficit do mês veio sobretudo do governo central, com R$ 10,2 bilhões negativos, e das estatais, com R$ 2,4 bilhões, enquanto estados e municípios tiveram pequeno superávit de R$ 148 milhões. A alta da dívida em novembro foi explicada pelos juros apropriados, que somaram 0,7 ponto percentual do PIB, e pelo efeito do câmbio, de 0,1 ponto. O crescimento do PIB nominal ajudou a reduzir a relação em 0,5 ponto. Em 12 meses, a conta de juros do setor público chegou a cerca de R$ 1,23 trilhão.",
+        "O resultado de dezembro, que fecha o ano, deve ser divulgado no início de 2027 e vai mostrar se o governo cumpriu a meta fiscal de 2026. Com a Selic em 13,75% ao ano, o custo da dívida segue alto, e o mercado acompanha as medidas do novo mandato para conter gastos e estabilizar a dívida. A trajetória das contas públicas é um dos fatores que mais pesam nos juros futuros e na cotação do dólar."
+      ],
+      "analise": [
+        "A dívida pública parece um tema distante, mas mexe diretamente com o bolso. Quando ela cresce mais rápido que a economia, os investidores passam a pedir juros maiores para financiar o governo, e isso encarece o crédito para todo mundo: financiamento imobiliário, empréstimo pessoal e cartão. O mesmo movimento ajuda a explicar por que os títulos do Tesouro estão pagando taxas altas: o governo precisa remunerar bem quem empresta a ele.",
+        "Para quem cuida do próprio dinheiro, o recado é de prudência. Dívidas com juros pós-fixados ou rotativos merecem atenção redobrada, porque o cenário de juros altos pode durar mais. Do lado dos investimentos, taxas elevadas no Tesouro Direto podem ser uma oportunidade de travar rendimento para objetivos de longo prazo, desde que o investidor leve o título até o vencimento, porque no meio do caminho o preço oscila. O artigo do site sobre Tesouro Direto explica as diferenças entre os títulos e quando cada um faz sentido."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "fiscal",
+        "titulo": "Dívida bruta (% do PIB)",
+        "valor": 83.6,
+        "min": 75,
+        "max": 90,
+        "alvo": 79.0,
+        "rotulo_alvo": "nov/25: 79,0%",
+        "rotulo": "nov/26",
+        "sufixo": "%",
+        "decimais": 1
+      },
+      "fontes": [
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/deficit-do-setor-publico-recua-para-r-124-bilhoes-e-divida-bruta-vai-a-836-do-pib/"
+        },
+        {
+          "nome": "O Alto Acre",
+          "url": "https://oaltoacre.com/deficit-publico-novembro-2026/"
+        },
+        {
+          "nome": "Quenty",
+          "url": "https://quenty.com.br/resumo/30-dezembro-2026/divida-publica-chega-a-836-do-pib-e-reacende-debate-sobre-juros-e-gastos"
+        },
+        {
+          "nome": "SBT News (novembro de 2025)",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/apesar-de-deficit-primario-divida-publica-tem-alta-em-novembro"
+        },
+        {
+          "nome": "Agência Brasil (novembro de 2025)",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/divida-do-governo-geral-sobe-para-79-do-pib-em-novembro"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-31-3.png",
+        "alt": "Gráfico de inclinação: a dívida bruta do governo geral subiu de 79,0% do PIB em novembro de 2025 para 83,3% em outubro e 83,6% em novembro de 2026, alta de 4,6 pontos em um ano, a maior desde março de 2021."
+      },
+      "slug": "2026-12-30-divida-bruta-chega-a-83-6-do-pib-em-novembro-a-maior-desde-2021-e"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "29/12/2026",
+      "publicado": "31/12/2026",
+      "titulo": "Google informa à SEC que invasor copiou código dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon no Natal",
+      "resumo": "Segundo a empresa, o ataque usou uma credencial de funcionário para entrar num ambiente de testes na nuvem, sem sinais de acesso a dados de clientes.",
+      "texto": [
+        "O Google informou na terça-feira (29/12), em documento entregue à SEC, a comissão de valores mobiliários dos Estados Unidos, e em publicação no seu blog, que um invasor copiou código de dois modelos de inteligência artificial da empresa, o Gemini 4 Hydrogen e o Gemini 4 Carbon. Segundo a companhia, a invasão ocorreu em 24 e 25 de dezembro e atingiu um ambiente de testes isolado na nuvem. O atacante explorou uma vulnerabilidade ligada à credencial de um funcionário.",
+        "O Google afirmou não ter encontrado sinais de adulteração dos modelos, de participação de pessoas de dentro da empresa nem de acesso indevido a dados de clientes, de usuários ou de treinamento. A empresa não detalhou quanto código foi levado nem disse se os pesos dos modelos, a parte que guarda o que a IA aprendeu, foram afetados. O caso ganha peso porque os dois modelos foram lançados há pouco tempo, numa disputa acirrada com OpenAI, Anthropic e rivais chineses.",
+        "A companhia disse que trabalha com as autoridades para investigar o incidente e identificar o responsável. A comunicação ao regulador segue a regra americana que obriga empresas de capital aberto a divulgar incidentes de segurança considerados relevantes. Os próximos passos incluem a apuração do alcance do vazamento e possíveis mudanças nos controles de acesso, um tema que deve ganhar espaço no debate sobre segurança de IA em 2027."
+      ],
+      "analise": [
+        "O episódio lembra que a porta de entrada de muitos ataques não é uma falha sofisticada, mas uma credencial: login e senha de alguém com acesso. Se isso acontece com uma das maiores empresas de tecnologia do mundo, vale para as contas de qualquer pessoa. Para quem tem banco digital, corretora e e-mail ligados entre si, a medida mais barata e eficaz continua sendo ativar a verificação em duas etapas, usar senhas diferentes em cada serviço e desconfiar de pedidos de código por mensagem.",
+        "Para quem investe em empresas de tecnologia, diretamente ou por fundos e ETFs que seguem índices americanos, incidentes desse tipo entram na conta de risco de um setor que concentra boa parte desses índices. Um vazamento isolado costuma ter efeito passageiro no preço das ações, mas investigações, multas e perda de confiança podem pesar mais se o problema se repetir. É mais um motivo para não concentrar todo o patrimônio num único setor e para lembrar que a exposição ao exterior também traz risco de câmbio, que o Conversor de Moedas do site ajuda a dimensionar."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Código do Gemini copiado"
+      },
+      "fontes": [
+        {
+          "nome": "Reuters (via South China Morning Post)",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+        },
+        {
+          "nome": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        },
+        {
+          "nome": "9to5Google",
+          "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        }
+      ],
+      "slug": "2026-12-29-google-informa-a-sec-que-invasor-copiou-codigo-dos-modelos-gemini-4",
+      "grafico": {
+        "src": "/assets/img/noticias/2026-12-31-4-car.png",
+        "alt": "Caricatura de um servidor de nuvem com rosto assustado, cadeado rachado no peito e código escapando de uma gaveta, segurando uma chave quebrada, com um vulto saindo de uma sala de servidores ao fundo (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "29/12/2026",
