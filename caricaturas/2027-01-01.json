@@ -1,0 +1,18 @@
+{
+  "data": "2027-01-01",
+  "itens": [
+    {
+      "slug": "2027-01-01-lei-dos-eua-que-restringe-chips-de-ia-para-a-china-entra-em-vigor-e",
+      "n": 4,
+      "modo": "misto",
+      "pessoa": "Donald Trump",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Donald Trump, swept blond hair, prominent brow and a neutral, thoughtful pursed-lip expression while looking at a document, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a dark navy suit, white shirt and long red tie, holding a blank unsigned document in one hand and a capped pen held away from the paper in the other. Left side: a classical government building with columns and a dome in stark white and black. Right side: minimalist white and yellow vector icons representing AI chip export controls: a microchip, a padlock, a cargo ship, a cloud server and a globe. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "grafico_base": "/assets/img/noticias/2027-01-01-4.png",
+      "alt": "Caricatura de Donald Trump segurando um documento em branco sem assinar, ao lado do gráfico que mostra a multa máxima por infração às regras de exportação de chips dos EUA subindo de US$ 300 mil para US$ 1,2 milhão, quatro vezes mais, a partir de 1º de janeiro de 2027 (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "Lei dos EUA que limita chips de IA para a China vigora sem assinatura de Trump e quadruplica multas. https://diasinvestindo.com.br/noticias/2027-01-01-lei-dos-eua-que-restringe-chips-de-ia-para-a-china-entra-em-vigor-e/",
+      "resultado": "ok: /assets/img/noticias/2027-01-01-4-mix.png"
+    }
+  ]
+}

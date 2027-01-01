@@ -1,5 +1,5 @@
 {
-  "atualizado": "31/12/2026",
+  "atualizado": "01/01/2027",
   "ticker": {
     "selic": "13,75%",
     "ibov": "168.104",
@@ -9,6 +9,220 @@
     "data": "30/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "01/01/2027",
+      "publicado": "01/01/2027",
+      "titulo": "Salário mínimo sobe 7,53% e passa a R$ 1.743 a partir de hoje, com ganho real de 2,5%",
+      "resumo": "O novo piso nacional, fixado por decreto em 23 de dezembro, vale desde 1º de janeiro e reajusta aposentadorias do piso, BPC e a contribuição do MEI.",
+      "texto": [
+        "O salário mínimo passou a ser de R$ 1.743,00 por mês nesta sexta-feira, 1º de janeiro de 2027, contra R$ 1.621,00 em 2026. O aumento é de R$ 122, ou 7,53%, e foi fixado pelo Decreto nº 13.219, publicado em edição extra do Diário Oficial da União em 23 de dezembro. O valor diário passa a R$ 58,10 e o valor por hora, a R$ 8,30. Quem tem carteira assinada recebe o salário de janeiro já reajustado até o quinto dia útil de fevereiro, que cai em 5 de fevereiro.",
+        "A conta segue a regra de valorização em vigor: a inflação medida pelo INPC em 12 meses até novembro, de 4,89%, mais o crescimento do PIB de dois anos antes, que foi de 2,5% em 2025. Como o arcabouço fiscal limita o ganho real a 2,5% ao ano, o aumento acima da inflação ficou exatamente no teto. Aplicados os dois percentuais sobre R$ 1.621, o resultado é R$ 1.742,77, arredondado para o real inteiro seguinte, como manda a lei.",
+        "O novo piso puxa vários pagamentos ligados a ele. Aposentadorias e pensões de um salário mínimo, o BPC e a parcela mínima do seguro-desemprego passam a R$ 1.743, e os benefícios do INSS com a competência de janeiro são pagos entre 25 de janeiro e 5 de fevereiro. A contribuição mensal do MEI, de 5% do mínimo, sobe de R$ 81,05 para R$ 87,15. Quem recebe acima do piso no INSS terá reajuste pelo INPC fechado de 2026, ainda a ser divulgado pelo IBGE."
+      ],
+      "analise": [
+        "Para quem ganha o piso, o ganho real de 2,5% significa um pouco mais de poder de compra do que no ano passado, mas o efeito aparece aos poucos: o dinheiro novo só chega no pagamento de fevereiro, e a inflação de 2027 vai consumindo parte dessa folga mês a mês. O reajuste também mexe em contas que usam o mínimo como régua, como a contribuição do MEI, pensões alimentícias fixadas em salários mínimos e alguns contratos. Vale refazer o orçamento com os valores novos já em janeiro, antes que a diferença se perca em gastos pequenos.",
+        "Quem conseguir separar os R$ 122 a mais por mês pode usá-los para reforçar a reserva de emergência ou adiantar uma dívida cara, que costuma render mais do que qualquer aplicação conservadora. Para ver o que esse valor guardado todo mês pode virar em alguns anos, a Calculadora do Milhão e o Simulador de Aposentadoria do site ajudam a testar prazos e taxas. Nos próximos meses, acompanhe a inflação medida pelo INPC: se ela subir mais rápido que o previsto, o ganho real de 2027 fica menor do que os 2,5% do reajuste."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "emprego",
+        "titulo": "Salário mínimo mensal",
+        "a": {
+          "rotulo": "2026",
+          "valor": "R$ 1.621"
+        },
+        "b": {
+          "rotulo": "2027",
+          "valor": "R$ 1.743"
+        },
+        "variacao": "+7,53%"
+      },
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/23/novo-salario-minimo-2027-saiba-valor-e-a-partir-de-quando-sera-aplicado"
+        },
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/12/30/salario-minimo-2027-de-r-1-74300-entra-em-vigor-em-1o-de-janeiro-e-reajusta-inss-bpc-e-mei"
+        },
+        {
+          "nome": "TAGD Advogados",
+          "url": "https://tagdlaw.com.br/salario-minimo-de-2027-decreto-fixa-r-1-743-a-partir-de-1o-de-janeiro-veja-os-valores-por-dia-e-por-hora/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-01-1.png",
+        "alt": "Gráfico de linha em degraus do salário mínimo: de R$ 1.621 em 2026, sobe 4,89% pela inflação (INPC) e mais 2,5% de ganho real, chegando a R$ 1.743 em 2027, um aumento de R$ 122."
+      },
+      "slug": "2027-01-01-salario-minimo-sobe-7-53-e-passa-a-r-1-743-a-partir-de-hoje-com-ganho"
+    },
+    {
+      "editoria": "Negócios",
+      "data": "01/01/2027",
+      "publicado": "01/01/2027",
+      "titulo": "PIS, Cofins e IPI seguem em janeiro e fevereiro; CBS e IBS só começam em 1º de março",
+      "resumo": "Acordo homologado pelo ministro Dias Toffoli, do STF, adiou em dois meses a estreia dos novos tributos da reforma tributária, que estava marcada para hoje.",
+      "texto": [
+        "A virada do ano não trouxe a troca de impostos prevista na reforma tributária do consumo. Em 21 de dezembro, o ministro Dias Toffoli, do Supremo Tribunal Federal, homologou um acordo que adia para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. Até 28 de fevereiro continuam valendo as regras de 31 de dezembro de 2026, e a União pode cobrar normalmente PIS, Cofins, IPI e IOF-Seguros nesse bimestre. O texto do acordo trata o adiamento como único e sem possibilidade de nova prorrogação.",
+        "O acordo foi fechado nas ações diretas de inconstitucionalidade 8.053 e 8.071, movidas por confederações empresariais, entre a União, por meio da AGU, o Comitê Gestor do IBS e entidades do agro, do comércio, dos transportes, da indústria e dos serviços. O motivo foram dificuldades práticas de adaptação: mudanças em leiautes e validações das notas fiscais e ajustes nos sistemas das empresas. Pesquisa das confederações apontou que 43% das empresas fora do Simples ainda não destacavam a CBS em todos os documentos fiscais em meados de dezembro.",
+        "A decisão tem efeito imediato, mas ainda será levada ao plenário do STF, sem data marcada. O restante do cronograma não muda: o IBS segue em fase de teste em 2027, o ICMS e o ISS começam a ser reduzidos em 2029 e deixam de existir em 2033. Pelas regras já aprovadas, a CBS substitui PIS e Cofins, e o IPI fica zerado para a maioria dos produtos, exceto os fabricados com incentivo na Zona Franca de Manaus. A Receita Federal e o Comitê Gestor devem orientar os contribuintes durante 2027, tratado como ano de adaptação."
+      ],
+      "analise": [
+        "Para o consumidor, janeiro e fevereiro devem ser iguais a dezembro: os impostos embutidos no preço são os mesmos, e não há motivo para esperar remarcação por causa da reforma neste começo de ano. A mudança de verdade fica para março, e mesmo assim o efeito no preço de cada produto vai depender do setor, dos créditos que a empresa poderá aproveitar e da decisão de cada comerciante. Desconfie de aumentos justificados pela reforma antes dessa data.",
+        "Para quem tem um pequeno negócio, emite nota fiscal ou presta serviço como pessoa jurídica, os dois meses extras são a janela para conversar com o contador, atualizar o sistema de emissão de notas e revisar a formação de preços. Vale também reforçar o caixa da empresa, separado da reserva de emergência da família, para atravessar o período de ajuste sem recorrer a crédito caro. Acompanhe o julgamento no plenário do STF e as orientações da Receita, que podem detalhar prazos e obrigações até março."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "fiscal",
+        "titulo": "Reforma tributária: novos tributos em março"
+      },
+      "fontes": [
+        {
+          "nome": "Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/toffoli-adia-cobranca-cbs-ibs-reforma-tributaria-marco-2027/"
+        },
+        {
+          "nome": "Atlas Público",
+          "url": "https://atlaspublico.com.br/stf/noticias/toffoli-homologa-acordo-e-adia-para-1-de-marco-de-2027-a-113337"
+        },
+        {
+          "nome": "Secom (gov.br)",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-3"
+        },
+        {
+          "nome": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/editorias/2026/12/09/reforma-tributaria-nota-fiscal-cbs-ibs-janeiro-2027.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-01-2.png",
+        "alt": "Linha do tempo da reforma tributária: hoje, 1º de janeiro de 2027, PIS, Cofins e IPI seguem; em 1º de março começam CBS, IBS e Imposto Seletivo; em 2029 ICMS e ISS começam a cair e em 2033 são extintos."
+      },
+      "slug": "2027-01-01-pis-cofins-e-ipi-seguem-em-janeiro-e-fevereiro-cbs-e-ibs-so-comecam"
+    },
+    {
+      "editoria": "Mercados",
+      "data": "31/12/2026",
+      "publicado": "01/01/2027",
+      "titulo": "S&P 500 fecha 2026 com alta de 6,1%, a menor desde 2022, após quatro quedas seguidas",
+      "resumo": "Bolsas americanas recuaram perto de 1% no último pregão do ano, pressionadas pelo petróleo, pelos juros longos e pela expectativa de novas altas de juros do Fed.",
+      "texto": [
+        "O índice S&P 500 terminou 2026 com alta de 6,1%, o menor ganho anual desde 2022. No último pregão do ano, em 31 de dezembro, o índice caiu 0,9%, para 7.265,61 pontos, a quarta queda seguida. O Dow Jones recuou 0,9%, para 49.520,78 pontos, e fechou o ano com alta de 3%, enquanto o Nasdaq caiu 1% no dia, para 24.493,17 pontos, e acumulou 5,4% em 2026. O resultado vem depois de três anos seguidos de ganhos de dois dígitos do S&P 500.",
+        "O fim de ano foi marcado por tensão geopolítica e juros em alta. O petróleo Brent subiu com força no último dia e fechou acima de US$ 90 o barril, depois de relatos de que o governo americano avalia novos ataques ao Irã. A ata do Federal Reserve mostrou que quase todos os dirigentes veem espaço para novas altas de juros em 2027, e o rendimento do título de dez anos do Tesouro americano subiu para perto de 5,2%. Ações de fabricantes de chips e de outras empresas ligadas à inteligência artificial também pesaram, na véspera da entrada em vigor da nova lei americana sobre exportação de chips.",
+        "As bolsas americanas ficaram fechadas no feriado de 1º de janeiro e voltam a funcionar na segunda-feira, dia 4. A próxima decisão do Fed passa a ser o principal evento para o rumo dos juros e das bolsas, com parte do mercado esperando nova alta já em janeiro. No Brasil, a B3 também não abriu nos dois últimos dias e retoma os negócios em 4 de janeiro, quando o Ibovespa reage ao fechamento de Wall Street e ao petróleo."
+      ],
+      "analise": [
+        "Para o investidor brasileiro, a alta de 6,1% do S&P 500 em dólar não é o que chega ao bolso: quem aplica em fundos ou ETFs de bolsa americana sem proteção cambial soma a esse resultado a variação do dólar contra o real no período. Um ano morno lá fora, depois de três anos fortes, também lembra que bolsa não sobe em linha reta e que ganhos altos seguidos costumam alimentar expectativas que nem sempre se repetem.",
+        "Juros americanos perto de 5,2% ao ano tendem a fortalecer o dólar e a deixar o capital mais cauteloso com mercados emergentes como o Brasil, o que pode pesar no câmbio e na bolsa daqui. Quem tem viagem ou compra em dólar planejada pode usar o Conversor de Moedas do site para acompanhar a cotação e dividir as compras ao longo do tempo. Para a carteira, o ponto é a diversificação pensada para o prazo do objetivo, e não a tentativa de adivinhar a próxima reunião do Fed."
+      ],
+      "arte": {
+        "tipo": "indicador",
+        "tema": "bolsa",
+        "rotulo": "S&P 500 em 2026",
+        "valor": "+6,1%",
+        "variacao": "-0,9% no dia 31/12",
+        "secundarios": [
+          {
+            "rotulo": "Nasdaq no ano",
+            "valor": "+5,4%"
+          },
+          {
+            "rotulo": "Dow Jones no ano",
+            "valor": "+3%"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "AP (Yahoo Finanças)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        },
+        {
+          "nome": "AP (Pittsburgh Post-Gazette)",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
+        },
+        {
+          "nome": "Yahoo Finanças",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+        },
+        {
+          "nome": "USA Today com Reuters (Yahoo Finanças)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-supposed-soar-2026-212949181.html"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-01-3.png",
+        "alt": "Gráfico de barras com a variação das bolsas dos EUA em 2026: S&P 500 subiu 6,1%, a menor alta desde 2022, Nasdaq 5,4% e Dow Jones 3%; no último pregão o S&P 500 caiu 0,9%, a 7.265,61 pontos."
+      },
+      "slug": "2026-12-31-s-p-500-fecha-2026-com-alta-de-6-1-a-menor-desde-2022-apos-quatro"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "01/01/2027",
+      "publicado": "01/01/2027",
+      "titulo": "Lei dos EUA que restringe chips de IA para a China entra em vigor e quadruplica multas",
+      "resumo": "A Lei de Modernização dos Controles de Exportação virou lei hoje sem a assinatura de Donald Trump, que disse não a considerar necessária, mas não a vetou.",
+      "texto": [
+        "A Lei de Modernização dos Controles de Exportação de 2026 passou a valer nesta sexta-feira, 1º de janeiro de 2027, sem a assinatura do presidente Donald Trump. O texto foi aprovado pelo Senado por consentimento unânime em 20 de dezembro e pela Câmara por 331 votos a 0 no dia seguinte. Pela Constituição americana, um projeto que o presidente não assina nem devolve em dez dias, sem contar os domingos, vira lei automaticamente. A multa civil máxima por infração sobe de US$ 300 mil para US$ 1,2 milhão, ou quatro vezes o valor da transação, e o prazo para punir violações dobra de cinco para dez anos.",
+        "A lei transforma em regra permanente a exigência de licença para vender chips avançados de inteligência artificial a empresas da China e de outros países considerados de risco, e proíbe a venda dos modelos mais potentes a essas empresas. Em 27 de dezembro, Trump disse que não assinaria o texto por considerá-lo desnecessário e prejudicial à relação com a China, mas que permitiria que ele avançasse. O Congresso também terá 15 dias para revisar licenças antes de serem aprovadas.",
+        "O Departamento de Comércio deverá publicar regras que exigem licença também para o acesso remoto a esses chips, inclusive pela nuvem, por empresas dos países de risco. Em até um ano, chips e servidores de data center exportados precisarão de um mecanismo que confirme que não foram desviados para outro destino. As exigências afetam fabricantes como a Nvidia, que dependem de licenças para vender modelos de IA à China, e provedores de nuvem que atendem clientes estrangeiros."
+      ],
+      "analise": [
+        "Para quem investe, a lei é mais um sinal de que a disputa tecnológica entre Estados Unidos e China virou um risco permanente para as empresas de chips e de nuvem, e não um problema passageiro. Fundos e ETFs de tecnologia, muito concentrados em poucas empresas do setor, tendem a sentir esse tipo de notícia de forma mais forte do que uma carteira diversificada. Saber quanto do seu patrimônio está, direta ou indiretamente, nessas empresas é o primeiro passo para medir o risco que você corre.",
+        "Nos próximos meses, acompanhe as regras que o Departamento de Comércio vai publicar sobre acesso pela nuvem e verificação dos chips, porque é nelas que o efeito real da lei vai aparecer. Para o dia a dia, não há mudança imediata nos serviços de IA usados no Brasil. Se a exposição a tecnologia americana pesa muito na sua carteira, vale rever se ela combina com o prazo dos seus objetivos e lembrar que a variação do dólar soma ou tira do resultado em reais."
+      ],
+      "arte": {
+        "tipo": "barras",
+        "tema": "ia",
+        "titulo": "Multa civil máxima por infração",
+        "prefixo": "US$ ",
+        "sufixo": " mil",
+        "barras": [
+          {
+            "rotulo": "Antes",
+            "valor": 300
+          },
+          {
+            "rotulo": "Com a nova lei",
+            "valor": 1200,
+            "destaque": true
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "nome": "Hogan Lovells",
+          "url": "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026"
+        },
+        {
+          "nome": "Data Studios",
+          "url": "https://www.datastudios.org/post/trump-ai-chip-export-bill-law-without-signature-january-1"
+        },
+        {
+          "nome": "ChipsAct.com",
+          "url": "https://chipsact.com/export-controls-modernization-act/"
+        },
+        {
+          "nome": "AP (Pittsburgh Post-Gazette)",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-01-4-mix.png",
+        "alt": "Caricatura de Donald Trump segurando um documento em branco sem assinar, ao lado do gráfico que mostra a multa máxima por infração às regras de exportação de chips dos EUA subindo de US$ 300 mil para US$ 1,2 milhão, quatro vezes mais, a partir de 1º de janeiro de 2027 (ilustração gerada com IA)"
+      },
+      "slug": "2027-01-01-lei-dos-eua-que-restringe-chips-de-ia-para-a-china-entra-em-vigor-e"
+    },
     {
       "editoria": "Mercados",
       "data": "30/12/2026",
