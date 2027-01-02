@@ -1,5 +1,5 @@
 {
-  "atualizado": "01/01/2027",
+  "atualizado": "02/01/2027",
   "ticker": {
     "selic": "13,75%",
     "ibov": "168.104",
@@ -9,6 +9,226 @@
     "data": "30/12/2026"
   },
   "noticias": [
+    {
+      "editoria": "Economia",
+      "data": "01/01/2027",
+      "publicado": "02/01/2027",
+      "titulo": "Regra do BC sobre o rotativo começa a valer: quem financiar 3 faturas em 6 meses terá limite reduzido a partir de julho",
+      "resumo": "Desde 1º de janeiro, os emissores de cartão usam dados de todo o sistema financeiro para identificar o uso repetido do rotativo; a redução gradual dos limites começa em 1º de julho.",
+      "texto": [
+        "Começou a valer em 1º de janeiro de 2027 a primeira parte da Resolução BCB nº 610, aprovada pelo Banco Central em 25 de novembro de 2026. A partir da data-base de janeiro, bancos e emissores de cartão de crédito passam a usar informações de crédito do cliente em todo o sistema financeiro, com dados do SCR (o registro de operações de crédito do BC) e do Open Finance, para identificar quem recorre com frequência ao rotativo. A segunda etapa entra em vigor em 1º de julho de 2027: quem tiver financiado no rotativo o saldo de três ou mais faturas, com vencimento nos seis meses anteriores e em meses diferentes, não poderá ter o limite aumentado e terá o limite reduzido de forma gradual.",
+        "A norma altera a Resolução BCB nº 96, de 2021, e vale para pessoas físicas e empresas. O rotativo, acionado quando o cliente paga menos que o total da fatura, está entre as linhas de crédito mais caras do país, e o uso repetido costuma indicar dificuldade de pagamento. Ao olhar as dívidas do cliente em todas as instituições, e não só na que emitiu o cartão, o BC quer evitar que o consumidor continue ganhando limite em um banco enquanto acumula saldo financiado em outro. Ficam de fora os créditos incluídos em planos de recuperação judicial ou extrajudicial homologados.",
+        "A restrição dura até o cliente pagar integralmente seis faturas seguidas ou quitar todo o saldo financiado no rotativo. Os critérios de redução precisam constar do contrato, e o cliente deve ser avisado com antecedência. A regra não prevê corte automático por um único atraso, e cada instituição define a redução conforme o risco de cada cliente. Como a janela é de seis meses, o uso do rotativo neste primeiro semestre pode definir quem terá o limite reduzido em julho."
+      ],
+      "analise": [
+        "Para quem usa o cartão como extensão do salário, a mudança transforma um hábito caro em risco de perder crédito. Financiar o saldo de três faturas em seis meses basta para entrar no grupo que terá o limite travado e depois reduzido, e isso vale mesmo para quem tem limite sobrando em outros bancos, porque as instituições passam a enxergar o quadro completo. Quem conta com o limite para emergências deve ler isso como sinal de que falta reserva: o cartão deixa de ser um colchão confiável quando o próprio uso do colchão diminui o seu tamanho.",
+        "O que acompanhar daqui até julho é quantas faturas você pagou por inteiro. Se o rotativo virou rotina, costuma sair mais barato trocar essa dívida por uma linha de prazo e parcelas definidos, com custo efetivo total menor, e montar um orçamento que feche o mês sem depender do cartão. A volta ao normal exige seis faturas pagas integralmente em sequência, então começar agora é o caminho mais curto. Nossos artigos sobre reserva de emergência ajudam a calcular quanto guardar para não precisar do rotativo de novo."
+      ],
+      "arte": {
+        "tipo": "faixa",
+        "tema": "juros",
+        "titulo": "Faturas financiadas no rotativo em seis meses",
+        "valor": 3,
+        "min": 0,
+        "max": 6,
+        "faixa_min": 3,
+        "faixa_max": 6,
+        "rotulo_faixa": "limite reduzido",
+        "rotulo": "gatilho",
+        "decimais": 0
+      },
+      "fontes": [
+        {
+          "nome": "Atlas Público (Banco Central)",
+          "url": "https://atlaspublico.com.br/bcb/noticias/bcb-manda-instituicoes-limitar-aumento-e-reduzir-limite-de-105306"
+        },
+        {
+          "nome": "Diário do Comércio",
+          "url": "https://diariodocomercio.com.br/financas/bc-reducao-limite-cartao-credito-rotativo/"
+        },
+        {
+          "nome": "Leouve",
+          "url": "https://leouve.com.br/economia/bancos-monitorar-credito-rotativo-limites-cartoes-reduzidos-julho/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-02-1.png",
+        "alt": "Linha do tempo da Resolução BCB 610: aprovada em 25/11/2026, desde 01/01/2027 os bancos cruzam dados de todo o sistema financeiro e, a partir de 01/07/2027, quem financiou 3 faturas no rotativo em 6 meses tem o limite travado e reduzido."
+      },
+      "slug": "2027-01-01-regra-do-bc-sobre-o-rotativo-comeca-a-valer-quem-financiar-3-faturas"
+    },
+    {
+      "editoria": "Juros",
+      "data": "01/01/2027",
+      "publicado": "02/01/2027",
+      "titulo": "IR de 5% sobre LCI, LCA, CRI e CRA emitidos em 2027 passa a valer; títulos comprados até 2026 seguem isentos",
+      "resumo": "Desde 1º de janeiro, os papéis novos pagam 5% sobre o ganho, e a taxa em que uma LCI empata com um CDB de 100% do CDI em prazos longos sobe de 85% para cerca de 89,5% do CDI.",
+      "texto": [
+        "Desde 1º de janeiro de 2027, os rendimentos de LCI, LCA, CRI, CRA e LIG emitidos a partir deste ano pagam Imposto de Renda de 5%, retido na fonte. A cobrança vem da lei sancionada em dezembro, que acabou com a isenção total desses papéis para pessoas físicas. Títulos emitidos e integralizados até 31 de dezembro de 2026 continuam isentos até o vencimento, inclusive quando são revendidos a outro investidor no mercado secundário.",
+        "Os papéis isentos ganharam espaço nos últimos anos justamente porque, sem imposto, rendiam mais que aplicações tributadas de risco parecido. CDBs, Tesouro Direto e debêntures comuns seguem a tabela regressiva, que cobra 22,5% até 180 dias, 20% de 181 a 360 dias, 17,5% de 361 a 720 dias e 15% acima de 720 dias. A poupança, a LCD e as debêntures incentivadas continuam isentas. Para os papéis emitidos a partir de agora, o imposto de 5% reduz essa vantagem, mas não a elimina.",
+        "Na prática, a comparação entre os produtos mudou. Em prazos acima de dois anos, um CDB que paga 100% do CDI rende, depois do IR de 15%, o equivalente a 85% do CDI, e por isso uma LCI isenta que pagasse 85% do CDI empatava com ele. Com o imposto de 5%, a LCI nova precisa pagar cerca de 89,5% do CDI para chegar ao mesmo resultado líquido. As taxas das primeiras emissões do ano vão mostrar como bancos e emissores reagem à mudança."
+      ],
+      "analise": [
+        "Para quem já tem LCI ou LCA compradas até o fim de 2026, nada muda: a isenção vale até o vencimento, e esses papéis ganharam uma vantagem que as novas emissões não terão. Para o dinheiro novo, a conta passa a ser sempre a do rendimento líquido. A regra prática é multiplicar a taxa da LCI nova por 0,95 e comparar com a taxa do CDB multiplicada por 1 menos a alíquota do prazo em que você pretende ficar. Em aplicações curtas, em que o CDB paga 22,5% ou 20% de imposto, a vantagem da LCI continua maior do que nos prazos longos.",
+        "Vale acompanhar as taxas das emissões de 2027 e lembrar que a perda da isenção integral não muda o resto: LCI e LCA continuam cobertas pelo FGC, até R$ 250 mil por CPF e por instituição, e costumam ter carência, o que pesa para a reserva de emergência, que precisa de liquidez diária. Antes de trocar de produto, defina o prazo do objetivo e compare o ganho líquido de cada opção. Nosso artigo sobre o Tesouro Direto e a Calculadora do Milhão ajudam a ver quanto alguns pontos percentuais do CDI pesam ao longo dos anos."
+      ],
+      "arte": {
+        "tipo": "comparacao",
+        "tema": "juros",
+        "titulo": "LCI que empata com CDB de 100% do CDI (acima de 2 anos)",
+        "a": {
+          "rotulo": "Isenta (até 2026)",
+          "valor": "85% do CDI"
+        },
+        "b": {
+          "rotulo": "Com IR de 5% (2027)",
+          "valor": "89,5% do CDI"
+        }
+      },
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/"
+        },
+        {
+          "nome": "B3 Bora Investir",
+          "url": "https://borainvestir.b3.com.br/glossario/tabela-regressiva-do-imposto-de-renda/"
+        },
+        {
+          "nome": "Santander",
+          "url": "https://www.santander.com.br/blog/tabela-regressiva"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-02-2.png",
+        "alt": "Gráfico de inclinação: a taxa em que uma LCI empata com um CDB de 100% do CDI em prazo acima de 2 anos sobe de 85% do CDI, quando isenta, para 89,5% do CDI com o IR de 5% das emissões de 2027."
+      },
+      "slug": "2027-01-01-ir-de-5-sobre-lci-lca-cri-e-cra-emitidos-em-2027-passa-a-valer"
+    },
+    {
+      "editoria": "Economia",
+      "data": "02/01/2027",
+      "publicado": "02/01/2027",
+      "titulo": "IPVA 2027 em São Paulo vence a partir de 11 de janeiro, com 3% de desconto no pagamento à vista",
+      "resumo": "O calendário segue o final da placa, de 11 a 22 de janeiro; quem preferir pode pagar a cota única sem desconto em fevereiro ou parcelar em até cinco vezes.",
+      "texto": [
+        "Os donos de veículos usados registrados no estado de São Paulo começam a pagar o IPVA 2027 na segunda-feira, 11 de janeiro. Quem quitar o imposto em cota única no vencimento de janeiro tem desconto de 3%, e as datas seguem o final da placa: 1 no dia 11, 2 no dia 12, 3 no dia 13, 4 no dia 14, 5 no dia 15, 6 no dia 18, 7 no dia 19, 8 no dia 20, 9 no dia 21 e 0 no dia 22. O calendário foi definido pelo Decreto nº 70.960, de 6 de novembro de 2026, e é administrado pela Secretaria da Fazenda e Planejamento (Sefaz-SP).",
+        "Há três formas de pagamento. Além da cota única com desconto em janeiro, o contribuinte pode pagar o valor integral sem desconto em fevereiro, nos mesmos dias do final da placa, ou dividir o imposto em até cinco parcelas mensais de janeiro a maio. O número de parcelas depende do valor devido, medido em Ufesp, a unidade fiscal do estado: cinco parcelas para débitos a partir de 10 Ufesp, quatro a partir de 8 e três a partir de 6, com parcela mínima de 2 Ufesp. Nos veículos novos, o desconto de 3% vale para quem pagar à vista até o quinto dia útil depois da emissão da nota fiscal.",
+        "Quem parcelar precisa pagar a primeira parcela, no valor correto, já em janeiro; atrasar ou pagar a menos uma das parcelas seguintes cancela o parcelamento e gera multa e juros. O pagamento pode ser feito por Pix, com QR Code gerado no sistema oficial da Sefaz-SP, nos bancos autorizados, em lotéricas ou com cartão de crédito por empresas credenciadas, que cobram as próprias taxas. A Secretaria orienta gerar o QR Code apenas no portal oficial. Caminhões têm prazos próprios nas modalidades sem desconto."
+      ],
+      "analise": [
+        "O desconto de 3% parece pequeno, mas é um retorno imediato e garantido por pagar um mês antes da cota sem desconto de fevereiro. Dificilmente uma aplicação segura de liquidez diária rende 3% em um mês, e por isso a cota única de janeiro costuma ser a opção mais barata para quem tem o dinheiro separado. Já quem não tem o valor guardado não deve recorrer ao rotativo do cartão nem ao cheque especial para aproveitar o desconto: os juros dessas linhas consomem os 3% rapidamente.",
+        "Para quem vai parcelar, o importante é colocar as datas das parcelas no orçamento desde já, porque um atraso cancela o acordo. E vale tratar o IPVA como despesa previsível: dividir o valor do próximo ano por 12 e guardar essa parte todo mês, junto com IPTU, licenciamento e seguro, evita que o começo do ano vire época de dívidas. Nossos artigos sobre orçamento e reserva de emergência mostram como separar essas despesas anuais do dinheiro guardado para imprevistos."
+      ],
+      "arte": {
+        "tipo": "linha",
+        "tema": "fiscal",
+        "titulo": "Dia do vencimento em janeiro, por final de placa",
+        "pontos": [
+          [
+            "1",
+            11
+          ],
+          [
+            "2",
+            12
+          ],
+          [
+            "3",
+            13
+          ],
+          [
+            "4",
+            14
+          ],
+          [
+            "5",
+            15
+          ],
+          [
+            "6",
+            18
+          ],
+          [
+            "7",
+            19
+          ],
+          [
+            "8",
+            20
+          ],
+          [
+            "9",
+            21
+          ],
+          [
+            "0",
+            22
+          ]
+        ],
+        "rotular": true,
+        "decimais": 0
+      },
+      "fontes": [
+        {
+          "nome": "Agência SP (Governo de São Paulo)",
+          "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-calendario-para-pagamento-do-imposto-com-3-de-desconto-em-sao-paulo-comeca-em-11-de-janeiro-confira/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/ipva-2027-sp-calendario-vencimentos-desconto-sao-paulo/"
+        }
+      ],
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-02-3.png",
+        "alt": "Calendário de janeiro de 2027 com os vencimentos do IPVA em São Paulo com 3% de desconto: final de placa 1 no dia 11 até o final 0 no dia 22, só em dias úteis."
+      },
+      "slug": "2027-01-02-ipva-2027-em-sao-paulo-vence-a-partir-de-11-de-janeiro-com-3-de"
+    },
+    {
+      "editoria": "Inteligência Artificial",
+      "data": "31/12/2026",
+      "publicado": "02/01/2027",
+      "titulo": "xAI, de Elon Musk, abre versão de testes do Grok 5 para um grupo restrito de usuários",
+      "resumo": "O modelo, com 1,8 trilhão de parâmetros segundo as informações divulgadas, foi liberado em beta em 31 de dezembro, ainda sem data para acesso geral.",
+      "texto": [
+        "A xAI, empresa de inteligência artificial de Elon Musk, liberou em 31 de dezembro de 2026 uma versão de testes (beta) do Grok 5, seu novo modelo de linguagem. O acesso está restrito a usuários e equipes de empresas selecionados, e a companhia não informou quando o modelo ficará disponível para todos. Segundo as informações divulgadas, o Grok 5 tem 1,8 trilhão de parâmetros, os valores internos que o sistema ajusta durante o treinamento.",
+        "Musk afirmou na rede X que o modelo supera os sistemas de fronteira já lançados em alguns testes de engenharia ligados à Tesla e à SpaceX, mas não divulgou a metodologia nem resultados detalhados. Os relatos sobre quem pode usar o beta variam: parte das publicações fala em equipes corporativas escolhidas, parte em inscrições aprovadas pela empresa. A xAI disputa espaço com OpenAI, Google e Anthropic numa corrida em que cada nova geração de modelos exige investimentos crescentes em chips e centros de dados.",
+        "O beta serve para a empresa colher o retorno dos usuários antes de um lançamento amplo, que ainda não tem data. A experiência dos primeiros testadores e as medições de avaliadores independentes devem mostrar nas próximas semanas se o desempenho confirma o que Musk anunciou. Os preços para uso geral e a disponibilidade fora do beta ainda não foram confirmados pela empresa. Para quem usa IA no trabalho, mais um modelo de ponta tende a ampliar a concorrência por preço e qualidade."
+      ],
+      "analise": [
+        "Para o leitor, a principal lição é separar anúncio de resultado. Lançamentos de modelos de IA vêm acompanhados de números de desempenho escolhidos pela própria empresa, e decisões de trabalho ou de dinheiro tomadas no calor desse entusiasmo costumam envelhecer mal. Quem usa assistentes de IA no dia a dia ganha com a concorrência, porque ela pressiona preços e amplia recursos, mas vale esperar avaliações independentes antes de trocar de ferramenta ou assumir uma assinatura mais cara.",
+        "Para quem investe, a corrida da IA segue como um dos principais motores das bolsas americanas, e anúncios como este mexem com as expectativas sobre as empresas do setor e seus fornecedores de chips. Quem tem fundos ou ETFs globais de tecnologia já está exposto a esse tema, muitas vezes concentrado em poucas empresas. Antes de aumentar essa exposição, confira quanto do patrimônio já depende do mesmo assunto e mantenha a diversificação. Nosso Conversor de Moedas ajuda a entender o peso do dólar nas aplicações no exterior."
+      ],
+      "arte": {
+        "tipo": "cena",
+        "tema": "ia",
+        "titulo": "Grok 5 em testes"
+      },
+      "fontes": [
+        {
+          "nome": "Ground Truth",
+          "url": "https://groundtruth.day/news/xai-grok-5-beta-release.html"
+        },
+        {
+          "nome": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/xai-opens-closed-beta-of-1-8-trillion-parameter-grok-5-doubling-prior"
+        },
+        {
+          "nome": "TMC Insight",
+          "url": "https://insight.tmcnet.com/insight/grok-5-enters-limited-beta-as-musk-claims-engineering-wins-a006ba"
+        },
+        {
+          "nome": "Basenor",
+          "url": "https://www.basenor.com/blogs/news/grok-5-training-started-december-12-musk-confirms-on-new-years-eve"
+        }
+      ],
+      "slug": "2026-12-31-xai-de-elon-musk-abre-versao-de-testes-do-grok-5-para-um-grupo",
+      "grafico": {
+        "src": "/assets/img/noticias/2027-01-02-4-car.png",
+        "alt": "Caricatura de Elon Musk segurando um tablet com uma rede neural brilhante, ao lado de um centro de dados, representando a versão de testes do Grok 5 aberta a um grupo restrito (ilustração gerada com IA)"
+      }
+    },
     {
       "editoria": "Economia",
       "data": "01/01/2027",

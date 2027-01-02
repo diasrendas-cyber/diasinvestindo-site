@@ -1,0 +1,17 @@
+{
+  "data": "2027-01-02",
+  "itens": [
+    {
+      "slug": "2026-12-31-xai-de-elon-musk-abre-versao-de-testes-do-grok-5-para-um-grupo",
+      "n": 4,
+      "modo": "caricatura",
+      "pessoa": "Elon Musk",
+      "cor_fundo": "#6B3FA0",
+      "prompt": "Stylized editorial caricature of Elon Musk, short dark swept-back hair, strong jawline and a focused, confident half-smile while looking at a glowing screen, clearly exaggerated cartoon caricature (not photorealistic), subtle bobblehead proportions. Crisp black outlines, flat vector colors, modern graphic poster aesthetic on a dominant solid royal purple background (#6B3FA0), one single flat background color. Wearing a plain black t-shirt and a dark blazer, holding a blank tablet with an abstract glowing neural network pattern and no writing. Left side: a large data center with rows of server racks in stark white and black. Right side: minimalist white and yellow vector icons representing a new AI language model in limited beta testing: a brain made of circuits, a microchip, a chat bubble, a padlock with a key and a small rocket. High contrast, clean composition, no text, no letters, no numbers, no logos anywhere (any certificates, papers, screens or signs are blank), no watermark.",
+      "alt": "Caricatura de Elon Musk segurando um tablet com uma rede neural brilhante, ao lado de um centro de dados, representando a versão de testes do Grok 5 aberta a um grupo restrito (ilustração gerada com IA)",
+      "fonte": "",
+      "legenda_social": "xAI, de Elon Musk, abre versão de testes do Grok 5 para um grupo restrito. https://diasinvestindo.com.br/noticias/2026-12-31-xai-de-elon-musk-abre-versao-de-testes-do-grok-5-para-um-grupo/",
+      "resultado": "ok: /assets/img/noticias/2027-01-02-4-car.png"
+    }
+  ]
+}
